@@ -1,0 +1,1253 @@
+[
+ {
+  "sku": "SKU-0001",
+  "libelle": "Riz Standard",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 8.04,
+  "prix_unitaire": 441.33,
+  "fournisseurs": [
+   "FOU-056",
+   "FOU-005",
+   "FOU-007"
+  ],
+  "empreinte_kgco2e_unite": 12.13
+ },
+ {
+  "sku": "SKU-0002",
+  "libelle": "Riz Premium",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 1.09,
+  "prix_unitaire": 247.77,
+  "fournisseurs": [
+   "FOU-065"
+  ],
+  "empreinte_kgco2e_unite": 18.15
+ },
+ {
+  "sku": "SKU-0003",
+  "libelle": "Riz Éco",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 15.55,
+  "prix_unitaire": 138.11,
+  "fournisseurs": [
+   "FOU-041",
+   "FOU-021",
+   "FOU-056"
+  ],
+  "empreinte_kgco2e_unite": 20.16
+ },
+ {
+  "sku": "SKU-0004",
+  "libelle": "Pâtes Standard",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 9.21,
+  "prix_unitaire": 25.84,
+  "fournisseurs": [
+   "FOU-039"
+  ],
+  "empreinte_kgco2e_unite": 9.99
+ },
+ {
+  "sku": "SKU-0005",
+  "libelle": "Pâtes Premium",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 19.23,
+  "prix_unitaire": 270.58,
+  "fournisseurs": [
+   "FOU-056",
+   "FOU-032",
+   "FOU-039"
+  ],
+  "empreinte_kgco2e_unite": 3.46
+ },
+ {
+  "sku": "SKU-0006",
+  "libelle": "Pâtes Éco",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 19.03,
+  "prix_unitaire": 100.95,
+  "fournisseurs": [
+   "FOU-032",
+   "FOU-056"
+  ],
+  "empreinte_kgco2e_unite": 28.93
+ },
+ {
+  "sku": "SKU-0007",
+  "libelle": "Farine Standard",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 13.78,
+  "prix_unitaire": 169.19,
+  "fournisseurs": [
+   "FOU-005"
+  ],
+  "empreinte_kgco2e_unite": 26.91
+ },
+ {
+  "sku": "SKU-0008",
+  "libelle": "Farine Premium",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 12.41,
+  "prix_unitaire": 370.09,
+  "fournisseurs": [
+   "FOU-064",
+   "FOU-036",
+   "FOU-007"
+  ],
+  "empreinte_kgco2e_unite": 7.67
+ },
+ {
+  "sku": "SKU-0009",
+  "libelle": "Farine Éco",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 5.06,
+  "prix_unitaire": 55.65,
+  "fournisseurs": [
+   "FOU-021",
+   "FOU-039"
+  ],
+  "empreinte_kgco2e_unite": 24.75
+ },
+ {
+  "sku": "SKU-0010",
+  "libelle": "Sucre Standard",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 17.98,
+  "prix_unitaire": 49.83,
+  "fournisseurs": [
+   "FOU-005",
+   "FOU-056"
+  ],
+  "empreinte_kgco2e_unite": 25.13
+ },
+ {
+  "sku": "SKU-0011",
+  "libelle": "Sucre Premium",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 14.8,
+  "prix_unitaire": 347.81,
+  "fournisseurs": [
+   "FOU-039",
+   "FOU-056"
+  ],
+  "empreinte_kgco2e_unite": 17.7
+ },
+ {
+  "sku": "SKU-0012",
+  "libelle": "Café Standard",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 3.54,
+  "prix_unitaire": 225.22,
+  "fournisseurs": [
+   "FOU-064",
+   "FOU-005",
+   "FOU-041"
+  ],
+  "empreinte_kgco2e_unite": 28.06
+ },
+ {
+  "sku": "SKU-0013",
+  "libelle": "Café Premium",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 21.0,
+  "prix_unitaire": 218.09,
+  "fournisseurs": [
+   "FOU-065",
+   "FOU-014",
+   "FOU-053"
+  ],
+  "empreinte_kgco2e_unite": 5.25
+ },
+ {
+  "sku": "SKU-0014",
+  "libelle": "Café Éco",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 20.42,
+  "prix_unitaire": 47.94,
+  "fournisseurs": [
+   "FOU-053",
+   "FOU-065",
+   "FOU-032"
+  ],
+  "empreinte_kgco2e_unite": 15.15
+ },
+ {
+  "sku": "SKU-0015",
+  "libelle": "Café Pro",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 9.74,
+  "prix_unitaire": 440.81,
+  "fournisseurs": [
+   "FOU-065",
+   "FOU-021",
+   "FOU-026"
+  ],
+  "empreinte_kgco2e_unite": 11.97
+ },
+ {
+  "sku": "SKU-0016",
+  "libelle": "Huile d'olive Standard",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 24.27,
+  "prix_unitaire": 204.6,
+  "fournisseurs": [
+   "FOU-014"
+  ],
+  "empreinte_kgco2e_unite": 12.41
+ },
+ {
+  "sku": "SKU-0017",
+  "libelle": "Huile d'olive Premium",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 17.56,
+  "prix_unitaire": 337.17,
+  "fournisseurs": [
+   "FOU-064",
+   "FOU-041"
+  ],
+  "empreinte_kgco2e_unite": 25.83
+ },
+ {
+  "sku": "SKU-0018",
+  "libelle": "Huile d'olive Éco",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 17.85,
+  "prix_unitaire": 421.08,
+  "fournisseurs": [
+   "FOU-021",
+   "FOU-065",
+   "FOU-064"
+  ],
+  "empreinte_kgco2e_unite": 18.74
+ },
+ {
+  "sku": "SKU-0019",
+  "libelle": "Yaourts Standard",
+  "categorie": "Frais",
+  "poids_kg": 17.23,
+  "prix_unitaire": 414.65,
+  "fournisseurs": [
+   "FOU-066"
+  ],
+  "empreinte_kgco2e_unite": 29.26,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0020",
+  "libelle": "Yaourts Premium",
+  "categorie": "Frais",
+  "poids_kg": 4.61,
+  "prix_unitaire": 244.81,
+  "fournisseurs": [
+   "FOU-055",
+   "FOU-019",
+   "FOU-066"
+  ],
+  "empreinte_kgco2e_unite": 16.89,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0021",
+  "libelle": "Yaourts Éco",
+  "categorie": "Frais",
+  "poids_kg": 14.65,
+  "prix_unitaire": 424.29,
+  "fournisseurs": [
+   "FOU-058",
+   "FOU-060",
+   "FOU-048"
+  ],
+  "empreinte_kgco2e_unite": 26.33,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0022",
+  "libelle": "Fromage Standard",
+  "categorie": "Frais",
+  "poids_kg": 20.25,
+  "prix_unitaire": 235.94,
+  "fournisseurs": [
+   "FOU-058"
+  ],
+  "empreinte_kgco2e_unite": 4.4,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0023",
+  "libelle": "Fromage Premium",
+  "categorie": "Frais",
+  "poids_kg": 16.82,
+  "prix_unitaire": 91.16,
+  "fournisseurs": [
+   "FOU-048"
+  ],
+  "empreinte_kgco2e_unite": 20.52,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0024",
+  "libelle": "Fromage Éco",
+  "categorie": "Frais",
+  "poids_kg": 3.83,
+  "prix_unitaire": 29.32,
+  "fournisseurs": [
+   "FOU-042",
+   "FOU-060"
+  ],
+  "empreinte_kgco2e_unite": 1.02,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0025",
+  "libelle": "Légumes bio Standard",
+  "categorie": "Frais",
+  "poids_kg": 2.74,
+  "prix_unitaire": 390.81,
+  "fournisseurs": [
+   "FOU-060",
+   "FOU-042",
+   "FOU-066"
+  ],
+  "empreinte_kgco2e_unite": 11.7,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0026",
+  "libelle": "Légumes bio Premium",
+  "categorie": "Frais",
+  "poids_kg": 12.87,
+  "prix_unitaire": 358.88,
+  "fournisseurs": [
+   "FOU-048",
+   "FOU-004",
+   "FOU-058"
+  ],
+  "empreinte_kgco2e_unite": 11.66,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0027",
+  "libelle": "Légumes bio Éco",
+  "categorie": "Frais",
+  "poids_kg": 23.93,
+  "prix_unitaire": 439.16,
+  "fournisseurs": [
+   "FOU-060",
+   "FOU-004"
+  ],
+  "empreinte_kgco2e_unite": 0.44,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0028",
+  "libelle": "Fruits de saison Standard",
+  "categorie": "Frais",
+  "poids_kg": 5.24,
+  "prix_unitaire": 391.18,
+  "fournisseurs": [
+   "FOU-042",
+   "FOU-055"
+  ],
+  "empreinte_kgco2e_unite": 22.67,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0029",
+  "libelle": "Fruits de saison Premium",
+  "categorie": "Frais",
+  "poids_kg": 13.76,
+  "prix_unitaire": 272.12,
+  "fournisseurs": [
+   "FOU-042",
+   "FOU-048",
+   "FOU-059"
+  ],
+  "empreinte_kgco2e_unite": 5.36,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0030",
+  "libelle": "Fruits de saison Éco",
+  "categorie": "Frais",
+  "poids_kg": 17.13,
+  "prix_unitaire": 85.36,
+  "fournisseurs": [
+   "FOU-060"
+  ],
+  "empreinte_kgco2e_unite": 3.62,
+  "temperature": {
+   "min_c": 2,
+   "max_c": 6
+  }
+ },
+ {
+  "sku": "SKU-0031",
+  "libelle": "Savon Standard",
+  "categorie": "Hygiène",
+  "poids_kg": 10.83,
+  "prix_unitaire": 251.13,
+  "fournisseurs": [
+   "FOU-003"
+  ],
+  "empreinte_kgco2e_unite": 17.54
+ },
+ {
+  "sku": "SKU-0032",
+  "libelle": "Savon Premium",
+  "categorie": "Hygiène",
+  "poids_kg": 6.52,
+  "prix_unitaire": 149.76,
+  "fournisseurs": [
+   "FOU-003",
+   "FOU-001",
+   "FOU-069"
+  ],
+  "empreinte_kgco2e_unite": 27.86
+ },
+ {
+  "sku": "SKU-0033",
+  "libelle": "Shampoing Standard",
+  "categorie": "Hygiène",
+  "poids_kg": 1.46,
+  "prix_unitaire": 419.67,
+  "fournisseurs": [
+   "FOU-023",
+   "FOU-050",
+   "FOU-034"
+  ],
+  "empreinte_kgco2e_unite": 2.23
+ },
+ {
+  "sku": "SKU-0034",
+  "libelle": "Shampoing Premium",
+  "categorie": "Hygiène",
+  "poids_kg": 17.75,
+  "prix_unitaire": 237.14,
+  "fournisseurs": [
+   "FOU-067"
+  ],
+  "empreinte_kgco2e_unite": 2.09
+ },
+ {
+  "sku": "SKU-0035",
+  "libelle": "Shampoing Éco",
+  "categorie": "Hygiène",
+  "poids_kg": 12.73,
+  "prix_unitaire": 188.05,
+  "fournisseurs": [
+   "FOU-044",
+   "FOU-002",
+   "FOU-034"
+  ],
+  "empreinte_kgco2e_unite": 6.67
+ },
+ {
+  "sku": "SKU-0036",
+  "libelle": "Shampoing Pro",
+  "categorie": "Hygiène",
+  "poids_kg": 5.49,
+  "prix_unitaire": 150.35,
+  "fournisseurs": [
+   "FOU-023",
+   "FOU-009"
+  ],
+  "empreinte_kgco2e_unite": 28.51
+ },
+ {
+  "sku": "SKU-0037",
+  "libelle": "Dentifrice Standard",
+  "categorie": "Hygiène",
+  "poids_kg": 13.36,
+  "prix_unitaire": 448.49,
+  "fournisseurs": [
+   "FOU-001",
+   "FOU-002",
+   "FOU-034"
+  ],
+  "empreinte_kgco2e_unite": 13.4
+ },
+ {
+  "sku": "SKU-0038",
+  "libelle": "Dentifrice Premium",
+  "categorie": "Hygiène",
+  "poids_kg": 22.63,
+  "prix_unitaire": 276.74,
+  "fournisseurs": [
+   "FOU-009",
+   "FOU-001",
+   "FOU-034"
+  ],
+  "empreinte_kgco2e_unite": 11.47
+ },
+ {
+  "sku": "SKU-0039",
+  "libelle": "Dentifrice Éco",
+  "categorie": "Hygiène",
+  "poids_kg": 19.95,
+  "prix_unitaire": 52.35,
+  "fournisseurs": [
+   "FOU-067",
+   "FOU-023"
+  ],
+  "empreinte_kgco2e_unite": 0.79
+ },
+ {
+  "sku": "SKU-0040",
+  "libelle": "Dentifrice Pro",
+  "categorie": "Hygiène",
+  "poids_kg": 13.02,
+  "prix_unitaire": 347.07,
+  "fournisseurs": [
+   "FOU-067",
+   "FOU-050",
+   "FOU-069"
+  ],
+  "empreinte_kgco2e_unite": 1.36
+ },
+ {
+  "sku": "SKU-0041",
+  "libelle": "Lessive écologique Standard",
+  "categorie": "Hygiène",
+  "poids_kg": 4.97,
+  "prix_unitaire": 231.98,
+  "fournisseurs": [
+   "FOU-003"
+  ],
+  "empreinte_kgco2e_unite": 29.15
+ },
+ {
+  "sku": "SKU-0042",
+  "libelle": "Lessive écologique Premium",
+  "categorie": "Hygiène",
+  "poids_kg": 19.38,
+  "prix_unitaire": 240.64,
+  "fournisseurs": [
+   "FOU-002",
+   "FOU-009",
+   "FOU-067"
+  ],
+  "empreinte_kgco2e_unite": 25.96
+ },
+ {
+  "sku": "SKU-0043",
+  "libelle": "Lessive écologique Éco",
+  "categorie": "Hygiène",
+  "poids_kg": 10.72,
+  "prix_unitaire": 48.11,
+  "fournisseurs": [
+   "FOU-044",
+   "FOU-002",
+   "FOU-003"
+  ],
+  "empreinte_kgco2e_unite": 0.76
+ },
+ {
+  "sku": "SKU-0044",
+  "libelle": "Lessive écologique Pro",
+  "categorie": "Hygiène",
+  "poids_kg": 17.98,
+  "prix_unitaire": 18.49,
+  "fournisseurs": [
+   "FOU-001"
+  ],
+  "empreinte_kgco2e_unite": 5.38
+ },
+ {
+  "sku": "SKU-0045",
+  "libelle": "Batterie lithium Standard",
+  "categorie": "Électronique",
+  "poids_kg": 14.04,
+  "prix_unitaire": 259.37,
+  "fournisseurs": [
+   "FOU-037"
+  ],
+  "empreinte_kgco2e_unite": 12.26,
+  "garantie_mois": 24,
+  "matiere_dangereuse": {
+   "classe_adr": "9",
+   "onu": "UN3480"
+  }
+ },
+ {
+  "sku": "SKU-0046",
+  "libelle": "Batterie lithium Premium",
+  "categorie": "Électronique",
+  "poids_kg": 15.83,
+  "prix_unitaire": 195.71,
+  "fournisseurs": [
+   "FOU-046"
+  ],
+  "empreinte_kgco2e_unite": 20.22,
+  "garantie_mois": 36,
+  "matiere_dangereuse": {
+   "classe_adr": "9",
+   "onu": "UN3480"
+  }
+ },
+ {
+  "sku": "SKU-0047",
+  "libelle": "Batterie lithium Éco",
+  "categorie": "Électronique",
+  "poids_kg": 0.35,
+  "prix_unitaire": 324.55,
+  "fournisseurs": [
+   "FOU-011"
+  ],
+  "empreinte_kgco2e_unite": 21.04,
+  "garantie_mois": 12,
+  "matiere_dangereuse": {
+   "classe_adr": "9",
+   "onu": "UN3480"
+  }
+ },
+ {
+  "sku": "SKU-0048",
+  "libelle": "Câble USB-C Standard",
+  "categorie": "Électronique",
+  "poids_kg": 23.22,
+  "prix_unitaire": 49.1,
+  "fournisseurs": [
+   "FOU-038",
+   "FOU-012",
+   "FOU-020"
+  ],
+  "empreinte_kgco2e_unite": 22.97,
+  "garantie_mois": 24
+ },
+ {
+  "sku": "SKU-0049",
+  "libelle": "Câble USB-C Premium",
+  "categorie": "Électronique",
+  "poids_kg": 9.66,
+  "prix_unitaire": 370.22,
+  "fournisseurs": [
+   "FOU-063"
+  ],
+  "empreinte_kgco2e_unite": 4.73,
+  "garantie_mois": 12
+ },
+ {
+  "sku": "SKU-0050",
+  "libelle": "Câble USB-C Éco",
+  "categorie": "Électronique",
+  "poids_kg": 3.58,
+  "prix_unitaire": 176.86,
+  "fournisseurs": [
+   "FOU-038",
+   "FOU-020",
+   "FOU-063"
+  ],
+  "empreinte_kgco2e_unite": 20.33,
+  "garantie_mois": 36
+ },
+ {
+  "sku": "SKU-0051",
+  "libelle": "Écran 24 pouces Standard",
+  "categorie": "Électronique",
+  "poids_kg": 9.45,
+  "prix_unitaire": 427.34,
+  "fournisseurs": [
+   "FOU-020",
+   "FOU-013",
+   "FOU-006"
+  ],
+  "empreinte_kgco2e_unite": 0.2,
+  "garantie_mois": 36
+ },
+ {
+  "sku": "SKU-0052",
+  "libelle": "Écran 24 pouces Premium",
+  "categorie": "Électronique",
+  "poids_kg": 9.97,
+  "prix_unitaire": 247.07,
+  "fournisseurs": [
+   "FOU-038"
+  ],
+  "empreinte_kgco2e_unite": 6.34,
+  "garantie_mois": 36
+ },
+ {
+  "sku": "SKU-0053",
+  "libelle": "Écran 24 pouces Éco",
+  "categorie": "Électronique",
+  "poids_kg": 22.61,
+  "prix_unitaire": 155.72,
+  "fournisseurs": [
+   "FOU-070",
+   "FOU-020"
+  ],
+  "empreinte_kgco2e_unite": 4.87,
+  "garantie_mois": 12
+ },
+ {
+  "sku": "SKU-0054",
+  "libelle": "Écran 24 pouces Pro",
+  "categorie": "Électronique",
+  "poids_kg": 15.5,
+  "prix_unitaire": 114.85,
+  "fournisseurs": [
+   "FOU-022"
+  ],
+  "empreinte_kgco2e_unite": 20.15,
+  "garantie_mois": 36
+ },
+ {
+  "sku": "SKU-0055",
+  "libelle": "Routeur Wi-Fi Standard",
+  "categorie": "Électronique",
+  "poids_kg": 21.31,
+  "prix_unitaire": 419.67,
+  "fournisseurs": [
+   "FOU-061",
+   "FOU-012",
+   "FOU-020"
+  ],
+  "empreinte_kgco2e_unite": 20.17,
+  "garantie_mois": 24
+ },
+ {
+  "sku": "SKU-0056",
+  "libelle": "Routeur Wi-Fi Premium",
+  "categorie": "Électronique",
+  "poids_kg": 2.64,
+  "prix_unitaire": 326.93,
+  "fournisseurs": [
+   "FOU-040",
+   "FOU-045"
+  ],
+  "empreinte_kgco2e_unite": 3.89,
+  "garantie_mois": 36
+ },
+ {
+  "sku": "SKU-0057",
+  "libelle": "T-shirt coton bio Standard",
+  "categorie": "Textile",
+  "poids_kg": 2.68,
+  "prix_unitaire": 279.35,
+  "fournisseurs": [
+   "FOU-035"
+  ],
+  "empreinte_kgco2e_unite": 14.6
+ },
+ {
+  "sku": "SKU-0058",
+  "libelle": "T-shirt coton bio Premium",
+  "categorie": "Textile",
+  "poids_kg": 8.34,
+  "prix_unitaire": 297.25,
+  "fournisseurs": [
+   "FOU-068",
+   "FOU-016",
+   "FOU-035"
+  ],
+  "empreinte_kgco2e_unite": 24.24
+ },
+ {
+  "sku": "SKU-0059",
+  "libelle": "Jean recyclé Standard",
+  "categorie": "Textile",
+  "poids_kg": 4.38,
+  "prix_unitaire": 141.98,
+  "fournisseurs": [
+   "FOU-043"
+  ],
+  "empreinte_kgco2e_unite": 8.34
+ },
+ {
+  "sku": "SKU-0060",
+  "libelle": "Jean recyclé Premium",
+  "categorie": "Textile",
+  "poids_kg": 9.12,
+  "prix_unitaire": 306.29,
+  "fournisseurs": [
+   "FOU-051",
+   "FOU-068"
+  ],
+  "empreinte_kgco2e_unite": 13.39
+ },
+ {
+  "sku": "SKU-0061",
+  "libelle": "Jean recyclé Éco",
+  "categorie": "Textile",
+  "poids_kg": 19.41,
+  "prix_unitaire": 219.91,
+  "fournisseurs": [
+   "FOU-016"
+  ],
+  "empreinte_kgco2e_unite": 19.38
+ },
+ {
+  "sku": "SKU-0062",
+  "libelle": "Veste technique Standard",
+  "categorie": "Textile",
+  "poids_kg": 21.08,
+  "prix_unitaire": 386.63,
+  "fournisseurs": [
+   "FOU-054"
+  ],
+  "empreinte_kgco2e_unite": 5.93
+ },
+ {
+  "sku": "SKU-0063",
+  "libelle": "Veste technique Premium",
+  "categorie": "Textile",
+  "poids_kg": 18.39,
+  "prix_unitaire": 282.54,
+  "fournisseurs": [
+   "FOU-015",
+   "FOU-010",
+   "FOU-054"
+  ],
+  "empreinte_kgco2e_unite": 24.39
+ },
+ {
+  "sku": "SKU-0064",
+  "libelle": "Perceuse Standard",
+  "categorie": "Bricolage",
+  "poids_kg": 10.25,
+  "prix_unitaire": 266.13,
+  "fournisseurs": [
+   "FOU-057"
+  ],
+  "empreinte_kgco2e_unite": 7.86
+ },
+ {
+  "sku": "SKU-0065",
+  "libelle": "Perceuse Premium",
+  "categorie": "Bricolage",
+  "poids_kg": 22.37,
+  "prix_unitaire": 243.55,
+  "fournisseurs": [
+   "FOU-018",
+   "FOU-030",
+   "FOU-025"
+  ],
+  "empreinte_kgco2e_unite": 6.74
+ },
+ {
+  "sku": "SKU-0066",
+  "libelle": "Perceuse Éco",
+  "categorie": "Bricolage",
+  "poids_kg": 19.35,
+  "prix_unitaire": 330.35,
+  "fournisseurs": [
+   "FOU-018",
+   "FOU-049"
+  ],
+  "empreinte_kgco2e_unite": 15.06
+ },
+ {
+  "sku": "SKU-0067",
+  "libelle": "Perceuse Pro",
+  "categorie": "Bricolage",
+  "poids_kg": 2.45,
+  "prix_unitaire": 164.69,
+  "fournisseurs": [
+   "FOU-025"
+  ],
+  "empreinte_kgco2e_unite": 25.45
+ },
+ {
+  "sku": "SKU-0068",
+  "libelle": "Peinture acrylique Standard",
+  "categorie": "Bricolage",
+  "poids_kg": 17.17,
+  "prix_unitaire": 341.11,
+  "fournisseurs": [
+   "FOU-049"
+  ],
+  "empreinte_kgco2e_unite": 4.82
+ },
+ {
+  "sku": "SKU-0069",
+  "libelle": "Peinture acrylique Premium",
+  "categorie": "Bricolage",
+  "poids_kg": 14.25,
+  "prix_unitaire": 255.27,
+  "fournisseurs": [
+   "FOU-049"
+  ],
+  "empreinte_kgco2e_unite": 28.18
+ },
+ {
+  "sku": "SKU-0070",
+  "libelle": "Peinture acrylique Éco",
+  "categorie": "Bricolage",
+  "poids_kg": 1.2,
+  "prix_unitaire": 343.02,
+  "fournisseurs": [
+   "FOU-017"
+  ],
+  "empreinte_kgco2e_unite": 7.97
+ },
+ {
+  "sku": "SKU-0071",
+  "libelle": "Peinture acrylique Pro",
+  "categorie": "Bricolage",
+  "poids_kg": 6.0,
+  "prix_unitaire": 301.36,
+  "fournisseurs": [
+   "FOU-030",
+   "FOU-047",
+   "FOU-025"
+  ],
+  "empreinte_kgco2e_unite": 27.54
+ },
+ {
+  "sku": "SKU-0072",
+  "libelle": "Vis inox Standard",
+  "categorie": "Bricolage",
+  "poids_kg": 1.19,
+  "prix_unitaire": 292.36,
+  "fournisseurs": [
+   "FOU-057"
+  ],
+  "empreinte_kgco2e_unite": 19.03
+ },
+ {
+  "sku": "SKU-0073",
+  "libelle": "Vis inox Premium",
+  "categorie": "Bricolage",
+  "poids_kg": 6.98,
+  "prix_unitaire": 334.25,
+  "fournisseurs": [
+   "FOU-057",
+   "FOU-018",
+   "FOU-025"
+  ],
+  "empreinte_kgco2e_unite": 19.63
+ },
+ {
+  "sku": "SKU-0074",
+  "libelle": "Panneau bois Standard",
+  "categorie": "Bricolage",
+  "poids_kg": 14.77,
+  "prix_unitaire": 404.35,
+  "fournisseurs": [
+   "FOU-057"
+  ],
+  "empreinte_kgco2e_unite": 7.59
+ },
+ {
+  "sku": "SKU-0075",
+  "libelle": "Panneau bois Premium",
+  "categorie": "Bricolage",
+  "poids_kg": 24.32,
+  "prix_unitaire": 101.47,
+  "fournisseurs": [
+   "FOU-030",
+   "FOU-057"
+  ],
+  "empreinte_kgco2e_unite": 14.63
+ },
+ {
+  "sku": "SKU-0076",
+  "libelle": "Panneau bois Éco",
+  "categorie": "Bricolage",
+  "poids_kg": 12.16,
+  "prix_unitaire": 272.49,
+  "fournisseurs": [
+   "FOU-018",
+   "FOU-049",
+   "FOU-017"
+  ],
+  "empreinte_kgco2e_unite": 6.94
+ },
+ {
+  "sku": "SKU-0077",
+  "libelle": "Veste technique Lot 77",
+  "categorie": "Textile",
+  "poids_kg": 7.16,
+  "prix_unitaire": 68.88,
+  "fournisseurs": [
+   "FOU-021"
+  ],
+  "empreinte_kgco2e_unite": 10.9
+ },
+ {
+  "sku": "SKU-0078",
+  "libelle": "Perceuse Lot 78",
+  "categorie": "Bricolage",
+  "poids_kg": 16.6,
+  "prix_unitaire": 187.45,
+  "fournisseurs": [
+   "FOU-043"
+  ],
+  "empreinte_kgco2e_unite": 21.62
+ },
+ {
+  "sku": "SKU-0079",
+  "libelle": "Routeur Wi-Fi Lot 79",
+  "categorie": "Électronique",
+  "poids_kg": 12.08,
+  "prix_unitaire": 266.47,
+  "fournisseurs": [
+   "FOU-053"
+  ],
+  "empreinte_kgco2e_unite": 0.72
+ },
+ {
+  "sku": "SKU-0080",
+  "libelle": "Pâtes Lot 80",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 14.42,
+  "prix_unitaire": 73.77,
+  "fournisseurs": [
+   "FOU-066"
+  ],
+  "empreinte_kgco2e_unite": 1.22
+ },
+ {
+  "sku": "SKU-0081",
+  "libelle": "T-shirt coton bio Lot 81",
+  "categorie": "Textile",
+  "poids_kg": 1.59,
+  "prix_unitaire": 117.33,
+  "fournisseurs": [
+   "FOU-024"
+  ],
+  "empreinte_kgco2e_unite": 15.52
+ },
+ {
+  "sku": "SKU-0082",
+  "libelle": "Batterie lithium Lot 82",
+  "categorie": "Électronique",
+  "poids_kg": 21.99,
+  "prix_unitaire": 328.0,
+  "fournisseurs": [
+   "FOU-037"
+  ],
+  "empreinte_kgco2e_unite": 28.42
+ },
+ {
+  "sku": "SKU-0083",
+  "libelle": "Fruits de saison Lot 83",
+  "categorie": "Frais",
+  "poids_kg": 15.24,
+  "prix_unitaire": 212.93,
+  "fournisseurs": [
+   "FOU-062"
+  ],
+  "empreinte_kgco2e_unite": 5.16
+ },
+ {
+  "sku": "SKU-0084",
+  "libelle": "Câble USB-C Lot 84",
+  "categorie": "Électronique",
+  "poids_kg": 19.91,
+  "prix_unitaire": 369.47,
+  "fournisseurs": [
+   "FOU-024"
+  ],
+  "empreinte_kgco2e_unite": 18.72
+ },
+ {
+  "sku": "SKU-0085",
+  "libelle": "Jean recyclé Lot 85",
+  "categorie": "Textile",
+  "poids_kg": 4.36,
+  "prix_unitaire": 308.99,
+  "fournisseurs": [
+   "FOU-059"
+  ],
+  "empreinte_kgco2e_unite": 17.92
+ },
+ {
+  "sku": "SKU-0086",
+  "libelle": "Pâtes Lot 86",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 9.58,
+  "prix_unitaire": 60.8,
+  "fournisseurs": [
+   "FOU-003"
+  ],
+  "empreinte_kgco2e_unite": 6.11
+ },
+ {
+  "sku": "SKU-0087",
+  "libelle": "Veste technique Lot 87",
+  "categorie": "Textile",
+  "poids_kg": 10.61,
+  "prix_unitaire": 68.58,
+  "fournisseurs": [
+   "FOU-013"
+  ],
+  "empreinte_kgco2e_unite": 5.36
+ },
+ {
+  "sku": "SKU-0088",
+  "libelle": "Veste technique Lot 88",
+  "categorie": "Textile",
+  "poids_kg": 1.17,
+  "prix_unitaire": 353.06,
+  "fournisseurs": [
+   "FOU-065"
+  ],
+  "empreinte_kgco2e_unite": 22.58
+ },
+ {
+  "sku": "SKU-0089",
+  "libelle": "Sucre Lot 89",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 16.55,
+  "prix_unitaire": 406.04,
+  "fournisseurs": [
+   "FOU-070"
+  ],
+  "empreinte_kgco2e_unite": 24.83
+ },
+ {
+  "sku": "SKU-0090",
+  "libelle": "Panneau bois Lot 90",
+  "categorie": "Bricolage",
+  "poids_kg": 13.15,
+  "prix_unitaire": 167.61,
+  "fournisseurs": [
+   "FOU-006"
+  ],
+  "empreinte_kgco2e_unite": 20.94
+ },
+ {
+  "sku": "SKU-0091",
+  "libelle": "Câble USB-C Lot 91",
+  "categorie": "Électronique",
+  "poids_kg": 23.47,
+  "prix_unitaire": 217.73,
+  "fournisseurs": [
+   "FOU-049"
+  ],
+  "empreinte_kgco2e_unite": 10.55
+ },
+ {
+  "sku": "SKU-0092",
+  "libelle": "Perceuse Lot 92",
+  "categorie": "Bricolage",
+  "poids_kg": 10.75,
+  "prix_unitaire": 115.65,
+  "fournisseurs": [
+   "FOU-030"
+  ],
+  "empreinte_kgco2e_unite": 27.31
+ },
+ {
+  "sku": "SKU-0093",
+  "libelle": "Farine Lot 93",
+  "categorie": "Alimentaire sec",
+  "poids_kg": 15.04,
+  "prix_unitaire": 245.36,
+  "fournisseurs": [
+   "FOU-033"
+  ],
+  "empreinte_kgco2e_unite": 5.71
+ },
+ {
+  "sku": "SKU-0094",
+  "libelle": "Perceuse Lot 94",
+  "categorie": "Bricolage",
+  "poids_kg": 14.53,
+  "prix_unitaire": 54.35,
+  "fournisseurs": [
+   "FOU-001"
+  ],
+  "empreinte_kgco2e_unite": 11.28
+ },
+ {
+  "sku": "SKU-0095",
+  "libelle": "Légumes bio Lot 95",
+  "categorie": "Frais",
+  "poids_kg": 10.34,
+  "prix_unitaire": 49.3,
+  "fournisseurs": [
+   "FOU-055"
+  ],
+  "empreinte_kgco2e_unite": 19.56
+ },
+ {
+  "sku": "SKU-0096",
+  "libelle": "Dentifrice Lot 96",
+  "categorie": "Hygiène",
+  "poids_kg": 21.4,
+  "prix_unitaire": 191.47,
+  "fournisseurs": [
+   "FOU-047"
+  ],
+  "empreinte_kgco2e_unite": 18.38
+ },
+ {
+  "sku": "SKU-0097",
+  "libelle": "Panneau bois Lot 97",
+  "categorie": "Bricolage",
+  "poids_kg": 18.92,
+  "prix_unitaire": 186.83,
+  "fournisseurs": [
+   "FOU-062"
+  ],
+  "empreinte_kgco2e_unite": 5.4
+ },
+ {
+  "sku": "SKU-0098",
+  "libelle": "Veste technique Lot 98",
+  "categorie": "Textile",
+  "poids_kg": 12.2,
+  "prix_unitaire": 444.85,
+  "fournisseurs": [
+   "FOU-045"
+  ],
+  "empreinte_kgco2e_unite": 23.24
+ },
+ {
+  "sku": "SKU-0099",
+  "libelle": "Câble USB-C Lot 99",
+  "categorie": "Électronique",
+  "poids_kg": 21.4,
+  "prix_unitaire": 297.19,
+  "fournisseurs": [
+   "FOU-030"
+  ],
+  "empreinte_kgco2e_unite": 13.43
+ },
+ {
+  "sku": "SKU-0100",
+  "libelle": "Peinture acrylique Lot 100",
+  "categorie": "Bricolage",
+  "poids_kg": 2.69,
+  "prix_unitaire": 229.49,
+  "fournisseurs": [
+   "FOU-044"
+  ],
+  "empreinte_kgco2e_unite": 24.04
+ }
+]

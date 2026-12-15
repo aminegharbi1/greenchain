@@ -1,0 +1,2161 @@
+[
+ {
+  "site_id": "PORT-001",
+  "type": "PORT",
+  "nom": "Terminal portuaire de Le Havre",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.494,
+   "lon": 0.108
+  },
+  "capacite_palettes": 54592,
+  "equipements": [
+   "portique",
+   "terminal conteneurs",
+   "terminal ferroviaire"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": true
+  }
+ },
+ {
+  "site_id": "PORT-002",
+  "type": "PORT",
+  "nom": "Terminal portuaire de Marseille",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.296,
+   "lon": 5.37
+  },
+  "capacite_palettes": 43278,
+  "equipements": [
+   "portique",
+   "terminal conteneurs",
+   "terminal ferroviaire"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": true
+  }
+ },
+ {
+  "site_id": "PORT-003",
+  "type": "PORT",
+  "nom": "Terminal portuaire de Dunkerque",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.034,
+   "lon": 2.377
+  },
+  "capacite_palettes": 76048,
+  "equipements": [
+   "portique",
+   "terminal conteneurs",
+   "terminal ferroviaire"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": true
+  }
+ },
+ {
+  "site_id": "PORT-004",
+  "type": "PORT",
+  "nom": "Terminal portuaire de Fos-sur-Mer",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.438,
+   "lon": 4.945
+  },
+  "capacite_palettes": 72098,
+  "equipements": [
+   "portique",
+   "terminal conteneurs",
+   "terminal ferroviaire"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": true
+  }
+ },
+ {
+  "site_id": "PORT-005",
+  "type": "PORT",
+  "nom": "Terminal portuaire de Anvers",
+  "ville": "Anvers",
+  "region": "Flandre",
+  "pays": "BE",
+  "coord": {
+   "lat": 51.219,
+   "lon": 4.402
+  },
+  "capacite_palettes": 69256,
+  "equipements": [
+   "portique",
+   "terminal conteneurs",
+   "terminal ferroviaire"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": true
+  }
+ },
+ {
+  "site_id": "PORT-006",
+  "type": "PORT",
+  "nom": "Terminal portuaire de Nantes",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.218,
+   "lon": -1.554
+  },
+  "capacite_palettes": 58289,
+  "equipements": [
+   "portique",
+   "terminal conteneurs",
+   "terminal ferroviaire"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": true
+  }
+ },
+ {
+  "site_id": "PORT-007",
+  "type": "PORT",
+  "nom": "Terminal portuaire de Bordeaux",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.838,
+   "lon": -0.579
+  },
+  "capacite_palettes": 53434,
+  "equipements": [
+   "portique",
+   "terminal conteneurs",
+   "terminal ferroviaire"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": true
+  }
+ },
+ {
+  "site_id": "ENT-001",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Paris 1",
+  "ville": "Paris",
+  "region": "Île-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.9048,
+   "lon": 2.5028
+  },
+  "capacite_palettes": 32651,
+  "equipements": [
+   "mezzanine"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "certification_site": "HQE"
+ },
+ {
+  "site_id": "ENT-002",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Lyon 2",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.688,
+   "lon": 4.8381
+  },
+  "capacite_palettes": 18031,
+  "equipements": [
+   "mezzanine"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-003",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Marseille 3",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3504,
+   "lon": 5.339
+  },
+  "capacite_palettes": 32696,
+  "equipements": [
+   "mezzanine",
+   "panneaux solaires",
+   "quais frigorifiques",
+   "zone ADR"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1593,
+   "part_renouvelable": 65
+  },
+  "certification_site": "BREEAM Very Good"
+ },
+ {
+  "site_id": "ENT-004",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Lille 4",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.5215,
+   "lon": 3.0108
+  },
+  "capacite_palettes": 22335,
+  "equipements": [
+   "recharge camions électriques",
+   "panneaux solaires",
+   "mezzanine"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 377,
+   "part_renouvelable": 88
+  }
+ },
+ {
+  "site_id": "ENT-005",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Toulouse 5",
+  "ville": "Toulouse",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.7319,
+   "lon": 1.3973
+  },
+  "capacite_palettes": 28700,
+  "equipements": [
+   "recharge camions électriques",
+   "chambre froide négative",
+   "mezzanine"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-006",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Bordeaux 6",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.8933,
+   "lon": -0.7537
+  },
+  "capacite_palettes": 10229,
+  "equipements": [
+   "recharge camions électriques",
+   "panneaux solaires"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1153,
+   "part_renouvelable": 42
+  }
+ },
+ {
+  "site_id": "ENT-007",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Nantes 7",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2054,
+   "lon": -1.4255
+  },
+  "capacite_palettes": 18730,
+  "equipements": [
+   "panneaux solaires",
+   "recharge camions électriques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1293,
+   "part_renouvelable": 39
+  }
+ },
+ {
+  "site_id": "ENT-008",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Strasbourg 8",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.4841,
+   "lon": 7.8401
+  },
+  "capacite_palettes": 22691,
+  "equipements": [
+   "robotisation",
+   "recharge camions électriques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-009",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Rennes 9",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.1548,
+   "lon": -1.6561
+  },
+  "capacite_palettes": 7103,
+  "equipements": [
+   "recharge camions électriques",
+   "quais frigorifiques",
+   "zone ADR"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-010",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Le Havre 10",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.4673,
+   "lon": -0.0589
+  },
+  "capacite_palettes": 30928,
+  "equipements": [
+   "zone ADR",
+   "chambre froide négative",
+   "robotisation"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-011",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Rouen 11",
+  "ville": "Rouen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.4816,
+   "lon": 0.9616
+  },
+  "capacite_palettes": 41789,
+  "equipements": [
+   "zone ADR",
+   "chambre froide négative"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-012",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Dunkerque 12",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.1008,
+   "lon": 2.3495
+  },
+  "capacite_palettes": 10957,
+  "equipements": [
+   "panneaux solaires",
+   "zone ADR",
+   "chambre froide négative",
+   "robotisation"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 392,
+   "part_renouvelable": 44
+  },
+  "certification_site": "HQE"
+ },
+ {
+  "site_id": "ENT-013",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Metz 13",
+  "ville": "Metz",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.1979,
+   "lon": 6.1461
+  },
+  "capacite_palettes": 30009,
+  "equipements": [
+   "robotisation"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-014",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Nancy 14",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6834,
+   "lon": 6.0884
+  },
+  "capacite_palettes": 12507,
+  "equipements": [
+   "chambre froide négative"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-015",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Dijon 15",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.332,
+   "lon": 4.9513
+  },
+  "capacite_palettes": 15365,
+  "equipements": [
+   "quais frigorifiques",
+   "panneaux solaires",
+   "robotisation"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 2058,
+   "part_renouvelable": 30
+  }
+ },
+ {
+  "site_id": "ENT-016",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Clermont-Ferrand 16",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.8796,
+   "lon": 2.996
+  },
+  "capacite_palettes": 24558,
+  "equipements": [
+   "mezzanine",
+   "quais frigorifiques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-017",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Montpellier 17",
+  "ville": "Montpellier",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.6131,
+   "lon": 3.7612
+  },
+  "capacite_palettes": 39757,
+  "equipements": [
+   "recharge camions électriques",
+   "zone ADR",
+   "mezzanine"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-018",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Nice 18",
+  "ville": "Nice",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.7367,
+   "lon": 7.2576
+  },
+  "capacite_palettes": 25153,
+  "equipements": [
+   "panneaux solaires"
+  ],
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1180,
+   "part_renouvelable": 37
+  },
+  "certification_site": "LEED Gold"
+ },
+ {
+  "site_id": "ENT-019",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Grenoble 19",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.3088,
+   "lon": 5.5646
+  },
+  "capacite_palettes": 13414,
+  "equipements": [
+   "recharge camions électriques",
+   "quais frigorifiques",
+   "mezzanine",
+   "zone ADR"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-020",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Tours 20",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.5148,
+   "lon": 0.5562
+  },
+  "capacite_palettes": 31148,
+  "equipements": [
+   "zone ADR",
+   "mezzanine",
+   "recharge camions électriques",
+   "panneaux solaires"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1729,
+   "part_renouvelable": 86
+  }
+ },
+ {
+  "site_id": "ENT-021",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Orléans 21",
+  "ville": "Orléans",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8899,
+   "lon": 1.812
+  },
+  "capacite_palettes": 6378,
+  "equipements": [
+   "panneaux solaires"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 2468,
+   "part_renouvelable": 59
+  }
+ },
+ {
+  "site_id": "ENT-022",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Reims 22",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.1248,
+   "lon": 4.1119
+  },
+  "capacite_palettes": 9417,
+  "equipements": [
+   "zone ADR"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-023",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Amiens 23",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.9912,
+   "lon": 2.1309
+  },
+  "capacite_palettes": 36812,
+  "equipements": [
+   "panneaux solaires",
+   "chambre froide négative"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1077,
+   "part_renouvelable": 99
+  },
+  "certification_site": "LEED Gold"
+ },
+ {
+  "site_id": "ENT-024",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Caen 24",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.2036,
+   "lon": -0.4698
+  },
+  "capacite_palettes": 11352,
+  "equipements": [
+   "recharge camions électriques",
+   "robotisation",
+   "zone ADR",
+   "quais frigorifiques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-025",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Brest 25",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.3506,
+   "lon": -4.5202
+  },
+  "capacite_palettes": 11449,
+  "equipements": [
+   "chambre froide négative"
+  ],
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "certification_site": "LEED Gold"
+ },
+ {
+  "site_id": "ENT-026",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Limoges 26",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7906,
+   "lon": 1.4001
+  },
+  "capacite_palettes": 40146,
+  "equipements": [
+   "zone ADR",
+   "recharge camions électriques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-027",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Poitiers 27",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.5589,
+   "lon": 0.2548
+  },
+  "capacite_palettes": 34041,
+  "equipements": [
+   "recharge camions électriques",
+   "quais frigorifiques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-028",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Perpignan 28",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.7952,
+   "lon": 2.7403
+  },
+  "capacite_palettes": 20491,
+  "equipements": [
+   "quais frigorifiques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "certification_site": "BREEAM Very Good"
+ },
+ {
+  "site_id": "ENT-029",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Avignon 29",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.944,
+   "lon": 4.9463
+  },
+  "capacite_palettes": 29836,
+  "equipements": [
+   "zone ADR"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "certification_site": "BREEAM Very Good"
+ },
+ {
+  "site_id": "ENT-030",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Saint-Étienne 30",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.3765,
+   "lon": 4.4963
+  },
+  "capacite_palettes": 15144,
+  "equipements": [
+   "panneaux solaires",
+   "robotisation",
+   "mezzanine",
+   "chambre froide négative"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 977,
+   "part_renouvelable": 67
+  },
+  "certification_site": "HQE"
+ },
+ {
+  "site_id": "ENT-031",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Le Mans 31",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0274,
+   "lon": 0.2152
+  },
+  "capacite_palettes": 36246,
+  "equipements": [
+   "quais frigorifiques",
+   "recharge camions électriques",
+   "mezzanine"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-032",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Mulhouse 32",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8453,
+   "lon": 7.2042
+  },
+  "capacite_palettes": 17178,
+  "equipements": [
+   "recharge camions électriques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "certification_site": "HQE"
+ },
+ {
+  "site_id": "ENT-033",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Valence 33",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9804,
+   "lon": 4.7902
+  },
+  "capacite_palettes": 21135,
+  "equipements": [
+   "mezzanine"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-034",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Fos-sur-Mer 34",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3136,
+   "lon": 4.7842
+  },
+  "capacite_palettes": 20642,
+  "equipements": [
+   "panneaux solaires",
+   "zone ADR",
+   "recharge camions électriques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1287,
+   "part_renouvelable": 80
+  },
+  "certification_site": "LEED Gold"
+ },
+ {
+  "site_id": "ENT-035",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Tours 35",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.3824,
+   "lon": 0.85
+  },
+  "capacite_palettes": 35034,
+  "equipements": [
+   "quais frigorifiques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-036",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Milan 36",
+  "ville": "Milan",
+  "region": "Lombardie",
+  "pays": "IT",
+  "coord": {
+   "lat": 45.5981,
+   "lon": 9.0259
+  },
+  "capacite_palettes": 13680,
+  "equipements": [
+   "mezzanine",
+   "panneaux solaires"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 1629,
+   "part_renouvelable": 38
+  }
+ },
+ {
+  "site_id": "ENT-037",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Caen 37",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.1249,
+   "lon": -0.3948
+  },
+  "capacite_palettes": 5512,
+  "equipements": [
+   "mezzanine",
+   "chambre froide négative",
+   "recharge camions électriques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "ENT-038",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Madrid 38",
+  "ville": "Madrid",
+  "region": "Madrid",
+  "pays": "ES",
+  "coord": {
+   "lat": 40.3628,
+   "lon": -3.6412
+  },
+  "capacite_palettes": 12014,
+  "equipements": [
+   "panneaux solaires",
+   "quais frigorifiques"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 2466,
+   "part_renouvelable": 49
+  },
+  "certification_site": "LEED Gold"
+ },
+ {
+  "site_id": "ENT-039",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Nancy 39",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.7508,
+   "lon": 6.07
+  },
+  "capacite_palettes": 8329,
+  "equipements": [
+   "mezzanine",
+   "robotisation",
+   "panneaux solaires"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": true,
+   "maritime": false
+  },
+  "energie": {
+   "photovoltaique_kwc": 578,
+   "part_renouvelable": 84
+  }
+ },
+ {
+  "site_id": "ENT-040",
+  "type": "ENTREPOT",
+  "nom": "Entrepôt Marseille 40",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.1618,
+   "lon": 5.4743
+  },
+  "capacite_palettes": 41154,
+  "equipements": [
+   "zone ADR",
+   "chambre froide négative",
+   "robotisation"
+  ],
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-001",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Paris 1",
+  "ville": "Paris",
+  "region": "Île-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6822,
+   "lon": 2.6373
+  },
+  "capacite_palettes": 6460,
+  "equipements": [
+   "flotte GNV"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-002",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Le Havre 2",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.4624,
+   "lon": -0.1857
+  },
+  "capacite_palettes": 3787,
+  "equipements": [
+   "consigne urbaine"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-003",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Nantes 3",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1521,
+   "lon": -1.5156
+  },
+  "capacite_palettes": 7965,
+  "equipements": [
+   "flotte GNV",
+   "tri automatique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-004",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Dunkerque 4",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.2058,
+   "lon": 2.0724
+  },
+  "capacite_palettes": 6833,
+  "equipements": [
+   "vélos-cargos",
+   "tri automatique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-005",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Nantes 5",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1651,
+   "lon": -1.8497
+  },
+  "capacite_palettes": 4655,
+  "equipements": [
+   "tri automatique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-006",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Dijon 6",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1972,
+   "lon": 5.1436
+  },
+  "capacite_palettes": 4064,
+  "equipements": [
+   "consigne urbaine",
+   "cross-dock"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-007",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Valence 7",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.8878,
+   "lon": 5.2004
+  },
+  "capacite_palettes": 5192,
+  "equipements": [
+   "cross-dock",
+   "flotte électrique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-008",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Montpellier 8",
+  "ville": "Montpellier",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.403,
+   "lon": 3.9389
+  },
+  "capacite_palettes": 3631,
+  "equipements": [
+   "consigne urbaine",
+   "vélos-cargos",
+   "cross-dock"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-009",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Metz 9",
+  "ville": "Metz",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.0085,
+   "lon": 6.3098
+  },
+  "capacite_palettes": 813,
+  "equipements": [
+   "flotte GNV",
+   "tri automatique",
+   "consigne urbaine"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-010",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Reims 10",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3135,
+   "lon": 4.1367
+  },
+  "capacite_palettes": 1820,
+  "equipements": [
+   "consigne urbaine",
+   "flotte GNV",
+   "flotte électrique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-011",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Limoges 11",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.9228,
+   "lon": 1.2959
+  },
+  "capacite_palettes": 2371,
+  "equipements": [
+   "flotte électrique",
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-012",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Dunkerque 12",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.086,
+   "lon": 2.2494
+  },
+  "capacite_palettes": 5288,
+  "equipements": [
+   "consigne urbaine"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-013",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Orléans 13",
+  "ville": "Orléans",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8872,
+   "lon": 1.8719
+  },
+  "capacite_palettes": 2550,
+  "equipements": [
+   "vélos-cargos",
+   "tri automatique",
+   "cross-dock"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-014",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Reims 14",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.0748,
+   "lon": 4.3217
+  },
+  "capacite_palettes": 2724,
+  "equipements": [
+   "consigne urbaine",
+   "tri automatique",
+   "flotte GNV"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-015",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Clermont-Ferrand 15",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.996,
+   "lon": 3.1583
+  },
+  "capacite_palettes": 7095,
+  "equipements": [
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-016",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Metz 16",
+  "ville": "Metz",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.2174,
+   "lon": 6.1016
+  },
+  "capacite_palettes": 4073,
+  "equipements": [
+   "tri automatique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-017",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Nantes 17",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.3434,
+   "lon": -1.7342
+  },
+  "capacite_palettes": 7387,
+  "equipements": [
+   "flotte GNV",
+   "vélos-cargos",
+   "cross-dock"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-018",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Strasbourg 18",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.5534,
+   "lon": 7.9452
+  },
+  "capacite_palettes": 6268,
+  "equipements": [
+   "flotte GNV",
+   "flotte électrique",
+   "consigne urbaine"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-019",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Valence 19",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9,
+   "lon": 5.1528
+  },
+  "capacite_palettes": 4452,
+  "equipements": [
+   "flotte électrique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-020",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Clermont-Ferrand 20",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.9311,
+   "lon": 2.9443
+  },
+  "capacite_palettes": 7170,
+  "equipements": [
+   "vélos-cargos",
+   "tri automatique",
+   "consigne urbaine"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-021",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Grenoble 21",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.0684,
+   "lon": 5.6188
+  },
+  "capacite_palettes": 5224,
+  "equipements": [
+   "tri automatique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-022",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Le Havre 22",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.587,
+   "lon": -0.1713
+  },
+  "capacite_palettes": 4139,
+  "equipements": [
+   "flotte GNV",
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-023",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Poitiers 23",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.5302,
+   "lon": 0.5129
+  },
+  "capacite_palettes": 6497,
+  "equipements": [
+   "flotte GNV"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-024",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Amiens 24",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.8033,
+   "lon": 2.2255
+  },
+  "capacite_palettes": 7646,
+  "equipements": [
+   "flotte GNV",
+   "flotte électrique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-025",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Mulhouse 25",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.6236,
+   "lon": 7.2949
+  },
+  "capacite_palettes": 1037,
+  "equipements": [
+   "consigne urbaine",
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-026",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Saint-Étienne 26",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.629,
+   "lon": 4.6952
+  },
+  "capacite_palettes": 5175,
+  "equipements": [
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-027",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Lyon 27",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.5766,
+   "lon": 4.7902
+  },
+  "capacite_palettes": 7901,
+  "equipements": [
+   "tri automatique",
+   "cross-dock"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-028",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Nancy 28",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6716,
+   "lon": 6.0798
+  },
+  "capacite_palettes": 3905,
+  "equipements": [
+   "vélos-cargos",
+   "consigne urbaine"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-029",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Lille 29",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.8542,
+   "lon": 2.9608
+  },
+  "capacite_palettes": 6125,
+  "equipements": [
+   "flotte électrique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-030",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Clermont-Ferrand 30",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6426,
+   "lon": 2.7796
+  },
+  "capacite_palettes": 2048,
+  "equipements": [
+   "tri automatique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-031",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Nancy 31",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6762,
+   "lon": 6.0277
+  },
+  "capacite_palettes": 3821,
+  "equipements": [
+   "flotte GNV"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-032",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Strasbourg 32",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6981,
+   "lon": 7.5365
+  },
+  "capacite_palettes": 3348,
+  "equipements": [
+   "flotte GNV"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-033",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Brest 33",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.3434,
+   "lon": -4.3482
+  },
+  "capacite_palettes": 1422,
+  "equipements": [
+   "flotte électrique",
+   "tri automatique",
+   "cross-dock"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-034",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Tours 34",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.5518,
+   "lon": 0.7494
+  },
+  "capacite_palettes": 1791,
+  "equipements": [
+   "cross-dock",
+   "consigne urbaine",
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-035",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Valence 35",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9995,
+   "lon": 4.5796
+  },
+  "capacite_palettes": 4241,
+  "equipements": [
+   "cross-dock",
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-036",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Saint-Étienne 36",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.5334,
+   "lon": 4.3456
+  },
+  "capacite_palettes": 6811,
+  "equipements": [
+   "flotte électrique",
+   "consigne urbaine",
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-037",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Nice 37",
+  "ville": "Nice",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.63,
+   "lon": 7.0989
+  },
+  "capacite_palettes": 1509,
+  "equipements": [
+   "vélos-cargos",
+   "tri automatique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-038",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Brest 38",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.3163,
+   "lon": -4.4896
+  },
+  "capacite_palettes": 3462,
+  "equipements": [
+   "vélos-cargos"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "20:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-039",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Amiens 39",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.0282,
+   "lon": 2.1937
+  },
+  "capacite_palettes": 5683,
+  "equipements": [
+   "consigne urbaine",
+   "flotte GNV",
+   "cross-dock"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "23:30"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "site_id": "PLT-040",
+  "type": "PLATEFORME",
+  "nom": "Plateforme Bordeaux 40",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.7215,
+   "lon": -0.639
+  },
+  "capacite_palettes": 5348,
+  "equipements": [
+   "flotte électrique"
+  ],
+  "horaires": {
+   "ouverture": "05:00",
+   "fermeture": "22:00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ }
+]

@@ -1,0 +1,497 @@
+{
+ "source": "neo4j",
+ "graphe": {
+  "noeuds": 357,
+  "troncons": 1452
+ },
+ "moyennes_normalisation": {
+  "cout_eur": 153.2,
+  "duree_h": 4.73,
+  "co2_kg": 85.1
+ },
+ "dijkstra": {
+  "cout_eur": {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-013",
+    "ENT-022",
+    "ENT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 7,
+   "modes": [
+    "RAIL",
+    "FLUVIAL",
+    "RAIL",
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1092.59,
+   "duree_h": 55.45,
+   "co2_kg": 503.74,
+   "distance_km": 1012.7,
+   "valeur_optimisee": 1092.59,
+   "temps_calcul_ms": 0.7,
+   "validation_bellman_ford": true
+  },
+  "duree_h": {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-013",
+    "ENT-022",
+    "PLT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 7,
+   "modes": [
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1285.26,
+   "duree_h": 21.57,
+   "co2_kg": 862.23,
+   "distance_km": 958.0,
+   "valeur_optimisee": 21.57,
+   "temps_calcul_ms": 0.29,
+   "validation_bellman_ford": true
+  },
+  "co2_kg": {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-013",
+    "ENT-022",
+    "ENT-001",
+    "ENT-023",
+    "ENT-011",
+    "ENT-010",
+    "PORT-001",
+    "PORT-006",
+    "ENT-007",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 12,
+   "modes": [
+    "RAIL",
+    "RAIL",
+    "RAIL",
+    "RAIL",
+    "RAIL",
+    "RAIL",
+    "RAIL",
+    "ROUTE",
+    "MARITIME",
+    "RAIL",
+    "RAIL",
+    "ROUTE"
+   ],
+   "cout_eur": 1475.41,
+   "duree_h": 109.3,
+   "co2_kg": 341.97,
+   "distance_km": 1704.9,
+   "valeur_optimisee": 341.97,
+   "temps_calcul_ms": 0.29,
+   "validation_bellman_ford": true
+  },
+  "score": {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-013",
+    "ENT-022",
+    "PLT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 7,
+   "modes": [
+    "RAIL",
+    "ROUTE",
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1152.73,
+   "duree_h": 34.7,
+   "co2_kg": 625.9,
+   "distance_km": 971.7,
+   "valeur_optimisee": 7.407,
+   "temps_calcul_ms": 0.28,
+   "validation_bellman_ford": true
+  },
+  "sauts_bfs": {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-013",
+    "ENT-022",
+    "ENT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 7,
+   "modes": [
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1299.82,
+   "duree_h": 22.08,
+   "co2_kg": 883.34,
+   "distance_km": 981.5
+  }
+ },
+ "yen": [
+  {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-013",
+    "ENT-022",
+    "PLT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 7,
+   "modes": [
+    "RAIL",
+    "ROUTE",
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1152.73,
+   "duree_h": 34.7,
+   "co2_kg": 625.9,
+   "distance_km": 971.7
+  },
+  {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "PLT-016",
+    "PLT-014",
+    "PLT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 7,
+   "modes": [
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1207.03,
+   "duree_h": 27.69,
+   "co2_kg": 750.12,
+   "distance_km": 959.9
+  },
+  {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-013",
+    "ENT-022",
+    "ENT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 7,
+   "modes": [
+    "RAIL",
+    "ROUTE",
+    "RAIL",
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1122.71,
+   "duree_h": 41.81,
+   "co2_kg": 543.33,
+   "distance_km": 1001.2
+  },
+  {
+   "chemin": [
+    "FOU-001",
+    "ENT-032",
+    "ENT-015",
+    "PLT-006",
+    "PLT-026",
+    "PLT-036",
+    "PLT-020",
+    "PLT-011",
+    "CLI-100"
+   ],
+   "sauts": 8,
+   "modes": [
+    "ROUTE",
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1233.58,
+   "duree_h": 29.25,
+   "co2_kg": 730.73,
+   "distance_km": 992.3
+  },
+  {
+   "chemin": [
+    "FOU-001",
+    "ENT-014",
+    "ENT-039",
+    "ENT-013",
+    "ENT-022",
+    "PLT-001",
+    "PLT-013",
+    "PLT-023",
+    "CLI-100"
+   ],
+   "sauts": 8,
+   "modes": [
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "RAIL",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE",
+    "ROUTE"
+   ],
+   "cout_eur": 1211.18,
+   "duree_h": 35.94,
+   "co2_kg": 626.21,
+   "distance_km": 972.0
+  }
+ ],
+ "centralite": {
+  "top_betweenness": [
+   {
+    "site_id": "PLT-023",
+    "type": "PLATEFORME",
+    "ville": "Poitiers",
+    "betweenness": 0.0732,
+    "degre": 0.1124,
+    "rang_degre": 2
+   },
+   {
+    "site_id": "PLT-001",
+    "type": "PLATEFORME",
+    "ville": "Paris",
+    "betweenness": 0.0691,
+    "degre": 0.0393,
+    "rang_degre": 62
+   },
+   {
+    "site_id": "PLT-035",
+    "type": "PLATEFORME",
+    "ville": "Valence",
+    "betweenness": 0.0665,
+    "degre": 0.0927,
+    "rang_degre": 5
+   },
+   {
+    "site_id": "PLT-013",
+    "type": "PLATEFORME",
+    "ville": "Orléans",
+    "betweenness": 0.0655,
+    "degre": 0.0646,
+    "rang_degre": 16
+   },
+   {
+    "site_id": "PLT-036",
+    "type": "PLATEFORME",
+    "ville": "Saint-Étienne",
+    "betweenness": 0.0625,
+    "degre": 0.0421,
+    "rang_degre": 58
+   },
+   {
+    "site_id": "PLT-011",
+    "type": "PLATEFORME",
+    "ville": "Limoges",
+    "betweenness": 0.0604,
+    "degre": 0.0758,
+    "rang_degre": 9
+   },
+   {
+    "site_id": "PLT-020",
+    "type": "PLATEFORME",
+    "ville": "Clermont-Ferrand",
+    "betweenness": 0.0525,
+    "degre": 0.0478,
+    "rang_degre": 46
+   },
+   {
+    "site_id": "PLT-024",
+    "type": "PLATEFORME",
+    "ville": "Amiens",
+    "betweenness": 0.047,
+    "degre": 0.0815,
+    "rang_degre": 7
+   },
+   {
+    "site_id": "ENT-027",
+    "type": "ENTREPOT",
+    "ville": "Poitiers",
+    "betweenness": 0.0415,
+    "degre": 0.0646,
+    "rang_degre": 15
+   },
+   {
+    "site_id": "PLT-026",
+    "type": "PLATEFORME",
+    "ville": "Saint-Étienne",
+    "betweenness": 0.0408,
+    "degre": 0.0449,
+    "rang_degre": 52
+   }
+  ],
+  "top_degre": [
+   {
+    "site_id": "PLT-008",
+    "degre": 0.1348,
+    "betweenness": 0.0237
+   },
+   {
+    "site_id": "PLT-023",
+    "degre": 0.1124,
+    "betweenness": 0.0732
+   },
+   {
+    "site_id": "PLT-034",
+    "degre": 0.1096,
+    "betweenness": 0.0401
+   },
+   {
+    "site_id": "PLT-007",
+    "degre": 0.1067,
+    "betweenness": 0.0204
+   },
+   {
+    "site_id": "PLT-035",
+    "degre": 0.0927,
+    "betweenness": 0.0665
+   },
+   {
+    "site_id": "PLT-019",
+    "degre": 0.0815,
+    "betweenness": 0.0099
+   },
+   {
+    "site_id": "PLT-024",
+    "degre": 0.0815,
+    "betweenness": 0.047
+   },
+   {
+    "site_id": "PLT-017",
+    "degre": 0.0787,
+    "betweenness": 0.0144
+   },
+   {
+    "site_id": "PLT-011",
+    "degre": 0.0758,
+    "betweenness": 0.0604
+   },
+   {
+    "site_id": "PLT-002",
+    "degre": 0.073,
+    "betweenness": 0.0154
+   }
+  ],
+  "recouvrement_top10": 4,
+  "spearman_betweenness_degre": 0.458,
+  "approximation_k100": {
+   "temps_exact_ms": 121,
+   "temps_approx_ms": 36,
+   "recouvrement_top10": 9
+  }
+ },
+ "ruptures": [
+  {
+   "site_ferme": "PLT-023",
+   "type": "PLATEFORME",
+   "paires_testees": 300,
+   "paires_impactees": 70,
+   "paires_coupees": 3,
+   "hausse_moyenne_pct": 14.4,
+   "hausse_max_pct": 100.2,
+   "strategie": "betweenness #1"
+  },
+  {
+   "site_ferme": "PLT-001",
+   "type": "PLATEFORME",
+   "paires_testees": 300,
+   "paires_impactees": 55,
+   "paires_coupees": 0,
+   "hausse_moyenne_pct": 14.8,
+   "hausse_max_pct": 98.4,
+   "strategie": "betweenness #2"
+  },
+  {
+   "site_ferme": "PLT-008",
+   "type": "PLATEFORME",
+   "paires_testees": 300,
+   "paires_impactees": 28,
+   "paires_coupees": 2,
+   "hausse_moyenne_pct": 23.4,
+   "hausse_max_pct": 85.3,
+   "strategie": "degré #1"
+  },
+  {
+   "site_ferme": "ENT-015",
+   "type": "ENTREPOT",
+   "paires_testees": 300,
+   "paires_impactees": 7,
+   "paires_coupees": 0,
+   "hausse_moyenne_pct": 56.3,
+   "hausse_max_pct": 143.0,
+   "strategie": "hasard"
+  },
+  {
+   "site_ferme": "ENT-004",
+   "type": "ENTREPOT",
+   "paires_testees": 300,
+   "paires_impactees": 17,
+   "paires_coupees": 0,
+   "hausse_moyenne_pct": 7.6,
+   "hausse_max_pct": 24.1,
+   "strategie": "hasard"
+  }
+ ]
+}

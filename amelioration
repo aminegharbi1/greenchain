@@ -1,0 +1,561 @@
+Tu es un développeur senior Python spécialisé en Streamlit, UI/UX Design, Data Visualization et conception de dashboards professionnels SaaS.
+
+Tu as accès à l'intégralité de mon projet GreenChain — Sustainable Supply Chain Optimization & Carbon Intelligence Platform.
+
+Ta mission est de réaliser une refonte complète du design et de l'expérience utilisateur de l'application existante afin d'obtenir une plateforme professionnelle, moderne, élégante, cohérente et agréable à utiliser.
+
+## 1. Contraintes strictes
+
+- Conserver impérativement la stack technique actuelle.
+- Conserver Python et Streamlit.
+- Conserver MongoDB, Neo4j, NetworkX, Matplotlib et Docker.
+- Ne pas migrer vers React, FastAPI, Django ou un autre framework.
+- Ne pas modifier les algorithmes Dijkstra, Yen et Betweenness Centrality.
+- Ne pas modifier les modèles de données MongoDB et Neo4j.
+- Ne pas modifier la logique métier.
+- Ne supprimer aucune fonctionnalité existante.
+- Conserver toutes les pages, requêtes, filtres, paramètres et fonctionnalités actuelles.
+- Ne pas remplacer les données réelles de l'application par des données statiques ou fictives supplémentaires.
+- Ne pas casser les connexions aux bases de données.
+- Ne pas ajouter de fonctionnalités métier inutiles.
+
+Tu peux utiliser les possibilités natives de Streamlit, du CSS personnalisé, du HTML sécurisé et des composants compatibles avec Streamlit pour améliorer l'interface, sans changer l'architecture principale.
+
+## 2. Analyse préalable du projet
+
+Avant toute modification :
+
+- Analyse l'intégralité du projet.
+- Identifie les fichiers responsables de l'interface utilisateur.
+- Analyse toutes les pages existantes.
+- Identifie les composants réutilisables.
+- Identifie les problèmes actuels de design, d'ergonomie, de navigation et de cohérence visuelle.
+- Comprends les interactions entre l'interface et la logique métier.
+- Vérifie les versions des dépendances existantes.
+
+Ensuite, réalise directement les modifications dans le code source. Ne te contente pas de proposer des recommandations ou de générer une simple maquette.
+
+## 3. Direction artistique
+
+Je souhaite un design inspiré des plateformes professionnelles de gestion logistique, Supply Chain Control Tower, Carbon Intelligence et Business Intelligence.
+
+Le résultat doit être :
+
+- Moderne.
+- Professionnel.
+- Minimaliste.
+- Premium.
+- Élégant.
+- Cohérent.
+- Fluide.
+- Lisible.
+- Adapté à une utilisation en entreprise.
+- Visuellement distinct d'une application Streamlit par défaut.
+
+L'application ne doit pas donner l'impression d'avoir été générée automatiquement par une intelligence artificielle.
+
+Évite absolument :
+
+- Les dégradés excessifs.
+- Les effets néon.
+- Les couleurs trop saturées.
+- Les emojis utilisés comme icônes principales.
+- Les cartes inutilement grandes.
+- Les titres disproportionnés.
+- Les ombres trop importantes.
+- Les animations excessives.
+- Les espaces vides inutiles.
+- La surcharge visuelle.
+- Les éléments purement décoratifs sans utilité.
+
+## 4. Design System
+
+Crée un véritable design system réutilisable dans toutes les pages.
+
+Utilise cette palette comme base, en l'ajustant si nécessaire pour garantir une bonne lisibilité :
+
+- Couleur principale : #059669
+- Vert foncé : #064E3B
+- Vert clair : #ECFDF5
+- Arrière-plan principal : #F8FAFC
+- Arrière-plan des cartes : #FFFFFF
+- Texte principal : #0F172A
+- Texte secondaire : #64748B
+- Bordures : #E2E8F0
+- Succès : #16A34A
+- Avertissement : #D97706
+- Danger : #DC2626
+- Information : #2563EB
+
+Utilise une typographie moderne telle qu'Inter, avec une police de secours locale.
+
+Uniformise :
+
+- Les tailles de police.
+- Les titres et sous-titres.
+- Les marges et espacements.
+- Les boutons.
+- Les cartes.
+- Les formulaires.
+- Les tableaux.
+- Les graphiques.
+- Les badges.
+- Les messages d'erreur.
+- Les infobulles.
+- Les bordures.
+- Les états actifs et inactifs.
+- Les effets de survol.
+
+Utilise des bordures fines, des coins légèrement arrondis et des ombres discrètes.
+
+Centralise les variables CSS pour faciliter les futures modifications.
+
+## 5. Refonte complète de la sidebar
+
+La sidebar est une priorité majeure.
+
+Je veux une sidebar professionnelle, moderne et personnalisée, et non la sidebar Streamlit par défaut.
+
+Elle doit contenir :
+
+- Un logo GreenChain simple et professionnel.
+- Le nom GreenChain.
+- Un sous-titre discret : Supply Chain Intelligence.
+- Des icônes cohérentes et professionnelles.
+- Des catégories de navigation.
+- Un indicateur visuel clair de la page active.
+- Des effets de survol élégants.
+- Des transitions fluides.
+- Une largeur adaptée.
+- Un mécanisme de réduction et d'ouverture compatible avec Streamlit.
+- Des indicateurs de connexion réels à MongoDB et Neo4j.
+
+Organise les pages existantes selon cette structure :
+
+PRINCIPAL
+- Tableau de bord
+
+INTELLIGENCE LOGISTIQUE
+- Optimisation des itinéraires
+- Sites critiques
+- Simulation de rupture
+
+ESPACE TECHNIQUE
+- MongoDB Explorer
+- Neo4j Explorer
+
+Adapte cette organisation aux pages réellement présentes dans le projet, sans en supprimer ni en inventer inutilement.
+
+La page active doit posséder un fond légèrement coloré, une icône mise en évidence et éventuellement une bordure latérale.
+
+Les éléments de navigation doivent être correctement alignés et conserver un espacement cohérent.
+
+En bas de la sidebar, affiche une section discrète présentant l'état réel des connexions aux bases de données.
+
+Ne simule jamais un état connecté si la base est indisponible.
+
+## 6. Création d'une navbar supérieure
+
+Ajoute une barre supérieure professionnelle, cohérente avec la sidebar.
+
+Elle peut contenir :
+
+- Le nom de la page actuelle.
+- Un fil d'Ariane.
+- Un bouton d'ouverture ou de réduction de la sidebar si techniquement possible.
+- Un bouton d'actualisation fonctionnel.
+- Un bouton d'export lorsque cette fonctionnalité existe.
+- Un indicateur de l'état du système.
+- La date de dernière actualisation réelle des données.
+
+La navbar doit rester compacte et ne pas occuper inutilement de place.
+
+Évite de dupliquer les liens de navigation de la sidebar.
+
+N'ajoute pas de boutons factices, de notifications fictives ou de faux profil utilisateur.
+
+## 7. Refonte du tableau de bord principal
+
+Transforme le dashboard en véritable tableau de bord décisionnel professionnel.
+
+Crée une hiérarchie visuelle claire :
+
+- En-tête de page.
+- Titre et description courte.
+- Indicateurs clés.
+- Visualisation du réseau.
+- Graphiques analytiques.
+- Informations complémentaires.
+
+Modernise les cartes KPI existantes.
+
+Chaque carte doit contenir, selon les données disponibles :
+
+- Une icône professionnelle.
+- Un libellé clair.
+- Une valeur principale.
+- Une unité.
+- Une information contextuelle pertinente.
+
+Les indicateurs doivent être calculés dynamiquement à partir des données existantes.
+
+Ne génère pas de faux pourcentages d'évolution.
+
+Améliore notamment la présentation des indicateurs concernant :
+
+- Les sites logistiques.
+- Les fournisseurs.
+- Les clients.
+- Les commandes.
+- Les tronçons de transport.
+- Les émissions de CO₂.
+
+Organise les graphiques dans une grille équilibrée.
+
+Améliore la présentation des commandes par statut, des émissions par région et de la carte du réseau.
+
+Utilise des titres explicites, des légendes propres et des couleurs cohérentes.
+
+## 8. Refonte de la page d'optimisation des itinéraires
+
+Cette page est l'une des fonctionnalités principales de GreenChain.
+
+Elle doit bénéficier d'un design particulièrement soigné.
+
+Organise l'interface autour de trois zones :
+
+### Zone de configuration
+
+Présente les paramètres existants dans un panneau compact :
+
+- Fournisseur.
+- Client.
+- Critère d'optimisation.
+- Coût.
+- Délai.
+- Émissions de CO₂.
+- Score multicritère.
+- Poids des critères.
+- Bouton de calcul.
+
+Les champs doivent être bien alignés et faciles à comprendre.
+
+### Zone de visualisation
+
+Accorde une place importante à la carte du réseau et à l'itinéraire sélectionné.
+
+Améliore :
+
+- La lisibilité des sites.
+- La distinction entre les types de nœuds.
+- La mise en évidence du chemin recommandé.
+- Les couleurs des modes de transport.
+- La légende.
+- Les informations contextuelles.
+- Le contraste.
+- La taille de la visualisation.
+
+Conserve Matplotlib et les visualisations existantes. Tu peux améliorer leur présentation ou exploiter les possibilités interactives compatibles avec la stack actuelle, sans supprimer les fonctionnalités existantes.
+
+### Zone des résultats
+
+Présente clairement :
+
+- Le coût total.
+- La durée totale.
+- Les émissions de CO₂.
+- Le nombre de tronçons.
+- Les modes de transport.
+- Le chemin recommandé.
+- Les itinéraires alternatifs calculés par Yen.
+
+Utilise des cartes, des badges et des tableaux comparatifs modernes.
+
+Mets en évidence le meilleur résultat selon chaque critère, uniquement à partir des résultats réellement calculés.
+
+## 9. Refonte de la page des sites critiques
+
+Crée une interface professionnelle d'analyse des risques logistiques.
+
+Améliore :
+
+- Le classement des sites critiques.
+- La présentation des scores de Betweenness Centrality.
+- La comparaison avec Degree Centrality.
+- Les graphiques en barres.
+- La carte des sites critiques.
+- Les tableaux de classement.
+- Les informations associées aux sites.
+
+Utilise des badges et des couleurs permettant de distinguer les niveaux de criticité lorsque ces niveaux sont réellement définis par les données ou la logique existante.
+
+Ne modifie pas les calculs de centralité.
+
+La page doit permettre de comprendre rapidement quels sites sont les plus importants et pourquoi.
+
+## 10. Refonte de la page de simulation de rupture
+
+Transforme cette page en interface d'analyse de résilience logistique.
+
+Organise-la autour des éléments suivants :
+
+- Sélection du site à fermer.
+- Paramètres de simulation existants.
+- Bouton de lancement.
+- Résumé des résultats.
+- Comparaison avant/après.
+- Itinéraires dégradés.
+- Itinéraires coupés.
+- Augmentation des délais.
+- Visualisation des chemins de contournement.
+
+Utilise une hiérarchie claire des couleurs :
+
+- Vert : situation normale.
+- Orange : dégradation.
+- Rouge : rupture ou indisponibilité.
+- Bleu ou gris : informations neutres.
+
+Ajoute des états de chargement pendant les calculs.
+
+La comparaison avant/après doit être immédiatement compréhensible.
+
+Ne modifie pas les résultats ni le fonctionnement de la simulation.
+
+## 11. Refonte des pages MongoDB et Neo4j
+
+Transforme ces pages en véritables espaces d'exploration technique.
+
+Pour MongoDB Explorer :
+
+- Modernise le sélecteur de requêtes.
+- Présente la description de chaque requête.
+- Améliore l'affichage du code MongoDB.
+- Utilise une coloration syntaxique.
+- Améliore les tableaux de résultats.
+- Présente clairement les pipelines d'agrégation.
+- Modernise la comparaison des performances avant/après index.
+
+Pour Neo4j Explorer :
+
+- Modernise le sélecteur de requêtes Cypher.
+- Améliore l'affichage du code Cypher.
+- Présente les résultats sous une forme lisible.
+- Améliore les visualisations de nœuds et de relations existantes.
+- Présente les résultats PROFILE de manière structurée.
+- Mets en évidence les différences de DB Hits et d'opérateurs avant/après index.
+
+Conserve toutes les requêtes existantes et leurs paramètres.
+
+L'objectif est que ces pages soient suffisamment professionnelles pour être utilisées pendant une soutenance académique.
+
+## 12. Animations et micro-interactions
+
+Ajoute des animations modernes, discrètes et fluides, compatibles avec Streamlit.
+
+Exemples :
+
+- Apparition progressive des contenus.
+- Transition légère lors du changement de page, lorsque cela est techniquement possible.
+- Animation d'ouverture et de fermeture de la sidebar.
+- Effet de survol sur les boutons.
+- Effet de survol léger sur les cartes.
+- Transition des couleurs.
+- Animation des indicateurs de chargement.
+- Skeleton loaders lorsque cela est pertinent.
+- Transitions des badges.
+- Retour visuel après une action réussie.
+
+Utilise principalement des transitions CSS de 150 à 250 ms.
+
+Les animations doivent améliorer l'expérience utilisateur, et non ralentir l'application.
+
+Respecte la préférence système prefers-reduced-motion.
+
+Évite les animations répétitives provoquées par les réexécutions de Streamlit.
+
+N'utilise pas de mécanismes JavaScript fragiles pour contourner le fonctionnement interne de Streamlit.
+
+## 13. Boutons, formulaires et tableaux
+
+Uniformise tous les composants.
+
+Les boutons principaux doivent utiliser la couleur verte de GreenChain.
+
+Les boutons secondaires doivent avoir une apparence plus discrète.
+
+Les actions dangereuses doivent être clairement identifiables.
+
+Améliore les tableaux existants :
+
+- En-têtes lisibles.
+- Alignement des valeurs numériques.
+- Formatage des montants.
+- Formatage des dates.
+- Unités cohérentes.
+- Badges de statut lorsque cela est possible.
+- Largeurs de colonnes adaptées.
+- Recherche et filtres existants.
+- Gestion des résultats vides.
+
+Améliore également les listes déroulantes, curseurs, cases à cocher, onglets et formulaires.
+
+Tous les composants doivent respecter le même design system.
+
+## 14. Graphiques et visualisations
+
+Modernise tous les graphiques existants sans modifier leurs données ni leurs résultats.
+
+Applique :
+
+- Une palette cohérente.
+- Des arrière-plans propres.
+- Des légendes discrètes.
+- Des axes lisibles.
+- Des titres bien positionnés.
+- Des grilles légères.
+- Des unités explicites.
+- Des tailles de police homogènes.
+- Des contrastes accessibles.
+- Une utilisation cohérente des couleurs par catégorie.
+
+Pour les graphiques Matplotlib, crée si nécessaire une configuration de style commune afin d'éviter les différences visuelles entre les pages.
+
+Les graphiques doivent être intégrés naturellement dans les cartes du dashboard.
+
+## 15. Responsive Design et accessibilité
+
+L'application doit être optimisée principalement pour les ordinateurs de bureau et les ordinateurs portables.
+
+Assure également une utilisation correcte sur les tablettes et les écrans plus petits, dans les limites de Streamlit.
+
+Vérifie :
+
+- Les débordements horizontaux.
+- Les textes tronqués.
+- La largeur des tableaux.
+- L'adaptation des colonnes.
+- Les tailles des cartes.
+- Les espacements.
+- La lisibilité.
+- Le contraste des couleurs.
+- Les états de focus clavier.
+- La taille des zones cliquables.
+
+Ne fixe pas inutilement les dimensions des composants.
+
+## 16. Personnalisation de Streamlit
+
+Exploite les possibilités de personnalisation de Streamlit.
+
+Configure si nécessaire :
+
+- .streamlit/config.toml
+- Le thème principal.
+- Les couleurs.
+- La typographie.
+- La largeur de l'application.
+- Les composants natifs.
+- Le CSS personnalisé.
+- Les composants réutilisables.
+
+Réduis l'apparence visuelle standard de Streamlit lorsque cela est possible et stable.
+
+Masque uniquement les éléments natifs inutiles qui peuvent être retirés sans casser les fonctionnalités, la navigation ou l'accessibilité.
+
+Privilégie les API publiques de Streamlit et évite les sélecteurs CSS internes fragiles dépendant d'une version particulière.
+
+Ne rends pas directement du contenu utilisateur non échappé dans du HTML personnalisé.
+
+## 17. Organisation et qualité du code
+
+Ne mets pas tout le CSS et toute la logique d'interface dans un seul fichier.
+
+Crée une organisation propre, adaptée à l'arborescence existante.
+
+Tu peux par exemple introduire une structure similaire à celle-ci :
+
+app/
+    dashboard.py
+    components/
+        sidebar.py
+        navbar.py
+        cards.py
+        charts.py
+        badges.py
+        loaders.py
+    styles/
+        theme.css
+        layout.css
+        components.css
+        animations.css
+    assets/
+        logo.svg
+        icons/
+    utils/
+        ui_helpers.py
+
+Cette structure est indicative. Adapte-la au projet réel sans déplacer inutilement les fichiers existants.
+
+Les composants doivent être réutilisables et maintenables.
+
+Évite la duplication du CSS.
+
+Ne modifie pas les fichiers backend et les algorithmes, sauf si une adaptation strictement nécessaire à l'affichage est indispensable. Dans ce cas, explique précisément la modification et préserve le comportement existant.
+
+## 18. Performance et stabilité
+
+Le nouveau design ne doit pas dégrader les performances de l'application.
+
+Vérifie notamment :
+
+- Les réexécutions Streamlit.
+- La conservation des sélections utilisateur.
+- Les résultats des calculs après navigation.
+- Les chargements des graphiques.
+- Les connexions aux bases.
+- Les dépendances ajoutées.
+- La compatibilité avec Docker.
+
+Utilise st.session_state et les mécanismes de cache uniquement lorsque cela est pertinent, sans introduire de données obsolètes ni modifier les résultats métier.
+
+Ne relance pas inutilement les algorithmes lors d'une simple interaction visuelle.
+
+## 19. Vérification finale obligatoire
+
+Après avoir effectué les modifications :
+
+- Lance l'application.
+- Vérifie toutes les pages existantes.
+- Teste la navigation.
+- Teste les boutons.
+- Teste les formulaires.
+- Vérifie les filtres.
+- Vérifie les graphiques.
+- Vérifie les connexions MongoDB et Neo4j.
+- Vérifie Dijkstra, Yen et Betweenness Centrality.
+- Vérifie la simulation de rupture.
+- Vérifie les requêtes MongoDB et Cypher.
+- Vérifie les mesures explain et PROFILE.
+- Exécute les tests existants.
+- Vérifie l'absence de régressions.
+- Corrige les erreurs introduites.
+- Inspecte visuellement chaque page dans le navigateur si les outils disponibles le permettent.
+
+Si possible, réalise des captures d'écran avant et après la refonte afin de vérifier la qualité visuelle.
+
+Ne prétends pas avoir effectué un test que tu n'as pas réellement exécuté.
+
+## 20. Résultat attendu
+
+Je veux obtenir une application GreenChain qui ressemble à une véritable plateforme SaaS professionnelle de gestion et d'intelligence logistique, tout en conservant intégralement sa stack Python + Streamlit et son fonctionnement actuel.
+
+Je veux un design personnalisé, avec une sidebar remarquable, une navbar moderne, des cartes KPI élégantes, des graphiques professionnels, des tableaux propres, des animations fluides et une excellente cohérence visuelle entre toutes les pages.
+
+Ne réalise pas uniquement quelques changements de couleurs. Effectue une véritable refonte UI/UX de l'ensemble de l'application.
+
+Travaille directement dans le projet, prends les décisions de design nécessaires et termine l'intégralité de la refonte.
+
+À la fin, fournis un résumé des modifications réalisées, des fichiers modifiés, des tests exécutés, des éventuelles limitations techniques de Streamlit et des instructions nécessaires pour lancer l'application.
+
+La priorité absolue reste : améliorer considérablement le design sans casser ni modifier les fonctionnalités existantes.

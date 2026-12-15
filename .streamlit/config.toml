@@ -1,0 +1,38 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#059669"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#047857"
+borderColor = "#E2E8F0"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+baseFontSize = 14
+# Inter (chargée si le réseau le permet) puis polices système locales en secours
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, Segoe UI, system-ui, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap, Cascadia Code, Consolas, monospace"
+codeFontSize = "0.8rem"
+codeBackgroundColor = "#F8FAFC"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+headingFontSizes = ["1.6rem", "1.2rem", "1rem", "0.95rem", "0.9rem", "0.85rem"]
+chartCategoricalColors = ["#059669", "#2563EB", "#D97706", "#7C3AED", "#DC2626", "#0891B2", "#64748B"]
+greenColor = "#16A34A"
+orangeColor = "#D97706"
+redColor = "#DC2626"
+blueColor = "#2563EB"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+borderColor = "#E2E8F0"

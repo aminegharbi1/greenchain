@@ -1,0 +1,444 @@
+[
+ {
+  "id": "C1",
+  "description": "Parcours de longueur variable : nombre de clients atteignables depuis un fournisseur en 6 sauts maximum",
+  "cypher": "MATCH (f:Fournisseur {site_id: $fournisseur}) MATCH (f)-[:ROUTE_VERS*1..6]->(c:Client) RETURN f.nom AS fournisseur, count(DISTINCT c) AS clients_atteignables",
+  "nb_resultats": 1,
+  "duree_ms": 232.7,
+  "extrait": [
+   {
+    "fournisseur": "Terraatlas Logistique",
+    "clients_atteignables": 83
+   }
+  ]
+ },
+ {
+  "id": "C2",
+  "description": "Plus court chemin en nombre de sauts (shortestPath) entre un fournisseur et un client",
+  "cypher": "MATCH (f:Fournisseur {site_id: $f}), (c:Client {site_id: $c}) MATCH p = shortestPath((f)-[:ROUTE_VERS*..10]->(c)) RETURN [n IN nodes(p) | n.site_id] AS etapes, length(p) AS sauts, reduce(t = 0.0, r IN relationships(p) | t + r.duree_h) AS duree_h, reduce(t = 0.0, r IN relationships(p) | t + r.co2_kg) AS co2_kg",
+  "nb_resultats": 1,
+  "duree_ms": 332.7,
+  "extrait": [
+   {
+    "etapes": [
+     "FOU-001",
+     "ENT-014",
+     "ENT-013",
+     "ENT-022",
+     "ENT-001",
+     "PLT-013",
+     "PLT-023",
+     "CLI-100"
+    ],
+    "sauts": 7,
+    "duree_h": 22.080000000000002,
+    "co2_kg": 883.34
+   }
+  ]
+ },
+ {
+  "id": "C3",
+  "description": "Degré des plateformes (entrant/sortant) avec OPTIONAL MATCH : hubs du réseau",
+  "cypher": "MATCH (p:Plateforme) OPTIONAL MATCH (p)<-[i:ROUTE_VERS]-() WITH p, count(i) AS entrants OPTIONAL MATCH (p)-[o:ROUTE_VERS]->() RETURN p.site_id AS plateforme, p.ville AS ville, entrants, count(o) AS sortants, entrants + count(o) AS degre ORDER BY degre DESC LIMIT 10",
+  "nb_resultats": 10,
+  "duree_ms": 217.0,
+  "extrait": [
+   {
+    "plateforme": "PLT-008",
+    "ville": "Montpellier",
+    "entrants": 11,
+    "sortants": 37,
+    "degre": 48
+   },
+   {
+    "plateforme": "PLT-023",
+    "ville": "Poitiers",
+    "entrants": 22,
+    "sortants": 26,
+    "degre": 48
+   },
+   {
+    "plateforme": "PLT-007",
+    "ville": "Valence",
+    "entrants": 24,
+    "sortants": 23,
+    "degre": 47
+   },
+   {
+    "plateforme": "PLT-034",
+    "ville": "Tours",
+    "entrants": 18,
+    "sortants": 28,
+    "degre": 46
+   },
+   {
+    "plateforme": "PLT-019",
+    "ville": "Valence",
+    "entrants": 22,
+    "sortants": 15,
+    "degre": 37
+   }
+  ]
+ },
+ {
+  "id": "C4",
+  "description": "Clients mono-desservis (une seule plateforme) : point de fragilité du dernier kilomètre",
+  "cypher": "MATCH (c:Client)<-[:DESSERT]-(p:Plateforme) WITH c, collect(p.site_id) AS plateformes WHERE size(plateformes) = 1 RETURN plateformes[0] AS plateforme_unique, count(c) AS nb_clients, collect(c.site_id)[..5] AS exemples ORDER BY nb_clients DESC",
+  "nb_resultats": 14,
+  "duree_ms": 166.3,
+  "extrait": [
+   {
+    "plateforme_unique": "PLT-008",
+    "nb_clients": 3,
+    "exemples": [
+     "CLI-010",
+     "CLI-043",
+     "CLI-134"
+    ]
+   },
+   {
+    "plateforme_unique": "PLT-025",
+    "nb_clients": 3,
+    "exemples": [
+     "CLI-056",
+     "CLI-112",
+     "CLI-145"
+    ]
+   },
+   {
+    "plateforme_unique": "PLT-034",
+    "nb_clients": 3,
+    "exemples": [
+     "CLI-111",
+     "CLI-142",
+     "CLI-182"
+    ]
+   },
+   {
+    "plateforme_unique": "PLT-023",
+    "nb_clients": 2,
+    "exemples": [
+     "CLI-130",
+     "CLI-188"
+    ]
+   },
+   {
+    "plateforme_unique": "PLT-002",
+    "nb_clients": 1,
+    "exemples": [
+     "CLI-037"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "C5",
+  "description": "Produits à source unique dont le fournisseur a un score RSE < 60 (motif à 3 nœuds)",
+  "cypher": "MATCH (cat:Categorie)<-[:APPARTIENT_A]-(p:Produit)<-[:FOURNIT]-(f:Fournisseur) WITH p, cat, collect(f) AS fs WHERE size(fs) = 1 AND fs[0].score_rse < 60 RETURN p.sku AS sku, p.libelle AS produit, cat.nom AS categorie, fs[0].site_id AS fournisseur, fs[0].score_rse AS score_rse ORDER BY score_rse",
+  "nb_resultats": 15,
+  "duree_ms": 165.5,
+  "extrait": [
+   {
+    "sku": "SKU-0057",
+    "produit": "T-shirt coton bio Standard",
+    "categorie": "Textile",
+    "fournisseur": "FOU-035",
+    "score_rse": 36
+   },
+   {
+    "sku": "SKU-0070",
+    "produit": "Peinture acrylique Éco",
+    "categorie": "Bricolage",
+    "fournisseur": "FOU-017",
+    "score_rse": 37
+   },
+   {
+    "sku": "SKU-0054",
+    "produit": "Écran 24 pouces Pro",
+    "categorie": "Électronique",
+    "fournisseur": "FOU-022",
+    "score_rse": 40
+   },
+   {
+    "sku": "SKU-0085",
+    "produit": "Jean recyclé Lot 85",
+    "categorie": "Textile",
+    "fournisseur": "FOU-059",
+    "score_rse": 40
+   },
+   {
+    "sku": "SKU-0047",
+    "produit": "Batterie lithium Éco",
+    "categorie": "Électronique",
+    "fournisseur": "FOU-011",
+    "score_rse": 41
+   }
+  ]
+ },
+ {
+  "id": "C6",
+  "description": "Ruptures : stocks sous le seuil et entrepôts voisins (1 saut) qui possèdent le produit",
+  "cypher": "MATCH (e:Entrepot)-[s:STOCKE]->(p:Produit) WHERE s.quantite < s.seuil OPTIONAL MATCH (e)-[:ROUTE_VERS]-(e2:Entrepot)-[s2:STOCKE]->(p) WHERE s2.quantite > s2.seuil RETURN e.site_id AS entrepot, p.sku AS sku, s.quantite AS stock, s.seuil AS seuil, collect(DISTINCT e2.site_id) AS entrepots_secours ORDER BY stock LIMIT 15",
+  "nb_resultats": 15,
+  "duree_ms": 221.2,
+  "extrait": [
+   {
+    "entrepot": "ENT-002",
+    "sku": "SKU-0078",
+    "stock": 11,
+    "seuil": 764,
+    "entrepots_secours": [
+     "ENT-030"
+    ]
+   },
+   {
+    "entrepot": "ENT-005",
+    "sku": "SKU-0069",
+    "stock": 23,
+    "seuil": 308,
+    "entrepots_secours": []
+   },
+   {
+    "entrepot": "ENT-039",
+    "sku": "SKU-0048",
+    "stock": 26,
+    "seuil": 418,
+    "entrepots_secours": []
+   },
+   {
+    "entrepot": "ENT-024",
+    "sku": "SKU-0037",
+    "stock": 42,
+    "seuil": 468,
+    "entrepots_secours": []
+   },
+   {
+    "entrepot": "ENT-011",
+    "sku": "SKU-0064",
+    "stock": 62,
+    "seuil": 483,
+    "entrepots_secours": []
+   }
+  ]
+ },
+ {
+  "id": "C7",
+  "description": "Chaînes 100 % bas carbone : fournisseur -> entrepôt par RAIL/FLUVIAL puis plateforme (motif + all())",
+  "cypher": "MATCH p = (f:Fournisseur)-[r1:ROUTE_VERS]->(e:Entrepot)-[r2:ROUTE_VERS]->(pl:Plateforme) WHERE all(r IN [r1, r2] WHERE r.mode IN ['RAIL', 'FLUVIAL']) RETURN f.site_id AS fournisseur, e.site_id AS entrepot, pl.site_id AS plateforme, round(r1.co2_kg + r2.co2_kg, 1) AS co2_kg ORDER BY co2_kg LIMIT 10",
+  "nb_resultats": 10,
+  "duree_ms": 221.9,
+  "extrait": [
+   {
+    "fournisseur": "FOU-007",
+    "entrepot": "ENT-014",
+    "plateforme": "PLT-028",
+    "co2_kg": 3.3
+   },
+   {
+    "fournisseur": "FOU-007",
+    "entrepot": "ENT-039",
+    "plateforme": "PLT-028",
+    "co2_kg": 3.6
+   },
+   {
+    "fournisseur": "FOU-048",
+    "entrepot": "ENT-020",
+    "plateforme": "PLT-034",
+    "co2_kg": 5.6
+   },
+   {
+    "fournisseur": "FOU-042",
+    "entrepot": "ENT-010",
+    "plateforme": "PLT-022",
+    "co2_kg": 6.5
+   },
+   {
+    "fournisseur": "FOU-011",
+    "entrepot": "ENT-012",
+    "plateforme": "PLT-012",
+    "co2_kg": 7.7
+   }
+  ]
+ },
+ {
+  "id": "C8",
+  "description": "Comparaison des modes : CO2 moyen par tonne.km et coût moyen par km (agrégation sur relations)",
+  "cypher": "MATCH ()-[r:ROUTE_VERS]->() RETURN r.mode AS mode, count(r) AS troncons, round(avg(r.co2_kg / (r.distance_km * 10)), 4) AS kgco2_par_tkm, round(avg(r.cout_eur / r.distance_km), 2) AS eur_par_km, round(sum(r.distance_km)) AS km_total ORDER BY kgco2_par_tkm",
+  "nb_resultats": 4,
+  "duree_ms": 131.4,
+  "extrait": [
+   {
+    "mode": "MARITIME",
+    "troncons": 14,
+    "kgco2_par_tkm": 0.012,
+    "eur_par_km": 0.47,
+    "km_total": 5991.0
+   },
+   {
+    "mode": "RAIL",
+    "troncons": 332,
+    "kgco2_par_tkm": 0.02,
+    "eur_par_km": 1.84,
+    "km_total": 45771.0
+   },
+   {
+    "mode": "FLUVIAL",
+    "troncons": 29,
+    "kgco2_par_tkm": 0.03,
+    "eur_par_km": 1.74,
+    "km_total": 3020.0
+   },
+   {
+    "mode": "ROUTE",
+    "troncons": 1077,
+    "kgco2_par_tkm": 0.09,
+    "eur_par_km": 2.47,
+    "km_total": 125313.0
+   }
+  ]
+ },
+ {
+  "id": "C9",
+  "description": "UNWIND : nombre de sites par type pour une liste de villes",
+  "cypher": "UNWIND $villes AS v MATCH (s:Site)-[:SITUE_A]->(:Ville {nom: v}) RETURN v AS ville, s.type AS type, count(*) AS n ORDER BY ville, n DESC",
+  "nb_resultats": 16,
+  "duree_ms": 95.3,
+  "extrait": [
+   {
+    "ville": "Lille",
+    "type": "CLIENT",
+    "n": 5
+   },
+   {
+    "ville": "Lille",
+    "type": "FOURNISSEUR",
+    "n": 2
+   },
+   {
+    "ville": "Lille",
+    "type": "ENTREPOT",
+    "n": 1
+   },
+   {
+    "ville": "Lille",
+    "type": "PLATEFORME",
+    "n": 1
+   },
+   {
+    "ville": "Lyon",
+    "type": "CLIENT",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "C10",
+  "description": "Simulation de fermeture : clients encore atteignables depuis un fournisseur si une plateforme est exclue",
+  "cypher": "MATCH (f:Fournisseur {site_id: $f}) MATCH p = (f)-[:ROUTE_VERS*1..6]->(c:Client) WHERE none(n IN nodes(p) WHERE n.site_id = $ferme) RETURN count(DISTINCT c) AS clients_atteignables_sans_site",
+  "nb_resultats": 1,
+  "duree_ms": 128.3,
+  "extrait": [
+   {
+    "clients_atteignables_sans_site": 62
+   }
+  ]
+ },
+ {
+  "id": "C11",
+  "description": "Recommandation de sourcing : fournisseurs alternatifs d'une même catégorie mieux notés en RSE",
+  "cypher": "MATCH (c:Client {site_id: $c})-[a:A_COMMANDE]->(p:Produit)<-[:FOURNIT]-(f:Fournisseur) MATCH (p)-[:APPARTIENT_A]->(cat)<-[:APPARTIENT_A]-(:Produit)<-[:FOURNIT]-(alt:Fournisseur) WHERE alt.score_rse > f.score_rse + 15 RETURN p.libelle AS produit, a.quantite AS quantite, f.site_id AS fournisseur_actuel, f.score_rse AS rse_actuel, collect(DISTINCT alt.site_id)[..3] AS alternatives ORDER BY quantite DESC LIMIT 5",
+  "nb_resultats": 5,
+  "duree_ms": 329.6,
+  "extrait": [
+   {
+    "produit": "Peinture acrylique Premium",
+    "quantite": 183,
+    "fournisseur_actuel": "FOU-049",
+    "rse_actuel": 63,
+    "alternatives": [
+     "FOU-057",
+     "FOU-018",
+     "FOU-025"
+    ]
+   },
+   {
+    "produit": "Batterie lithium Premium",
+    "quantite": 147,
+    "fournisseur_actuel": "FOU-046",
+    "rse_actuel": 60,
+    "alternatives": [
+     "FOU-037",
+     "FOU-006",
+     "FOU-053"
+    ]
+   },
+   {
+    "produit": "Pâtes Éco",
+    "quantite": 102,
+    "fournisseur_actuel": "FOU-032",
+    "rse_actuel": 38,
+    "alternatives": [
+     "FOU-005",
+     "FOU-056",
+     "FOU-065"
+    ]
+   },
+   {
+    "produit": "Dentifrice Lot 96",
+    "quantite": 100,
+    "fournisseur_actuel": "FOU-047",
+    "rse_actuel": 50,
+    "alternatives": [
+     "FOU-001",
+     "FOU-034",
+     "FOU-067"
+    ]
+   },
+   {
+    "produit": "Routeur Wi-Fi Standard",
+    "quantite": 57,
+    "fournisseur_actuel": "FOU-061",
+    "rse_actuel": 51,
+    "alternatives": [
+     "FOU-037",
+     "FOU-020",
+     "FOU-006"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "C12",
+  "description": "Boucles logistiques : cycles de 3 plateformes reliées entre elles (motif cyclique)",
+  "cypher": "MATCH (a:Plateforme)-[:ROUTE_VERS]->(b:Plateforme)-[:ROUTE_VERS]->(c:Plateforme)-[:ROUTE_VERS]->(a) WHERE a.site_id < b.site_id AND a.site_id < c.site_id RETURN a.site_id AS p1, b.site_id AS p2, c.site_id AS p3 LIMIT 10",
+  "nb_resultats": 10,
+  "duree_ms": 142.5,
+  "extrait": [
+   {
+    "p1": "PLT-001",
+    "p2": "PLT-014",
+    "p3": "PLT-010"
+   },
+   {
+    "p1": "PLT-001",
+    "p2": "PLT-010",
+    "p3": "PLT-014"
+   },
+   {
+    "p1": "PLT-002",
+    "p2": "PLT-024",
+    "p3": "PLT-022"
+   },
+   {
+    "p1": "PLT-002",
+    "p2": "PLT-039",
+    "p3": "PLT-022"
+   },
+   {
+    "p1": "PLT-002",
+    "p2": "PLT-022",
+    "p3": "PLT-024"
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "requete": "commandes.find({client_id:'CLI-042', statut:'LIVREE'}).sort({date_commande:-1})",
+ "avant_index": {
+  "plan": "SORT <- COLLSCAN",
+  "docsExamined": 1200,
+  "keysExamined": 0,
+  "nReturned": 1,
+  "ms": 5
+ },
+ "apres_index": {
+  "plan": "FETCH <- IXSCAN",
+  "docsExamined": 1,
+  "keysExamined": 1,
+  "nReturned": 1,
+  "ms": 3
+ }
+}

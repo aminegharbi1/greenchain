@@ -1,0 +1,456 @@
+[
+ {
+  "id": "q1_commandes_client",
+  "description": "Q1 (find) — Historique des commandes livrées d'un client, les plus récentes d'abord.",
+  "nb_resultats": 1,
+  "duree_ms": 13.9,
+  "extrait": [
+   {
+    "commande_id": "CMD-00944",
+    "date_commande": "2026-05-25T08:00:00",
+    "montant_total": 77424.23
+   }
+  ]
+ },
+ {
+  "id": "q2_stocks_sous_seuil",
+  "description": "Q2 (find + $expr) — Lignes de stock sous le seuil de réapprovisionnement.",
+  "nb_resultats": 15,
+  "duree_ms": 4.0,
+  "extrait": [
+   {
+    "site_id": "ENT-002",
+    "sku": "SKU-0078",
+    "quantite": 11,
+    "seuil_reappro": 764
+   },
+   {
+    "site_id": "ENT-005",
+    "sku": "SKU-0069",
+    "quantite": 23,
+    "seuil_reappro": 308
+   },
+   {
+    "site_id": "ENT-039",
+    "sku": "SKU-0048",
+    "quantite": 26,
+    "seuil_reappro": 418
+   },
+   {
+    "site_id": "ENT-024",
+    "sku": "SKU-0037",
+    "quantite": 42,
+    "seuil_reappro": 468
+   },
+   {
+    "site_id": "ENT-011",
+    "sku": "SKU-0064",
+    "quantite": 62,
+    "seuil_reappro": 483
+   }
+  ]
+ },
+ {
+  "id": "q3_fournisseurs_responsables",
+  "description": "Q3 (find sur tableau) — Fournisseurs certifiés ISO 14001 avec un score RSE >= 70.",
+  "nb_resultats": 3,
+  "duree_ms": 3.0,
+  "extrait": [
+   {
+    "fournisseur_id": "FOU-041",
+    "raison_sociale": "Biosol Logistique",
+    "pays": "FR",
+    "score_rse": 88
+   },
+   {
+    "fournisseur_id": "FOU-064",
+    "raison_sociale": "Arboratlas Textiles",
+    "pays": "ES",
+    "score_rse": 85
+   },
+   {
+    "fournisseur_id": "FOU-066",
+    "raison_sociale": "Novaeco Tech",
+    "pays": "FR",
+    "score_rse": 83
+   }
+  ]
+ },
+ {
+  "id": "q4_routes_bas_carbone",
+  "description": "Q4 (find) — Tronçons ferroviaires ou fluviaux de plus de 200 km (alternatives bas carbone).",
+  "nb_resultats": 10,
+  "duree_ms": 4.0,
+  "extrait": [
+   {
+    "route_id": "RTE-00419",
+    "origine": "PORT-006",
+    "destination": "ENT-027",
+    "mode": "RAIL",
+    "distance_km": 202.5,
+    "co2_kg": 40.5
+   },
+   {
+    "route_id": "RTE-00136",
+    "origine": "FOU-026",
+    "destination": "ENT-030",
+    "mode": "RAIL",
+    "distance_km": 206.5,
+    "co2_kg": 41.29
+   },
+   {
+    "route_id": "RTE-00108",
+    "origine": "FOU-021",
+    "destination": "ENT-014",
+    "mode": "RAIL",
+    "distance_km": 206.8,
+    "co2_kg": 41.36
+   },
+   {
+    "route_id": "RTE-00422",
+    "origine": "PORT-006",
+    "destination": "ENT-031",
+    "mode": "RAIL",
+    "distance_km": 208.3,
+    "co2_kg": 41.66
+   },
+   {
+    "route_id": "RTE-00110",
+    "origine": "FOU-021",
+    "destination": "ENT-039",
+    "mode": "RAIL",
+    "distance_km": 214.3,
+    "co2_kg": 42.86
+   }
+  ]
+ },
+ {
+  "id": "q5_sites_proches",
+  "description": "Q5 (géospatiale $near) — Sites logistiques à moins de 60 km de Lyon.",
+  "nb_resultats": 5,
+  "duree_ms": 4.0,
+  "extrait": [
+   {
+    "site_id": "ENT-002",
+    "type": "ENTREPOT",
+    "ville": "Lyon"
+   },
+   {
+    "site_id": "PLT-026",
+    "type": "PLATEFORME",
+    "ville": "Saint-Étienne"
+   },
+   {
+    "site_id": "PLT-027",
+    "type": "PLATEFORME",
+    "ville": "Lyon"
+   },
+   {
+    "site_id": "PLT-036",
+    "type": "PLATEFORME",
+    "ville": "Saint-Étienne"
+   },
+   {
+    "site_id": "ENT-030",
+    "type": "ENTREPOT",
+    "ville": "Saint-Étienne"
+   }
+  ]
+ },
+ {
+  "id": "p1_ca_mensuel_categorie",
+  "description": "P1 (agrégation $unwind/$lookup/$group) — Chiffre d'affaires mensuel par catégorie de produit.",
+  "nb_resultats": 66,
+  "duree_ms": 470.1,
+  "extrait": [
+   {
+    "unites": 4169,
+    "mois": "2026-01",
+    "categorie": "Alimentaire sec",
+    "ca": 1102229.0
+   },
+   {
+    "unites": 3141,
+    "mois": "2026-01",
+    "categorie": "Électronique",
+    "ca": 886755.0
+   },
+   {
+    "unites": 3694,
+    "mois": "2026-01",
+    "categorie": "Bricolage",
+    "ca": 872310.0
+   },
+   {
+    "unites": 2771,
+    "mois": "2026-01",
+    "categorie": "Frais",
+    "ca": 776183.0
+   },
+   {
+    "unites": 2794,
+    "mois": "2026-01",
+    "categorie": "Textile",
+    "ca": 707212.0
+   }
+  ]
+ },
+ {
+  "id": "p2_co2_par_region",
+  "description": "P2 (agrégation $lookup clients) — CO2 estimé et taux de ponctualité par région de livraison.",
+  "nb_resultats": 12,
+  "duree_ms": 188.9,
+  "extrait": [
+   {
+    "commandes": 198,
+    "region": "Grand Est",
+    "co2_kg": 12288.2,
+    "taux_ponctualite": 90.8
+   },
+   {
+    "commandes": 150,
+    "region": "Auvergne-Rhône-Alpes",
+    "co2_kg": 9183.2,
+    "taux_ponctualite": 93.1
+   },
+   {
+    "commandes": 120,
+    "region": "Normandie",
+    "co2_kg": 8990.0,
+    "taux_ponctualite": 90.7
+   },
+   {
+    "commandes": 127,
+    "region": "Provence-Alpes-Côte d'Azur",
+    "co2_kg": 8031.6,
+    "taux_ponctualite": 92.3
+   },
+   {
+    "commandes": 106,
+    "region": "Hauts-de-France",
+    "co2_kg": 6884.8,
+    "taux_ponctualite": 90.2
+   }
+  ]
+ },
+ {
+  "id": "p3_tableau_de_bord_facet",
+  "description": "P3 (agrégation $facet) — Indicateurs du tableau de bord en une seule passe.",
+  "nb_resultats": 1,
+  "duree_ms": 40.0,
+  "extrait": [
+   {
+    "par_statut": [
+     {
+      "_id": "LIVREE",
+      "n": 507
+     },
+     {
+      "_id": "PREPAREE",
+      "n": 187
+     },
+     {
+      "_id": "EXPEDIEE",
+      "n": 174
+     },
+     {
+      "_id": "CREEE",
+      "n": 168
+     },
+     {
+      "_id": "ANNULEE",
+      "n": 164
+     }
+    ],
+    "par_mode": [
+     {
+      "_id": "RAIL",
+      "n": 256,
+      "co2": 4775.81
+     },
+     {
+      "_id": "ROUTE",
+      "n": 882,
+      "co2": 67285.1
+     },
+     {
+      "_id": "FLUVIAL",
+      "n": 62,
+      "co2": 1420.2
+     }
+    ],
+    "tranches_montant": [
+     {
+      "_id": 0,
+      "n": 15
+     },
+     {
+      "_id": 1000,
+      "n": 64
+     },
+     {
+      "_id": 5000,
+      "n": 130
+     },
+     {
+      "_id": 15000,
+      "n": 531
+     },
+     {
+      "_id": 50000,
+      "n": 460
+     }
+    ],
+    "top_produits": [
+     {
+      "_id": "Écran 24 pouces Premium",
+      "qte": 3738
+     },
+     {
+      "_id": "Peinture acrylique Premium",
+      "qte": 3556
+     },
+     {
+      "_id": "T-shirt coton bio Premium",
+      "qte": 3408
+     },
+     {
+      "_id": "Savon Premium",
+      "qte": 2993
+     },
+     {
+      "_id": "Lessive écologique Premium",
+      "qte": 2864
+     }
+    ],
+    "incidents": [
+     {
+      "_id": "casse",
+      "n": 27
+     },
+     {
+      "_id": "grève",
+      "n": 29
+     },
+     {
+      "_id": "retard",
+      "n": 24
+     },
+     {
+      "_id": "rupture de stock",
+      "n": 18
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p4_couverture_stock",
+  "description": "P4 (agrégation $lookup inverse) — Couverture du stock : stock total vs demande totale par produit.",
+  "nb_resultats": 10,
+  "duree_ms": 282.2,
+  "extrait": [
+   {
+    "sku": "SKU-0019",
+    "libelle": "Yaourts Standard",
+    "stock": 2969,
+    "demande": 2559,
+    "nb_fournisseurs": 1,
+    "ratio_couverture": 1.16
+   },
+   {
+    "sku": "SKU-0032",
+    "libelle": "Savon Premium",
+    "stock": 3808,
+    "demande": 2993,
+    "nb_fournisseurs": 3,
+    "ratio_couverture": 1.27
+   },
+   {
+    "sku": "SKU-0060",
+    "libelle": "Jean recyclé Premium",
+    "stock": 2731,
+    "demande": 1749,
+    "nb_fournisseurs": 2,
+    "ratio_couverture": 1.56
+   },
+   {
+    "sku": "SKU-0016",
+    "libelle": "Huile d'olive Standard",
+    "stock": 3669,
+    "demande": 2286,
+    "nb_fournisseurs": 1,
+    "ratio_couverture": 1.6
+   },
+   {
+    "sku": "SKU-0098",
+    "libelle": "Veste technique Lot 98",
+    "stock": 4376,
+    "demande": 2612,
+    "nb_fournisseurs": 1,
+    "ratio_couverture": 1.68
+   }
+  ]
+ },
+ {
+  "id": "p5_fournisseurs_mono_source",
+  "description": "P5 (agrégation $unwind/$group/$lookup) — Produits à source unique et RSE du fournisseur (risque).",
+  "nb_resultats": 10,
+  "duree_ms": 14.7,
+  "extrait": [
+   {
+    "_id": "FOU-003",
+    "pays": "IT",
+    "score_rse": 46,
+    "produits_dependants": [
+     "SKU-0031",
+     "SKU-0041",
+     "SKU-0086"
+    ],
+    "n": 3
+   },
+   {
+    "_id": "FOU-049",
+    "pays": "CH",
+    "score_rse": 63,
+    "produits_dependants": [
+     "SKU-0068",
+     "SKU-0069",
+     "SKU-0091"
+    ],
+    "n": 3
+   },
+   {
+    "_id": "FOU-057",
+    "pays": "FR",
+    "score_rse": 86,
+    "produits_dependants": [
+     "SKU-0064",
+     "SKU-0072",
+     "SKU-0074"
+    ],
+    "n": 3
+   },
+   {
+    "_id": "FOU-001",
+    "pays": "FR",
+    "score_rse": 70,
+    "produits_dependants": [
+     "SKU-0044",
+     "SKU-0094"
+    ],
+    "n": 2
+   },
+   {
+    "_id": "FOU-062",
+    "pays": "FR",
+    "score_rse": 75,
+    "produits_dependants": [
+     "SKU-0083",
+     "SKU-0097"
+    ],
+    "n": 2
+   }
+  ]
+ }
+]

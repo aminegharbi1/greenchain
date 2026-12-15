@@ -1,0 +1,37 @@
+/* =========================================================================
+   Animations : discrètes, 150 à 250 ms, désactivées si prefers-reduced-motion
+   ========================================================================= */
+@keyframes gc-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes gc-fade-up { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes gc-grow-x  { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes gc-grow-y  { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes gc-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@keyframes gc-pulse {
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--tone) 45%, transparent); }
+  70%  { box-shadow: 0 0 0 6px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+/* Apparition du contenu lors d'un changement de page (montage des éléments) */
+.gc-page-head, .gc-kpi, .gc-route, .gc-compare__side, .gc-empty, .gc-callout {
+  animation: gc-fade-up var(--gc-slow) var(--gc-ease) both;
+}
+.gc-kpi-grid > .gc-kpi:nth-child(2), .gc-route-grid > .gc-route:nth-child(2) { animation-delay: 30ms; }
+.gc-kpi-grid > .gc-kpi:nth-child(3), .gc-route-grid > .gc-route:nth-child(3) { animation-delay: 60ms; }
+.gc-kpi-grid > .gc-kpi:nth-child(4), .gc-route-grid > .gc-route:nth-child(4) { animation-delay: 90ms; }
+.gc-kpi-grid > .gc-kpi:nth-child(5) { animation-delay: 120ms; }
+.gc-kpi-grid > .gc-kpi:nth-child(6) { animation-delay: 150ms; }
+[data-testid="stPyplot"], [data-testid="stImage"], [data-testid="stDataFrame"] { animation: gc-fade-in var(--gc-slow) var(--gc-ease) both; }
+
+/* Pendant un recalcul Streamlit, le contenu périmé s'estompe légèrement */
+[data-stale="true"] { transition: opacity var(--gc-base) var(--gc-ease); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

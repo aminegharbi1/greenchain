@@ -1,0 +1,20 @@
+{
+ "requete": "PROFILE MATCH (c:Client) WHERE c.ville = 'Lyon' RETURN count(c) AS n",
+ "avant_index": {
+  "operateurs": [
+   "ProduceResults",
+   "EagerAggregation",
+   "Filter",
+   "NodeByLabelScan"
+  ],
+  "db_hits": 401
+ },
+ "apres_index": {
+  "operateurs": [
+   "ProduceResults",
+   "EagerAggregation",
+   "NodeIndexSeek"
+  ],
+  "db_hits": 5
+ }
+}

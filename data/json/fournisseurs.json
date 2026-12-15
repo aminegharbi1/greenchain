@@ -1,0 +1,1986 @@
+[
+ {
+  "fournisseur_id": "FOU-001",
+  "raison_sociale": "Terraatlas Logistique",
+  "categorie": "Hygiène",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.722,
+   "lon": 6.9646
+  },
+  "certifications": [
+   "FSC",
+   "EcoVadis Gold"
+  ],
+  "score_rse": 70,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact1@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 01 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-002",
+  "raison_sociale": "Terraverde Logistique",
+  "categorie": "Hygiène",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.0037,
+   "lon": 2.1198
+  },
+  "certifications": [
+   "ISO 9001",
+   "FSC"
+  ],
+  "score_rse": 69,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact2@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 02 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-003",
+  "raison_sociale": "Verdeterra Tech",
+  "categorie": "Hygiène",
+  "ville": "Turin",
+  "region": "Piémont",
+  "pays": "IT",
+  "coord": {
+   "lat": 45.3276,
+   "lon": 7.706
+  },
+  "certifications": [
+   "FSC"
+  ],
+  "score_rse": 46,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact3@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 03 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-004",
+  "raison_sociale": "Arborlumen Distribution",
+  "categorie": "Frais",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.6578,
+   "lon": 3.2089
+  },
+  "certifications": [],
+  "score_rse": 71,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact4@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 04 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-005",
+  "raison_sociale": "Verdeatlas Supply",
+  "categorie": "Alimentaire sec",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.4952,
+   "lon": 3.3352
+  },
+  "certifications": [],
+  "score_rse": 71,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact5@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 05 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-006",
+  "raison_sociale": "Solsol Logistique",
+  "categorie": "Électronique",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.105,
+   "lon": -0.8725
+  },
+  "certifications": [
+   "SA8000",
+   "EcoVadis Gold",
+   "ISO 50001"
+  ],
+  "score_rse": 90,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact6@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 06 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 593,
+   "scope2_t": 1298,
+   "scope3_t": 49502
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-007",
+  "raison_sociale": "Alphaterra Agro",
+  "categorie": "Alimentaire sec",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.7598,
+   "lon": 6.003
+  },
+  "certifications": [],
+  "score_rse": 45,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact7@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 07 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-008",
+  "raison_sociale": "Lumenverde Logistique",
+  "categorie": "Bricolage",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.1509,
+   "lon": 5.5292
+  },
+  "certifications": [
+   "EcoVadis Gold",
+   "SA8000"
+  ],
+  "score_rse": 42,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact8@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 08 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2024,
+   "scope1_t": 1265,
+   "scope2_t": 196,
+   "scope3_t": 4908
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-009",
+  "raison_sociale": "Lumenverde Supply",
+  "categorie": "Hygiène",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.4454,
+   "lon": 0.9344
+  },
+  "certifications": [
+   "Fairtrade",
+   "ISO 50001"
+  ],
+  "score_rse": 67,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact9@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 09 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 3639,
+   "scope2_t": 1554,
+   "scope3_t": 22123
+  }
+ },
+ {
+  "fournisseur_id": "FOU-010",
+  "raison_sociale": "Solnova Tech",
+  "categorie": "Textile",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.5431,
+   "lon": 5.1913
+  },
+  "certifications": [],
+  "score_rse": 83,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact10@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 10 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-011",
+  "raison_sociale": "Verdelumen Textiles",
+  "categorie": "Électronique",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.3026,
+   "lon": 2.3277
+  },
+  "certifications": [
+   "FSC",
+   "ISO 50001",
+   "SA8000"
+  ],
+  "score_rse": 41,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact11@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 11 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-012",
+  "raison_sociale": "Verdeeco Tech",
+  "categorie": "Électronique",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.0035,
+   "lon": 1.2995
+  },
+  "certifications": [
+   "ISO 9001",
+   "Fairtrade"
+  ],
+  "score_rse": 60,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact12@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 12 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 3884,
+   "scope2_t": 896,
+   "scope3_t": 4552
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-013",
+  "raison_sociale": "Novaterra Tech",
+  "categorie": "Électronique",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.2493,
+   "lon": -0.3722
+  },
+  "certifications": [
+   "EcoVadis Silver"
+  ],
+  "score_rse": 63,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact13@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 13 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-014",
+  "raison_sociale": "Orionatlas Distribution",
+  "categorie": "Alimentaire sec",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.8914,
+   "lon": 2.9414
+  },
+  "certifications": [
+   "ISO 9001"
+  ],
+  "score_rse": 64,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact14@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 14 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 2490,
+   "scope2_t": 1092,
+   "scope3_t": 47229
+  }
+ },
+ {
+  "fournisseur_id": "FOU-015",
+  "raison_sociale": "Alphaatlas Logistique",
+  "categorie": "Textile",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.2656,
+   "lon": 0.0019
+  },
+  "certifications": [
+   "ISO 9001"
+  ],
+  "score_rse": 52,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact15@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 15 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-016",
+  "raison_sociale": "Solarbor Supply",
+  "categorie": "Textile",
+  "ville": "Paris",
+  "region": "Île-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.7396,
+   "lon": 2.197
+  },
+  "certifications": [
+   "SA8000"
+  ],
+  "score_rse": 69,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact16@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 16 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-017",
+  "raison_sociale": "Terrasol Foods",
+  "categorie": "Bricolage",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.674,
+   "lon": 4.6713
+  },
+  "certifications": [
+   "Fairtrade"
+  ],
+  "score_rse": 37,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact17@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 17 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-018",
+  "raison_sociale": "Alphalumen Industries",
+  "categorie": "Bricolage",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.654,
+   "lon": -4.2611
+  },
+  "certifications": [
+   "FSC"
+  ],
+  "score_rse": 90,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact18@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 18 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-019",
+  "raison_sociale": "Atlasarbor Agro",
+  "categorie": "Frais",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.6599,
+   "lon": 4.5722
+  },
+  "certifications": [],
+  "score_rse": 65,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact19@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 19 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-020",
+  "raison_sociale": "Ecoarbor Supply",
+  "categorie": "Électronique",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.4485,
+   "lon": 4.3084
+  },
+  "certifications": [],
+  "score_rse": 74,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact20@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 20 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-021",
+  "raison_sociale": "Arborkappa Distribution",
+  "categorie": "Alimentaire sec",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.4554,
+   "lon": 4.9902
+  },
+  "certifications": [
+   "ISO 50001",
+   "FSC",
+   "SA8000"
+  ],
+  "score_rse": 92,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact21@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 21 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-022",
+  "raison_sociale": "Solarbor Agro",
+  "categorie": "Électronique",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.1455,
+   "lon": -0.5678
+  },
+  "certifications": [
+   "ISO 50001"
+  ],
+  "score_rse": 40,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact22@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 22 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-023",
+  "raison_sociale": "Lumenbio Industries",
+  "categorie": "Hygiène",
+  "ville": "Turin",
+  "region": "Piémont",
+  "pays": "IT",
+  "coord": {
+   "lat": 44.8771,
+   "lon": 7.6571
+  },
+  "certifications": [
+   "EcoVadis Silver",
+   "FSC",
+   "SA8000"
+  ],
+  "score_rse": 45,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact23@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 23 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 2550,
+   "scope2_t": 1358,
+   "scope3_t": 28807
+  }
+ },
+ {
+  "fournisseur_id": "FOU-024",
+  "raison_sociale": "Lumenverde Logistique",
+  "categorie": "Électronique",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6267,
+   "lon": 4.1556
+  },
+  "certifications": [
+   "FSC",
+   "EcoVadis Silver",
+   "ISO 50001"
+  ],
+  "score_rse": 79,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact24@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 24 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-025",
+  "raison_sociale": "Novasol Supply",
+  "categorie": "Bricolage",
+  "ville": "Paris",
+  "region": "Île-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.8926,
+   "lon": 2.4949
+  },
+  "certifications": [
+   "EcoVadis Gold",
+   "EcoVadis Silver"
+  ],
+  "score_rse": 86,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact25@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 25 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2024,
+   "scope1_t": 1220,
+   "scope2_t": 1336,
+   "scope3_t": 7367
+  }
+ },
+ {
+  "fournisseur_id": "FOU-026",
+  "raison_sociale": "Soleco Agro",
+  "categorie": "Alimentaire sec",
+  "ville": "Genève",
+  "region": "Genève",
+  "pays": "CH",
+  "coord": {
+   "lat": 45.955,
+   "lon": 6.365
+  },
+  "certifications": [],
+  "score_rse": 93,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact26@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 26 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-027",
+  "raison_sociale": "Bioalpha Tech",
+  "categorie": "Textile",
+  "ville": "Barcelone",
+  "region": "Catalogne",
+  "pays": "ES",
+  "coord": {
+   "lat": 41.5885,
+   "lon": 2.0698
+  },
+  "certifications": [
+   "EcoVadis Silver",
+   "FSC",
+   "ISO 50001"
+  ],
+  "score_rse": 86,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact27@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 27 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 3355,
+   "scope2_t": 1782,
+   "scope3_t": 53729
+  }
+ },
+ {
+  "fournisseur_id": "FOU-028",
+  "raison_sociale": "Verdelumen Textiles",
+  "categorie": "Textile",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9951,
+   "lon": -0.9529
+  },
+  "certifications": [
+   "Fairtrade",
+   "SA8000"
+  ],
+  "score_rse": 75,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact28@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 28 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 4699,
+   "scope2_t": 721,
+   "scope3_t": 40982
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-029",
+  "raison_sociale": "Bioarbor Foods",
+  "categorie": "Bricolage",
+  "ville": "Toulouse",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.6772,
+   "lon": 1.4165
+  },
+  "certifications": [],
+  "score_rse": 43,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact29@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 29 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2024,
+   "scope1_t": 1051,
+   "scope2_t": 249,
+   "scope3_t": 16387
+  }
+ },
+ {
+  "fournisseur_id": "FOU-030",
+  "raison_sociale": "Kappaorion Foods",
+  "categorie": "Bricolage",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0568,
+   "lon": -1.7772
+  },
+  "certifications": [
+   "Fairtrade"
+  ],
+  "score_rse": 76,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact30@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 30 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-031",
+  "raison_sociale": "Lumenterra Textiles",
+  "categorie": "Électronique",
+  "ville": "Nice",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4574,
+   "lon": 7.1624
+  },
+  "certifications": [],
+  "score_rse": 78,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact31@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 31 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-032",
+  "raison_sociale": "Lumenverde Logistique",
+  "categorie": "Alimentaire sec",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.6565,
+   "lon": 2.1236
+  },
+  "certifications": [],
+  "score_rse": 38,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact32@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 32 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 1781,
+   "scope2_t": 190,
+   "scope3_t": 55382
+  }
+ },
+ {
+  "fournisseur_id": "FOU-033",
+  "raison_sociale": "Ecoalpha Industries",
+  "categorie": "Frais",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.7387,
+   "lon": 6.4248
+  },
+  "certifications": [
+   "ISO 50001",
+   "ISO 9001"
+  ],
+  "score_rse": 69,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact33@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 33 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 1179,
+   "scope2_t": 80,
+   "scope3_t": 24477
+  }
+ },
+ {
+  "fournisseur_id": "FOU-034",
+  "raison_sociale": "Novaalpha Foods",
+  "categorie": "Hygiène",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.826,
+   "lon": 2.7145
+  },
+  "certifications": [],
+  "score_rse": 82,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact34@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 34 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-035",
+  "raison_sociale": "Novakappa Trading",
+  "categorie": "Textile",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1921,
+   "lon": -1.7682
+  },
+  "certifications": [
+   "SA8000",
+   "FSC"
+  ],
+  "score_rse": 36,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact35@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 35 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-036",
+  "raison_sociale": "Verdeeco Agro",
+  "categorie": "Alimentaire sec",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2127,
+   "lon": -1.2388
+  },
+  "certifications": [],
+  "score_rse": 43,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact36@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 36 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-037",
+  "raison_sociale": "Orionsol Foods",
+  "categorie": "Électronique",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6574,
+   "lon": -4.4625
+  },
+  "certifications": [],
+  "score_rse": 85,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact37@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 37 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-038",
+  "raison_sociale": "Terraatlas Textiles",
+  "categorie": "Électronique",
+  "ville": "Madrid",
+  "region": "Madrid",
+  "pays": "ES",
+  "coord": {
+   "lat": 40.5364,
+   "lon": -3.9232
+  },
+  "certifications": [
+   "Fairtrade",
+   "EcoVadis Gold",
+   "FSC"
+  ],
+  "score_rse": 41,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact38@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 38 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-039",
+  "raison_sociale": "Verdeverde Foods",
+  "categorie": "Alimentaire sec",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.595,
+   "lon": 0.0882
+  },
+  "certifications": [],
+  "score_rse": 82,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact39@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 39 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-040",
+  "raison_sociale": "Ecoarbor Foods",
+  "categorie": "Électronique",
+  "ville": "Madrid",
+  "region": "Madrid",
+  "pays": "ES",
+  "coord": {
+   "lat": 40.4503,
+   "lon": -3.5732
+  },
+  "certifications": [],
+  "score_rse": 53,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact40@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 40 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 1842,
+   "scope2_t": 366,
+   "scope3_t": 44039
+  }
+ },
+ {
+  "fournisseur_id": "FOU-041",
+  "raison_sociale": "Biosol Logistique",
+  "categorie": "Alimentaire sec",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.137,
+   "lon": -1.5107
+  },
+  "certifications": [
+   "ISO 14001",
+   "EcoVadis Silver",
+   "FSC"
+  ],
+  "score_rse": 88,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact41@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 41 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2024,
+   "scope1_t": 2883,
+   "scope2_t": 768,
+   "scope3_t": 1400
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-042",
+  "raison_sociale": "Kappaarbor Industries",
+  "categorie": "Frais",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.5298,
+   "lon": 0.0317
+  },
+  "certifications": [],
+  "score_rse": 82,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact42@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 42 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-043",
+  "raison_sociale": "Solverde Industries",
+  "categorie": "Textile",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.0812,
+   "lon": -0.5061
+  },
+  "certifications": [
+   "ISO 50001"
+  ],
+  "score_rse": 83,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact43@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 43 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2024,
+   "scope1_t": 3573,
+   "scope2_t": 1044,
+   "scope3_t": 40785
+  }
+ },
+ {
+  "fournisseur_id": "FOU-044",
+  "raison_sociale": "Atlasverde Tech",
+  "categorie": "Hygiène",
+  "ville": "Nice",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.5563,
+   "lon": 7.2715
+  },
+  "certifications": [
+   "EcoVadis Silver",
+   "ISO 14001",
+   "ISO 9001"
+  ],
+  "score_rse": 60,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact44@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 44 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 2569,
+   "scope2_t": 1986,
+   "scope3_t": 14843
+  }
+ },
+ {
+  "fournisseur_id": "FOU-045",
+  "raison_sociale": "Kappaatlas Agro",
+  "categorie": "Électronique",
+  "ville": "Montpellier",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4972,
+   "lon": 3.5847
+  },
+  "certifications": [
+   "Fairtrade"
+  ],
+  "score_rse": 69,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact45@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 45 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-046",
+  "raison_sociale": "Novalumen Distribution",
+  "categorie": "Électronique",
+  "ville": "Toulouse",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.5484,
+   "lon": 1.6302
+  },
+  "certifications": [
+   "Fairtrade",
+   "EcoVadis Silver"
+  ],
+  "score_rse": 60,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact46@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 46 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-047",
+  "raison_sociale": "Ecoverde Foods",
+  "categorie": "Bricolage",
+  "ville": "Rouen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.6059,
+   "lon": 1.1899
+  },
+  "certifications": [],
+  "score_rse": 50,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact47@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 47 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-048",
+  "raison_sociale": "Verdeorion Distribution",
+  "categorie": "Frais",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.5269,
+   "lon": 0.4708
+  },
+  "certifications": [
+   "FSC"
+  ],
+  "score_rse": 57,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact48@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 48 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 1521,
+   "scope2_t": 1283,
+   "scope3_t": 11018
+  }
+ },
+ {
+  "fournisseur_id": "FOU-049",
+  "raison_sociale": "Lumenlumen Supply",
+  "categorie": "Bricolage",
+  "ville": "Genève",
+  "region": "Genève",
+  "pays": "CH",
+  "coord": {
+   "lat": 45.9745,
+   "lon": 6.4901
+  },
+  "certifications": [
+   "FSC",
+   "ISO 9001"
+  ],
+  "score_rse": 63,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact49@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 49 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-050",
+  "raison_sociale": "Lumenlumen Industries",
+  "categorie": "Hygiène",
+  "ville": "Turin",
+  "region": "Piémont",
+  "pays": "IT",
+  "coord": {
+   "lat": 44.8301,
+   "lon": 7.6926
+  },
+  "certifications": [],
+  "score_rse": 58,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact50@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 50 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-051",
+  "raison_sociale": "Orionkappa Industries",
+  "categorie": "Textile",
+  "ville": "Anvers",
+  "region": "Flandre",
+  "pays": "BE",
+  "coord": {
+   "lat": 51.2699,
+   "lon": 4.3131
+  },
+  "certifications": [
+   "EcoVadis Gold",
+   "ISO 50001",
+   "EcoVadis Silver"
+  ],
+  "score_rse": 65,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact51@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 51 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 2913,
+   "scope2_t": 1512,
+   "scope3_t": 6526
+  }
+ },
+ {
+  "fournisseur_id": "FOU-052",
+  "raison_sociale": "Orionorion Agro",
+  "categorie": "Électronique",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.7849,
+   "lon": 2.5367
+  },
+  "certifications": [
+   "FSC",
+   "ISO 50001"
+  ],
+  "score_rse": 59,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact52@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 52 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-053",
+  "raison_sociale": "Orionarbor Foods",
+  "categorie": "Alimentaire sec",
+  "ville": "Bruxelles",
+  "region": "Bruxelles-Capitale",
+  "pays": "BE",
+  "coord": {
+   "lat": 50.9296,
+   "lon": 4.0181
+  },
+  "certifications": [
+   "EcoVadis Silver",
+   "FSC"
+  ],
+  "score_rse": 89,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact53@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 53 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 1258,
+   "scope2_t": 1927,
+   "scope3_t": 23925
+  }
+ },
+ {
+  "fournisseur_id": "FOU-054",
+  "raison_sociale": "Kappaverde Tech",
+  "categorie": "Textile",
+  "ville": "Genève",
+  "region": "Genève",
+  "pays": "CH",
+  "coord": {
+   "lat": 46.3113,
+   "lon": 6.0599
+  },
+  "certifications": [
+   "FSC",
+   "Fairtrade",
+   "ISO 9001"
+  ],
+  "score_rse": 77,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact54@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 54 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-055",
+  "raison_sociale": "Ecolumen Logistique",
+  "categorie": "Frais",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6897,
+   "lon": 4.59
+  },
+  "certifications": [
+   "ISO 50001"
+  ],
+  "score_rse": 44,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact55@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 55 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-056",
+  "raison_sociale": "Arboreco Agro",
+  "categorie": "Alimentaire sec",
+  "ville": "Barcelone",
+  "region": "Catalogne",
+  "pays": "ES",
+  "coord": {
+   "lat": 41.5661,
+   "lon": 2.4681
+  },
+  "certifications": [
+   "ISO 50001",
+   "ISO 9001",
+   "Fairtrade"
+  ],
+  "score_rse": 88,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact56@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 56 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2024,
+   "scope1_t": 457,
+   "scope2_t": 891,
+   "scope3_t": 24874
+  }
+ },
+ {
+  "fournisseur_id": "FOU-057",
+  "raison_sociale": "Lumenterra Trading",
+  "categorie": "Bricolage",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.0318,
+   "lon": 3.1721
+  },
+  "certifications": [
+   "EcoVadis Silver"
+  ],
+  "score_rse": 86,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact57@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 57 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 4772,
+   "scope2_t": 952,
+   "scope3_t": 31256
+  }
+ },
+ {
+  "fournisseur_id": "FOU-058",
+  "raison_sociale": "Terrasol Agro",
+  "categorie": "Frais",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.3916,
+   "lon": -4.5486
+  },
+  "certifications": [
+   "ISO 14001",
+   "FSC"
+  ],
+  "score_rse": 65,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact58@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 58 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-059",
+  "raison_sociale": "Biolumen Trading",
+  "categorie": "Frais",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.6278,
+   "lon": 4.7797
+  },
+  "certifications": [
+   "Fairtrade"
+  ],
+  "score_rse": 40,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact59@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 59 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-060",
+  "raison_sociale": "Atlasverde Textiles",
+  "categorie": "Frais",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.3385,
+   "lon": 0.3415
+  },
+  "certifications": [
+   "ISO 14001"
+  ],
+  "score_rse": 55,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact60@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 60 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-061",
+  "raison_sociale": "Kappaalpha Supply",
+  "categorie": "Électronique",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8674,
+   "lon": -1.3569
+  },
+  "certifications": [
+   "ISO 14001",
+   "SA8000",
+   "Fairtrade"
+  ],
+  "score_rse": 51,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact61@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 61 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-062",
+  "raison_sociale": "Bioverde Industries",
+  "categorie": "Frais",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3965,
+   "lon": 5.1574
+  },
+  "certifications": [
+   "Fairtrade"
+  ],
+  "score_rse": 75,
+  "delai_preparation_h": 72,
+  "contact": {
+   "email": "contact62@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 62 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2024,
+   "scope1_t": 4988,
+   "scope2_t": 1147,
+   "scope3_t": 2077
+  }
+ },
+ {
+  "fournisseur_id": "FOU-063",
+  "raison_sociale": "Novasol Textiles",
+  "categorie": "Électronique",
+  "ville": "Milan",
+  "region": "Lombardie",
+  "pays": "IT",
+  "coord": {
+   "lat": 45.3245,
+   "lon": 8.9158
+  },
+  "certifications": [
+   "Fairtrade"
+  ],
+  "score_rse": 46,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact63@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 63 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2025,
+   "scope1_t": 4557,
+   "scope2_t": 1089,
+   "scope3_t": 52538
+  }
+ },
+ {
+  "fournisseur_id": "FOU-064",
+  "raison_sociale": "Arboratlas Textiles",
+  "categorie": "Alimentaire sec",
+  "ville": "Madrid",
+  "region": "Madrid",
+  "pays": "ES",
+  "coord": {
+   "lat": 40.1577,
+   "lon": -3.4168
+  },
+  "certifications": [
+   "ISO 14001",
+   "ISO 50001"
+  ],
+  "score_rse": 85,
+  "delai_preparation_h": 12,
+  "contact": {
+   "email": "contact64@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 64 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-065",
+  "raison_sociale": "Ecoorion Textiles",
+  "categorie": "Alimentaire sec",
+  "ville": "Turin",
+  "region": "Piémont",
+  "pays": "IT",
+  "coord": {
+   "lat": 45.1971,
+   "lon": 7.5582
+  },
+  "certifications": [
+   "SA8000"
+  ],
+  "score_rse": 79,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact65@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 65 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-066",
+  "raison_sociale": "Novaeco Tech",
+  "categorie": "Frais",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.1897,
+   "lon": 4.1575
+  },
+  "certifications": [
+   "SA8000",
+   "ISO 50001",
+   "ISO 14001"
+  ],
+  "score_rse": 83,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact66@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 66 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  },
+  "engagement_sbti": true
+ },
+ {
+  "fournisseur_id": "FOU-067",
+  "raison_sociale": "Atlasatlas Supply",
+  "categorie": "Hygiène",
+  "ville": "Genève",
+  "region": "Genève",
+  "pays": "CH",
+  "coord": {
+   "lat": 46.1131,
+   "lon": 5.8541
+  },
+  "certifications": [
+   "FSC",
+   "ISO 9001",
+   "EcoVadis Gold"
+  ],
+  "score_rse": 79,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact67@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 67 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-068",
+  "raison_sociale": "Alphaorion Tech",
+  "categorie": "Textile",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9607,
+   "lon": -0.9029
+  },
+  "certifications": [
+   "ISO 9001",
+   "ISO 14001"
+  ],
+  "score_rse": 55,
+  "delai_preparation_h": 24,
+  "contact": {
+   "email": "contact68@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 68 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-069",
+  "raison_sociale": "Solatlas Tech",
+  "categorie": "Hygiène",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.8688,
+   "lon": 4.454
+  },
+  "certifications": [],
+  "score_rse": 39,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact69@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 69 00"
+  },
+  "acces": {
+   "rail": true,
+   "fluvial": false,
+   "maritime": false
+  }
+ },
+ {
+  "fournisseur_id": "FOU-070",
+  "raison_sociale": "Novaalpha Distribution",
+  "categorie": "Électronique",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.5709,
+   "lon": 4.9187
+  },
+  "certifications": [
+   "FSC"
+  ],
+  "score_rse": 58,
+  "delai_preparation_h": 48,
+  "contact": {
+   "email": "contact70@fournisseur-fictif.example",
+   "tel": "+33 1 00 00 70 00"
+  },
+  "acces": {
+   "rail": false,
+   "fluvial": false,
+   "maritime": false
+  },
+  "bilan_carbone": {
+   "annee": 2023,
+   "scope1_t": 3785,
+   "scope2_t": 1993,
+   "scope3_t": 25311
+  }
+ }
+]

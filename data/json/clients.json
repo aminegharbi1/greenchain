@@ -1,0 +1,4285 @@
+[
+ {
+  "client_id": "CLI-001",
+  "nom": "Ecoarbor Tech (Industrie)",
+  "segment": "Industrie",
+  "ville": "Toulouse",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.6306,
+   "lon": 1.4591
+  },
+  "adresse": {
+   "rue": "64 rue de la Logistique",
+   "cp": "15026",
+   "ville": "Toulouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-002",
+  "nom": "Biokappa Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3973,
+   "lon": 4.9766
+  },
+  "adresse": {
+   "rue": "55 rue de la Logistique",
+   "cp": "79292",
+   "ville": "Fos-sur-Mer"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "volume_colis_mois": 7059
+ },
+ {
+  "client_id": "CLI-003",
+  "nom": "Kappalumen Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.4417,
+   "lon": 7.5336
+  },
+  "adresse": {
+   "rue": "175 rue de la Logistique",
+   "cp": "41683",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-004",
+  "nom": "Ecoorion Logistique (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.329,
+   "lon": 5.9042
+  },
+  "adresse": {
+   "rue": "32 rue de la Logistique",
+   "cp": "26811",
+   "ville": "Grenoble"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-005",
+  "nom": "Orionalpha Distribution (Industrie)",
+  "segment": "Industrie",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7139,
+   "lon": 4.8731
+  },
+  "adresse": {
+   "rue": "17 rue de la Logistique",
+   "cp": "40407",
+   "ville": "Lyon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-006",
+  "nom": "Verdealpha Textiles (Restauration)",
+  "segment": "Restauration",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4059,
+   "lon": 4.8986
+  },
+  "adresse": {
+   "rue": "165 rue de la Logistique",
+   "cp": "10460",
+   "ville": "Fos-sur-Mer"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-007",
+  "nom": "Alphaalpha Foods (Restauration)",
+  "segment": "Restauration",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.2532,
+   "lon": -1.5343
+  },
+  "adresse": {
+   "rue": "129 rue de la Logistique",
+   "cp": "08851",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-008",
+  "nom": "Ecoorion Tech (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2732,
+   "lon": 0.5941
+  },
+  "adresse": {
+   "rue": "21 rue de la Logistique",
+   "cp": "33201",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-009",
+  "nom": "Orionarbor Agro (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.1621,
+   "lon": -1.6193
+  },
+  "adresse": {
+   "rue": "152 rue de la Logistique",
+   "cp": "75157",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-010",
+  "nom": "Arborsol Tech (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4132,
+   "lon": 5.1281
+  },
+  "adresse": {
+   "rue": "167 rue de la Logistique",
+   "cp": "27785",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-011",
+  "nom": "Lumenterra Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8902,
+   "lon": 7.3594
+  },
+  "adresse": {
+   "rue": "77 rue de la Logistique",
+   "cp": "59074",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 14904
+ },
+ {
+  "client_id": "CLI-012",
+  "nom": "Alphaeco Textiles (Restauration)",
+  "segment": "Restauration",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.5743,
+   "lon": 0.1882
+  },
+  "adresse": {
+   "rue": "188 rue de la Logistique",
+   "cp": "45998",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-013",
+  "nom": "Verdebio Supply (Industrie)",
+  "segment": "Industrie",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9552,
+   "lon": 4.7992
+  },
+  "adresse": {
+   "rue": "64 rue de la Logistique",
+   "cp": "19099",
+   "ville": "Valence"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-014",
+  "nom": "Ecosol Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.4893,
+   "lon": 0.5273
+  },
+  "adresse": {
+   "rue": "49 rue de la Logistique",
+   "cp": "21510",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-015",
+  "nom": "Atlasorion Supply (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8866,
+   "lon": 7.3347
+  },
+  "adresse": {
+   "rue": "62 rue de la Logistique",
+   "cp": "28597",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-016",
+  "nom": "Bioorion Industries (Industrie)",
+  "segment": "Industrie",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.1862,
+   "lon": 5.9201
+  },
+  "adresse": {
+   "rue": "28 rue de la Logistique",
+   "cp": "56137",
+   "ville": "Grenoble"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-017",
+  "nom": "Orionterra Textiles (Restauration)",
+  "segment": "Restauration",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7857,
+   "lon": 1.21
+  },
+  "adresse": {
+   "rue": "142 rue de la Logistique",
+   "cp": "37075",
+   "ville": "Limoges"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-018",
+  "nom": "Verdealpha Distribution (Restauration)",
+  "segment": "Restauration",
+  "ville": "Nice",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.8272,
+   "lon": 7.3252
+  },
+  "adresse": {
+   "rue": "101 rue de la Logistique",
+   "cp": "48813",
+   "ville": "Nice"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-019",
+  "nom": "Novanova Industries (Restauration)",
+  "segment": "Restauration",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3856,
+   "lon": 0.1127
+  },
+  "adresse": {
+   "rue": "36 rue de la Logistique",
+   "cp": "92341",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-020",
+  "nom": "Soleco Agro (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.5323,
+   "lon": 0.116
+  },
+  "adresse": {
+   "rue": "101 rue de la Logistique",
+   "cp": "79757",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 17123
+ },
+ {
+  "client_id": "CLI-021",
+  "nom": "Lumennova Textiles (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9447,
+   "lon": 4.999
+  },
+  "adresse": {
+   "rue": "85 rue de la Logistique",
+   "cp": "87112",
+   "ville": "Valence"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 1373
+ },
+ {
+  "client_id": "CLI-022",
+  "nom": "Solterra Industries (Restauration)",
+  "segment": "Restauration",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.9215,
+   "lon": 0.2788
+  },
+  "adresse": {
+   "rue": "150 rue de la Logistique",
+   "cp": "62174",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-023",
+  "nom": "Kappaverde Logistique (Restauration)",
+  "segment": "Restauration",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.6099,
+   "lon": -0.0242
+  },
+  "adresse": {
+   "rue": "5 rue de la Logistique",
+   "cp": "57321",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-024",
+  "nom": "Kappakappa Industries (Industrie)",
+  "segment": "Industrie",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6597,
+   "lon": 6.325
+  },
+  "adresse": {
+   "rue": "181 rue de la Logistique",
+   "cp": "18531",
+   "ville": "Nancy"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-025",
+  "nom": "Lumenorion Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0152,
+   "lon": 0.1035
+  },
+  "adresse": {
+   "rue": "140 rue de la Logistique",
+   "cp": "46692",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-026",
+  "nom": "Bioterra Tech (Restauration)",
+  "segment": "Restauration",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8951,
+   "lon": 0.069
+  },
+  "adresse": {
+   "rue": "198 rue de la Logistique",
+   "cp": "37721",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-027",
+  "nom": "Bioverde Trading (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Orléans",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8957,
+   "lon": 1.94
+  },
+  "adresse": {
+   "rue": "98 rue de la Logistique",
+   "cp": "51838",
+   "ville": "Orléans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 10017
+ },
+ {
+  "client_id": "CLI-028",
+  "nom": "Lumenarbor Tech (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.2195,
+   "lon": 5.4798
+  },
+  "adresse": {
+   "rue": "192 rue de la Logistique",
+   "cp": "62219",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 18916
+ },
+ {
+  "client_id": "CLI-029",
+  "nom": "Terraterra Industries (Restauration)",
+  "segment": "Restauration",
+  "ville": "Nice",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.5793,
+   "lon": 7.3213
+  },
+  "adresse": {
+   "rue": "172 rue de la Logistique",
+   "cp": "68231",
+   "ville": "Nice"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-030",
+  "nom": "Arboralpha Industries (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1868,
+   "lon": -1.4425
+  },
+  "adresse": {
+   "rue": "141 rue de la Logistique",
+   "cp": "21416",
+   "ville": "Nantes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-031",
+  "nom": "Ecobio Industries (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0602,
+   "lon": 0.3302
+  },
+  "adresse": {
+   "rue": "197 rue de la Logistique",
+   "cp": "12667",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 6236
+ },
+ {
+  "client_id": "CLI-032",
+  "nom": "Atlaslumen Agro (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.7177,
+   "lon": 0.1737
+  },
+  "adresse": {
+   "rue": "192 rue de la Logistique",
+   "cp": "38897",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-033",
+  "nom": "Arbororion Trading (Industrie)",
+  "segment": "Industrie",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.3724,
+   "lon": -1.6386
+  },
+  "adresse": {
+   "rue": "127 rue de la Logistique",
+   "cp": "18871",
+   "ville": "Nantes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-034",
+  "nom": "Arborbio Agro (Industrie)",
+  "segment": "Industrie",
+  "ville": "Metz",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.2303,
+   "lon": 6.0892
+  },
+  "adresse": {
+   "rue": "4 rue de la Logistique",
+   "cp": "95345",
+   "ville": "Metz"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-035",
+  "nom": "Atlasorion Textiles (Industrie)",
+  "segment": "Industrie",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.074,
+   "lon": 2.4481
+  },
+  "adresse": {
+   "rue": "23 rue de la Logistique",
+   "cp": "52685",
+   "ville": "Dunkerque"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-036",
+  "nom": "Atlasterra Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.9424,
+   "lon": 0.0698
+  },
+  "adresse": {
+   "rue": "193 rue de la Logistique",
+   "cp": "35976",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 9070
+ },
+ {
+  "client_id": "CLI-037",
+  "nom": "Lumenbio Agro (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.2525,
+   "lon": -0.5956
+  },
+  "adresse": {
+   "rue": "104 rue de la Logistique",
+   "cp": "88514",
+   "ville": "Caen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-038",
+  "nom": "Solterra Logistique (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.623,
+   "lon": 7.978
+  },
+  "adresse": {
+   "rue": "35 rue de la Logistique",
+   "cp": "62156",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 14126
+ },
+ {
+  "client_id": "CLI-039",
+  "nom": "Terraarbor Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0987,
+   "lon": 0.3539
+  },
+  "adresse": {
+   "rue": "135 rue de la Logistique",
+   "cp": "58540",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-040",
+  "nom": "Terrasol Trading (Restauration)",
+  "segment": "Restauration",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.4151,
+   "lon": 7.7764
+  },
+  "adresse": {
+   "rue": "39 rue de la Logistique",
+   "cp": "22335",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-041",
+  "nom": "Verdeorion Supply (Industrie)",
+  "segment": "Industrie",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.638,
+   "lon": 7.8632
+  },
+  "adresse": {
+   "rue": "15 rue de la Logistique",
+   "cp": "59135",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-042",
+  "nom": "Kappanova Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.6502,
+   "lon": 3.1456
+  },
+  "adresse": {
+   "rue": "66 rue de la Logistique",
+   "cp": "01763",
+   "ville": "Lille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 1984
+ },
+ {
+  "client_id": "CLI-043",
+  "nom": "Verdelumen Industries (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.643,
+   "lon": 2.6713
+  },
+  "adresse": {
+   "rue": "74 rue de la Logistique",
+   "cp": "53184",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-044",
+  "nom": "Atlasverde Trading (Industrie)",
+  "segment": "Industrie",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3606,
+   "lon": -0.4313
+  },
+  "adresse": {
+   "rue": "35 rue de la Logistique",
+   "cp": "84880",
+   "ville": "Caen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-045",
+  "nom": "Novanova Tech (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.8444,
+   "lon": 1.3779
+  },
+  "adresse": {
+   "rue": "119 rue de la Logistique",
+   "cp": "87736",
+   "ville": "Limoges"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-046",
+  "nom": "Terrakappa Distribution (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.231,
+   "lon": 4.9621
+  },
+  "adresse": {
+   "rue": "9 rue de la Logistique",
+   "cp": "85429",
+   "ville": "Dijon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 8386
+ },
+ {
+  "client_id": "CLI-047",
+  "nom": "Solarbor Industries (Industrie)",
+  "segment": "Industrie",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.5361,
+   "lon": 6.2322
+  },
+  "adresse": {
+   "rue": "63 rue de la Logistique",
+   "cp": "95045",
+   "ville": "Nancy"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-048",
+  "nom": "Orionbio Logistique (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.7837,
+   "lon": 6.3256
+  },
+  "adresse": {
+   "rue": "188 rue de la Logistique",
+   "cp": "74326",
+   "ville": "Nancy"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-049",
+  "nom": "Terraatlas Tech (Restauration)",
+  "segment": "Restauration",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7066,
+   "lon": 2.9041
+  },
+  "adresse": {
+   "rue": "71 rue de la Logistique",
+   "cp": "08570",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-050",
+  "nom": "Arborarbor Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.7191,
+   "lon": 2.6626
+  },
+  "adresse": {
+   "rue": "135 rue de la Logistique",
+   "cp": "41713",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 10326
+ },
+ {
+  "client_id": "CLI-051",
+  "nom": "Terrabio Agro (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.2761,
+   "lon": -4.4665
+  },
+  "adresse": {
+   "rue": "119 rue de la Logistique",
+   "cp": "08575",
+   "ville": "Brest"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-052",
+  "nom": "Ecoarbor Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3061,
+   "lon": 4.8131
+  },
+  "adresse": {
+   "rue": "116 rue de la Logistique",
+   "cp": "48094",
+   "ville": "Fos-sur-Mer"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-053",
+  "nom": "Novaverde Logistique (Restauration)",
+  "segment": "Restauration",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.5456,
+   "lon": 3.1461
+  },
+  "adresse": {
+   "rue": "195 rue de la Logistique",
+   "cp": "76741",
+   "ville": "Lille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-054",
+  "nom": "Novaterra Logistique (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.9011,
+   "lon": 0.4077
+  },
+  "adresse": {
+   "rue": "190 rue de la Logistique",
+   "cp": "16764",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "volume_colis_mois": 8449
+ },
+ {
+  "client_id": "CLI-055",
+  "nom": "Bioatlas Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6548,
+   "lon": 6.0503
+  },
+  "adresse": {
+   "rue": "137 rue de la Logistique",
+   "cp": "84367",
+   "ville": "Nancy"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 17303
+ },
+ {
+  "client_id": "CLI-056",
+  "nom": "Ecoterra Textiles (Industrie)",
+  "segment": "Industrie",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.7377,
+   "lon": 7.4913
+  },
+  "adresse": {
+   "rue": "81 rue de la Logistique",
+   "cp": "53046",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-057",
+  "nom": "Solkappa Foods (Restauration)",
+  "segment": "Restauration",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3197,
+   "lon": 0.1353
+  },
+  "adresse": {
+   "rue": "76 rue de la Logistique",
+   "cp": "20200",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-058",
+  "nom": "Biolumen Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7777,
+   "lon": 3.1663
+  },
+  "adresse": {
+   "rue": "118 rue de la Logistique",
+   "cp": "22750",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 5086
+ },
+ {
+  "client_id": "CLI-059",
+  "nom": "Orionnova Distribution (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.6361,
+   "lon": 7.5357
+  },
+  "adresse": {
+   "rue": "172 rue de la Logistique",
+   "cp": "07782",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-060",
+  "nom": "Orionlumen Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1663,
+   "lon": 4.862
+  },
+  "adresse": {
+   "rue": "16 rue de la Logistique",
+   "cp": "80653",
+   "ville": "Dijon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-061",
+  "nom": "Novanova Trading (Industrie)",
+  "segment": "Industrie",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.5755,
+   "lon": 7.3525
+  },
+  "adresse": {
+   "rue": "185 rue de la Logistique",
+   "cp": "36548",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-062",
+  "nom": "Verdeverde Trading (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.0458,
+   "lon": 4.9812
+  },
+  "adresse": {
+   "rue": "39 rue de la Logistique",
+   "cp": "31196",
+   "ville": "Valence"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-063",
+  "nom": "Atlaslumen Logistique (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.8102,
+   "lon": 2.2431
+  },
+  "adresse": {
+   "rue": "179 rue de la Logistique",
+   "cp": "29307",
+   "ville": "Amiens"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 1538
+ },
+ {
+  "client_id": "CLI-064",
+  "nom": "Novaarbor Industries (Industrie)",
+  "segment": "Industrie",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.8039,
+   "lon": -0.642
+  },
+  "adresse": {
+   "rue": "180 rue de la Logistique",
+   "cp": "22084",
+   "ville": "Bordeaux"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-065",
+  "nom": "Orionnova Logistique (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.2817,
+   "lon": 4.2156
+  },
+  "adresse": {
+   "rue": "55 rue de la Logistique",
+   "cp": "89908",
+   "ville": "Reims"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-066",
+  "nom": "Orionsol Industries (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4489,
+   "lon": 5.4646
+  },
+  "adresse": {
+   "rue": "46 rue de la Logistique",
+   "cp": "41016",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 13551
+ },
+ {
+  "client_id": "CLI-067",
+  "nom": "Atlasarbor Trading (Restauration)",
+  "segment": "Restauration",
+  "ville": "Toulouse",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.5317,
+   "lon": 1.4768
+  },
+  "adresse": {
+   "rue": "85 rue de la Logistique",
+   "cp": "50773",
+   "ville": "Toulouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-068",
+  "nom": "Atlasterra Distribution (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.0215,
+   "lon": 4.813
+  },
+  "adresse": {
+   "rue": "88 rue de la Logistique",
+   "cp": "78787",
+   "ville": "Valence"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-069",
+  "nom": "Lumenterra Textiles (Industrie)",
+  "segment": "Industrie",
+  "ville": "Orléans",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.7335,
+   "lon": 1.7928
+  },
+  "adresse": {
+   "rue": "142 rue de la Logistique",
+   "cp": "49442",
+   "ville": "Orléans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-070",
+  "nom": "Kappaverde Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.9361,
+   "lon": -0.6839
+  },
+  "adresse": {
+   "rue": "69 rue de la Logistique",
+   "cp": "20389",
+   "ville": "Bordeaux"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-071",
+  "nom": "Biolumen Textiles (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.3239,
+   "lon": -4.6878
+  },
+  "adresse": {
+   "rue": "195 rue de la Logistique",
+   "cp": "35104",
+   "ville": "Brest"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-072",
+  "nom": "Verdenova Distribution (Industrie)",
+  "segment": "Industrie",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.6806,
+   "lon": 2.9231
+  },
+  "adresse": {
+   "rue": "91 rue de la Logistique",
+   "cp": "71095",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-073",
+  "nom": "Kappaorion Logistique (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.2143,
+   "lon": -4.5302
+  },
+  "adresse": {
+   "rue": "147 rue de la Logistique",
+   "cp": "67173",
+   "ville": "Brest"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-074",
+  "nom": "Verdealpha Foods (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0337,
+   "lon": -1.7968
+  },
+  "adresse": {
+   "rue": "71 rue de la Logistique",
+   "cp": "54306",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-075",
+  "nom": "Solsol Logistique (Industrie)",
+  "segment": "Industrie",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.0935,
+   "lon": -0.501
+  },
+  "adresse": {
+   "rue": "118 rue de la Logistique",
+   "cp": "14138",
+   "ville": "Caen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-076",
+  "nom": "Lumeneco Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3811,
+   "lon": 3.9704
+  },
+  "adresse": {
+   "rue": "167 rue de la Logistique",
+   "cp": "77139",
+   "ville": "Reims"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 16196
+ },
+ {
+  "client_id": "CLI-077",
+  "nom": "Biokappa Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Orléans",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.7868,
+   "lon": 1.8568
+  },
+  "adresse": {
+   "rue": "148 rue de la Logistique",
+   "cp": "32333",
+   "ville": "Orléans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "volume_colis_mois": 12460
+ },
+ {
+  "client_id": "CLI-078",
+  "nom": "Alphaarbor Trading (Restauration)",
+  "segment": "Restauration",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.7287,
+   "lon": 7.5981
+  },
+  "adresse": {
+   "rue": "7 rue de la Logistique",
+   "cp": "94472",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-079",
+  "nom": "Atlasarbor Supply (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.0563,
+   "lon": 4.9759
+  },
+  "adresse": {
+   "rue": "36 rue de la Logistique",
+   "cp": "82310",
+   "ville": "Avignon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-080",
+  "nom": "Lumensol Foods (Restauration)",
+  "segment": "Restauration",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.8032,
+   "lon": 2.6765
+  },
+  "adresse": {
+   "rue": "137 rue de la Logistique",
+   "cp": "65945",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-081",
+  "nom": "Solarbor Distribution (Restauration)",
+  "segment": "Restauration",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4008,
+   "lon": 5.298
+  },
+  "adresse": {
+   "rue": "28 rue de la Logistique",
+   "cp": "32673",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-082",
+  "nom": "Ecoatlas Distribution (Industrie)",
+  "segment": "Industrie",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3188,
+   "lon": 5.4444
+  },
+  "adresse": {
+   "rue": "3 rue de la Logistique",
+   "cp": "13264",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-083",
+  "nom": "Kappaorion Agro (Restauration)",
+  "segment": "Restauration",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.9036,
+   "lon": 4.7871
+  },
+  "adresse": {
+   "rue": "89 rue de la Logistique",
+   "cp": "04494",
+   "ville": "Avignon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-084",
+  "nom": "Ecobio Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Bordeaux",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.6996,
+   "lon": -0.353
+  },
+  "adresse": {
+   "rue": "117 rue de la Logistique",
+   "cp": "27533",
+   "ville": "Bordeaux"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-085",
+  "nom": "Verdebio Industries (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1957,
+   "lon": -1.4531
+  },
+  "adresse": {
+   "rue": "182 rue de la Logistique",
+   "cp": "15023",
+   "ville": "Nantes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 5885
+ },
+ {
+  "client_id": "CLI-086",
+  "nom": "Orionatlas Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7838,
+   "lon": 3.1136
+  },
+  "adresse": {
+   "rue": "60 rue de la Logistique",
+   "cp": "52644",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "volume_colis_mois": 13462
+ },
+ {
+  "client_id": "CLI-087",
+  "nom": "Solatlas Foods (Industrie)",
+  "segment": "Industrie",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.8495,
+   "lon": 5.0325
+  },
+  "adresse": {
+   "rue": "2 rue de la Logistique",
+   "cp": "91219",
+   "ville": "Lyon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-088",
+  "nom": "Ecoterra Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.3259,
+   "lon": -1.5351
+  },
+  "adresse": {
+   "rue": "30 rue de la Logistique",
+   "cp": "34686",
+   "ville": "Nantes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 13234
+ },
+ {
+  "client_id": "CLI-089",
+  "nom": "Solalpha Tech (Industrie)",
+  "segment": "Industrie",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.8654,
+   "lon": 1.183
+  },
+  "adresse": {
+   "rue": "158 rue de la Logistique",
+   "cp": "76086",
+   "ville": "Limoges"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-090",
+  "nom": "Kappaalpha Trading (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.4788,
+   "lon": 7.5556
+  },
+  "adresse": {
+   "rue": "100 rue de la Logistique",
+   "cp": "54610",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "volume_colis_mois": 14362
+ },
+ {
+  "client_id": "CLI-091",
+  "nom": "Orionalpha Supply (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.0292,
+   "lon": 2.3962
+  },
+  "adresse": {
+   "rue": "74 rue de la Logistique",
+   "cp": "18191",
+   "ville": "Dunkerque"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-092",
+  "nom": "Alphaterra Foods (Industrie)",
+  "segment": "Industrie",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.7607,
+   "lon": 3.2887
+  },
+  "adresse": {
+   "rue": "144 rue de la Logistique",
+   "cp": "65668",
+   "ville": "Lille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-093",
+  "nom": "Verdesol Industries (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.6557,
+   "lon": 0.3112
+  },
+  "adresse": {
+   "rue": "195 rue de la Logistique",
+   "cp": "29299",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-094",
+  "nom": "Orionorion Distribution (Industrie)",
+  "segment": "Industrie",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.0684,
+   "lon": 5.7021
+  },
+  "adresse": {
+   "rue": "147 rue de la Logistique",
+   "cp": "15274",
+   "ville": "Grenoble"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-095",
+  "nom": "Atlasverde Logistique (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3897,
+   "lon": 5.3399
+  },
+  "adresse": {
+   "rue": "77 rue de la Logistique",
+   "cp": "05460",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-096",
+  "nom": "Terrakappa Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.0806,
+   "lon": 4.6098
+  },
+  "adresse": {
+   "rue": "182 rue de la Logistique",
+   "cp": "79647",
+   "ville": "Avignon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-097",
+  "nom": "Ecoorion Tech (Restauration)",
+  "segment": "Restauration",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.805,
+   "lon": 6.3406
+  },
+  "adresse": {
+   "rue": "153 rue de la Logistique",
+   "cp": "69172",
+   "ville": "Nancy"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-098",
+  "nom": "Arborverde Agro (Restauration)",
+  "segment": "Restauration",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.2142,
+   "lon": 5.956
+  },
+  "adresse": {
+   "rue": "193 rue de la Logistique",
+   "cp": "53940",
+   "ville": "Grenoble"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-099",
+  "nom": "Kappaeco Logistique (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.1896,
+   "lon": -1.8664
+  },
+  "adresse": {
+   "rue": "195 rue de la Logistique",
+   "cp": "87402",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-100",
+  "nom": "Atlasorion Tech (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.535,
+   "lon": 0.1223
+  },
+  "adresse": {
+   "rue": "178 rue de la Logistique",
+   "cp": "48465",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-101",
+  "nom": "Kappalumen Textiles (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Paris",
+  "region": "Île-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.9899,
+   "lon": 2.53
+  },
+  "adresse": {
+   "rue": "17 rue de la Logistique",
+   "cp": "69407",
+   "ville": "Paris"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-102",
+  "nom": "Ecoorion Agro (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6901,
+   "lon": 6.0932
+  },
+  "adresse": {
+   "rue": "145 rue de la Logistique",
+   "cp": "63807",
+   "ville": "Nancy"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 2005
+ },
+ {
+  "client_id": "CLI-103",
+  "nom": "Verdealpha Supply (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2635,
+   "lon": -1.3813
+  },
+  "adresse": {
+   "rue": "117 rue de la Logistique",
+   "cp": "01981",
+   "ville": "Nantes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-104",
+  "nom": "Verdearbor Textiles (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2711,
+   "lon": 0.9069
+  },
+  "adresse": {
+   "rue": "65 rue de la Logistique",
+   "cp": "11380",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 2196
+ },
+ {
+  "client_id": "CLI-105",
+  "nom": "Atlasarbor Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.8793,
+   "lon": 1.3769
+  },
+  "adresse": {
+   "rue": "181 rue de la Logistique",
+   "cp": "13001",
+   "ville": "Limoges"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-106",
+  "nom": "Novanova Textiles (Industrie)",
+  "segment": "Industrie",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.1508,
+   "lon": -1.668
+  },
+  "adresse": {
+   "rue": "31 rue de la Logistique",
+   "cp": "55710",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-107",
+  "nom": "Verdeeco Textiles (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2799,
+   "lon": 5.1593
+  },
+  "adresse": {
+   "rue": "77 rue de la Logistique",
+   "cp": "18391",
+   "ville": "Dijon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-108",
+  "nom": "Arboralpha Supply (Restauration)",
+  "segment": "Restauration",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3385,
+   "lon": 0.1405
+  },
+  "adresse": {
+   "rue": "90 rue de la Logistique",
+   "cp": "93218",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-109",
+  "nom": "Verdeverde Agro (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.6218,
+   "lon": 0.3105
+  },
+  "adresse": {
+   "rue": "193 rue de la Logistique",
+   "cp": "16603",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-110",
+  "nom": "Arborverde Logistique (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.6322,
+   "lon": 2.7103
+  },
+  "adresse": {
+   "rue": "142 rue de la Logistique",
+   "cp": "77614",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 1378
+ },
+ {
+  "client_id": "CLI-111",
+  "nom": "Kappaatlas Tech (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2879,
+   "lon": 0.7398
+  },
+  "adresse": {
+   "rue": "166 rue de la Logistique",
+   "cp": "07802",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-112",
+  "nom": "Verdeorion Industries (Restauration)",
+  "segment": "Restauration",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.7089,
+   "lon": 7.2032
+  },
+  "adresse": {
+   "rue": "93 rue de la Logistique",
+   "cp": "41135",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-113",
+  "nom": "Verdenova Distribution (Industrie)",
+  "segment": "Industrie",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.1997,
+   "lon": -0.5388
+  },
+  "adresse": {
+   "rue": "4 rue de la Logistique",
+   "cp": "34220",
+   "ville": "Caen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-114",
+  "nom": "Atlasatlas Foods (Restauration)",
+  "segment": "Restauration",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.8364,
+   "lon": 1.3269
+  },
+  "adresse": {
+   "rue": "22 rue de la Logistique",
+   "cp": "82549",
+   "ville": "Limoges"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-115",
+  "nom": "Alphaorion Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Nice",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.5599,
+   "lon": 7.0461
+  },
+  "adresse": {
+   "rue": "101 rue de la Logistique",
+   "cp": "76649",
+   "ville": "Nice"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-116",
+  "nom": "Novaterra Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.4656,
+   "lon": 0.8029
+  },
+  "adresse": {
+   "rue": "112 rue de la Logistique",
+   "cp": "15464",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-117",
+  "nom": "Verdenova Agro (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.4538,
+   "lon": 0.7661
+  },
+  "adresse": {
+   "rue": "180 rue de la Logistique",
+   "cp": "02167",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-118",
+  "nom": "Alphaeco Agro (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4442,
+   "lon": 5.1104
+  },
+  "adresse": {
+   "rue": "192 rue de la Logistique",
+   "cp": "35750",
+   "ville": "Fos-sur-Mer"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 11477
+ },
+ {
+  "client_id": "CLI-119",
+  "nom": "Arborverde Supply (Restauration)",
+  "segment": "Restauration",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.6168,
+   "lon": 2.6713
+  },
+  "adresse": {
+   "rue": "117 rue de la Logistique",
+   "cp": "66368",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-120",
+  "nom": "Arborkappa Distribution (Restauration)",
+  "segment": "Restauration",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.0595,
+   "lon": -0.2308
+  },
+  "adresse": {
+   "rue": "59 rue de la Logistique",
+   "cp": "95521",
+   "ville": "Caen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-121",
+  "nom": "Alphanova Trading (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6144,
+   "lon": 3.0172
+  },
+  "adresse": {
+   "rue": "183 rue de la Logistique",
+   "cp": "95671",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-122",
+  "nom": "Verdesol Textiles (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7478,
+   "lon": 3.2
+  },
+  "adresse": {
+   "rue": "31 rue de la Logistique",
+   "cp": "65689",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 7813
+ },
+ {
+  "client_id": "CLI-123",
+  "nom": "Lumenbio Tech (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.6115,
+   "lon": 5.1779
+  },
+  "adresse": {
+   "rue": "84 rue de la Logistique",
+   "cp": "12566",
+   "ville": "Fos-sur-Mer"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-124",
+  "nom": "Terralumen Textiles (Restauration)",
+  "segment": "Restauration",
+  "ville": "Metz",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.0439,
+   "lon": 6.3219
+  },
+  "adresse": {
+   "rue": "152 rue de la Logistique",
+   "cp": "64791",
+   "ville": "Metz"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-125",
+  "nom": "Orioneco Industries (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3161,
+   "lon": 0.0619
+  },
+  "adresse": {
+   "rue": "86 rue de la Logistique",
+   "cp": "01777",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-126",
+  "nom": "Lumennova Agro (Industrie)",
+  "segment": "Industrie",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.1118,
+   "lon": -1.3062
+  },
+  "adresse": {
+   "rue": "183 rue de la Logistique",
+   "cp": "36095",
+   "ville": "Nantes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-127",
+  "nom": "Kappaverde Distribution (Industrie)",
+  "segment": "Industrie",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.4067,
+   "lon": 5.1479
+  },
+  "adresse": {
+   "rue": "130 rue de la Logistique",
+   "cp": "18652",
+   "ville": "Fos-sur-Mer"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-128",
+  "nom": "Biobio Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.6056,
+   "lon": 3.2951
+  },
+  "adresse": {
+   "rue": "101 rue de la Logistique",
+   "cp": "90851",
+   "ville": "Lille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-129",
+  "nom": "Alphasol Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.8668,
+   "lon": 4.5879
+  },
+  "adresse": {
+   "rue": "40 rue de la Logistique",
+   "cp": "14168",
+   "ville": "Avignon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-130",
+  "nom": "Lumenbio Supply (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.4433,
+   "lon": 0.2673
+  },
+  "adresse": {
+   "rue": "68 rue de la Logistique",
+   "cp": "16092",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-131",
+  "nom": "Verdekappa Logistique (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.1933,
+   "lon": 5.5529
+  },
+  "adresse": {
+   "rue": "92 rue de la Logistique",
+   "cp": "51525",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-132",
+  "nom": "Lumenorion Trading (Industrie)",
+  "segment": "Industrie",
+  "ville": "Montpellier",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.7263,
+   "lon": 3.7098
+  },
+  "adresse": {
+   "rue": "64 rue de la Logistique",
+   "cp": "13473",
+   "ville": "Montpellier"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-133",
+  "nom": "Alphaterra Foods (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.3971,
+   "lon": 7.9214
+  },
+  "adresse": {
+   "rue": "96 rue de la Logistique",
+   "cp": "88645",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-134",
+  "nom": "Terraarbor Supply (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Montpellier",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.7614,
+   "lon": 3.659
+  },
+  "adresse": {
+   "rue": "33 rue de la Logistique",
+   "cp": "12926",
+   "ville": "Montpellier"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-135",
+  "nom": "Solatlas Foods (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.4082,
+   "lon": 7.732
+  },
+  "adresse": {
+   "rue": "128 rue de la Logistique",
+   "cp": "04391",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-136",
+  "nom": "Lumenalpha Industries (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.7912,
+   "lon": 2.1356
+  },
+  "adresse": {
+   "rue": "158 rue de la Logistique",
+   "cp": "80631",
+   "ville": "Amiens"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 16847
+ },
+ {
+  "client_id": "CLI-137",
+  "nom": "Bioatlas Agro (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.7179,
+   "lon": 0.3292
+  },
+  "adresse": {
+   "rue": "108 rue de la Logistique",
+   "cp": "26658",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-138",
+  "nom": "Lumenorion Supply (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.9404,
+   "lon": 4.9806
+  },
+  "adresse": {
+   "rue": "89 rue de la Logistique",
+   "cp": "73514",
+   "ville": "Lyon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 6392
+ },
+ {
+  "client_id": "CLI-139",
+  "nom": "Novalumen Trading (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6987,
+   "lon": 4.6919
+  },
+  "adresse": {
+   "rue": "92 rue de la Logistique",
+   "cp": "75238",
+   "ville": "Lyon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 8621
+ },
+ {
+  "client_id": "CLI-140",
+  "nom": "Terrasol Foods (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6939,
+   "lon": 3.2492
+  },
+  "adresse": {
+   "rue": "91 rue de la Logistique",
+   "cp": "23180",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-141",
+  "nom": "Solsol Agro (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.0432,
+   "lon": 2.0541
+  },
+  "adresse": {
+   "rue": "145 rue de la Logistique",
+   "cp": "25856",
+   "ville": "Amiens"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "volume_colis_mois": 18264
+ },
+ {
+  "client_id": "CLI-142",
+  "nom": "Terrasol Logistique (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2771,
+   "lon": 0.4481
+  },
+  "adresse": {
+   "rue": "6 rue de la Logistique",
+   "cp": "68489",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-143",
+  "nom": "Novanova Agro (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0596,
+   "lon": -1.8434
+  },
+  "adresse": {
+   "rue": "151 rue de la Logistique",
+   "cp": "91939",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 17745
+ },
+ {
+  "client_id": "CLI-144",
+  "nom": "Solverde Textiles (Industrie)",
+  "segment": "Industrie",
+  "ville": "Caen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.349,
+   "lon": -0.4358
+  },
+  "adresse": {
+   "rue": "78 rue de la Logistique",
+   "cp": "42139",
+   "ville": "Caen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-145",
+  "nom": "Kappasol Textiles (Restauration)",
+  "segment": "Restauration",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8038,
+   "lon": 7.1689
+  },
+  "adresse": {
+   "rue": "58 rue de la Logistique",
+   "cp": "86603",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-146",
+  "nom": "Kappanova Foods (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.4783,
+   "lon": 0.5796
+  },
+  "adresse": {
+   "rue": "198 rue de la Logistique",
+   "cp": "73033",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-147",
+  "nom": "Alphaeco Distribution (Industrie)",
+  "segment": "Industrie",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.3723,
+   "lon": 4.838
+  },
+  "adresse": {
+   "rue": "61 rue de la Logistique",
+   "cp": "45327",
+   "ville": "Dijon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-148",
+  "nom": "Kappaverde Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.2388,
+   "lon": 3.9116
+  },
+  "adresse": {
+   "rue": "66 rue de la Logistique",
+   "cp": "14737",
+   "ville": "Reims"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-149",
+  "nom": "Lumenatlas Textiles (Industrie)",
+  "segment": "Industrie",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.0328,
+   "lon": 5.0466
+  },
+  "adresse": {
+   "rue": "140 rue de la Logistique",
+   "cp": "49103",
+   "ville": "Avignon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-150",
+  "nom": "Bionova Textiles (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Rouen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.4254,
+   "lon": 1.2524
+  },
+  "adresse": {
+   "rue": "67 rue de la Logistique",
+   "cp": "14075",
+   "ville": "Rouen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-151",
+  "nom": "Ecosol Supply (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Rouen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.5266,
+   "lon": 1.1231
+  },
+  "adresse": {
+   "rue": "181 rue de la Logistique",
+   "cp": "04441",
+   "ville": "Rouen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-152",
+  "nom": "Terraatlas Trading (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.5754,
+   "lon": 2.6905
+  },
+  "adresse": {
+   "rue": "185 rue de la Logistique",
+   "cp": "94553",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-153",
+  "nom": "Orionlumen Agro (Restauration)",
+  "segment": "Restauration",
+  "ville": "Tours",
+  "region": "Centre-Val de Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2994,
+   "lon": 0.454
+  },
+  "adresse": {
+   "rue": "14 rue de la Logistique",
+   "cp": "47003",
+   "ville": "Tours"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-154",
+  "nom": "Arborbio Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8978,
+   "lon": -0.0442
+  },
+  "adresse": {
+   "rue": "122 rue de la Logistique",
+   "cp": "15315",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-155",
+  "nom": "Atlasalpha Textiles (Restauration)",
+  "segment": "Restauration",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8923,
+   "lon": 7.2155
+  },
+  "adresse": {
+   "rue": "98 rue de la Logistique",
+   "cp": "48191",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-156",
+  "nom": "Solnova Agro (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Avignon",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.9364,
+   "lon": 4.6656
+  },
+  "adresse": {
+   "rue": "193 rue de la Logistique",
+   "cp": "90683",
+   "ville": "Avignon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 18242
+ },
+ {
+  "client_id": "CLI-157",
+  "nom": "Novaatlas Trading (Restauration)",
+  "segment": "Restauration",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.7496,
+   "lon": 0.386
+  },
+  "adresse": {
+   "rue": "108 rue de la Logistique",
+   "cp": "69703",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-158",
+  "nom": "Orionsol Trading (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.7694,
+   "lon": 2.8711
+  },
+  "adresse": {
+   "rue": "147 rue de la Logistique",
+   "cp": "87635",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-159",
+  "nom": "Terraalpha Industries (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 51.1958,
+   "lon": 2.2063
+  },
+  "adresse": {
+   "rue": "109 rue de la Logistique",
+   "cp": "11699",
+   "ville": "Dunkerque"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  }
+ },
+ {
+  "client_id": "CLI-160",
+  "nom": "Verdeatlas Trading (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Montpellier",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.546,
+   "lon": 3.9935
+  },
+  "adresse": {
+   "rue": "102 rue de la Logistique",
+   "cp": "71333",
+   "ville": "Montpellier"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-161",
+  "nom": "Atlasverde Foods (Restauration)",
+  "segment": "Restauration",
+  "ville": "Paris",
+  "region": "Île-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.9603,
+   "lon": 2.4151
+  },
+  "adresse": {
+   "rue": "39 rue de la Logistique",
+   "cp": "19580",
+   "ville": "Paris"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-162",
+  "nom": "Orioneco Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Nantes",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2406,
+   "lon": -1.7586
+  },
+  "adresse": {
+   "rue": "68 rue de la Logistique",
+   "cp": "50670",
+   "ville": "Nantes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  },
+  "volume_colis_mois": 1727
+ },
+ {
+  "client_id": "CLI-163",
+  "nom": "Arborkappa Foods (Restauration)",
+  "segment": "Restauration",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.9531,
+   "lon": 2.1944
+  },
+  "adresse": {
+   "rue": "10 rue de la Logistique",
+   "cp": "51910",
+   "ville": "Dunkerque"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-164",
+  "nom": "Novaeco Tech (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Lille",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.7176,
+   "lon": 3.2728
+  },
+  "adresse": {
+   "rue": "80 rue de la Logistique",
+   "cp": "36863",
+   "ville": "Lille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 7969
+ },
+ {
+  "client_id": "CLI-165",
+  "nom": "Biokappa Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.0451,
+   "lon": -1.553
+  },
+  "adresse": {
+   "rue": "155 rue de la Logistique",
+   "cp": "83091",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 13842
+ },
+ {
+  "client_id": "CLI-166",
+  "nom": "Orionalpha Distribution (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Mulhouse",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.8435,
+   "lon": 7.5243
+  },
+  "adresse": {
+   "rue": "80 rue de la Logistique",
+   "cp": "91518",
+   "ville": "Mulhouse"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-167",
+  "nom": "Terranova Supply (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Dunkerque",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 50.9233,
+   "lon": 2.5477
+  },
+  "adresse": {
+   "rue": "13 rue de la Logistique",
+   "cp": "47721",
+   "ville": "Dunkerque"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-168",
+  "nom": "Arbornova Logistique (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.4418,
+   "lon": 4.4564
+  },
+  "adresse": {
+   "rue": "96 rue de la Logistique",
+   "cp": "63608",
+   "ville": "Saint-Étienne"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-169",
+  "nom": "Kappakappa Distribution (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.8379,
+   "lon": 2.4692
+  },
+  "adresse": {
+   "rue": "73 rue de la Logistique",
+   "cp": "04395",
+   "ville": "Amiens"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "volume_colis_mois": 7753
+ },
+ {
+  "client_id": "CLI-170",
+  "nom": "Orionnova Industries (Industrie)",
+  "segment": "Industrie",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.386,
+   "lon": 4.9226
+  },
+  "adresse": {
+   "rue": "122 rue de la Logistique",
+   "cp": "17662",
+   "ville": "Dijon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-171",
+  "nom": "Kappakappa Tech (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Dijon",
+  "region": "Bourgogne-Franche-Comté",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.2328,
+   "lon": 5.1975
+  },
+  "adresse": {
+   "rue": "109 rue de la Logistique",
+   "cp": "49872",
+   "ville": "Dijon"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  },
+  "volume_colis_mois": 7650
+ },
+ {
+  "client_id": "CLI-172",
+  "nom": "Atlassol Distribution (Restauration)",
+  "segment": "Restauration",
+  "ville": "Saint-Étienne",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.3687,
+   "lon": 4.3976
+  },
+  "adresse": {
+   "rue": "2 rue de la Logistique",
+   "cp": "66678",
+   "ville": "Saint-Étienne"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-173",
+  "nom": "Ecobio Textiles (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.1154,
+   "lon": 5.523
+  },
+  "adresse": {
+   "rue": "71 rue de la Logistique",
+   "cp": "34671",
+   "ville": "Grenoble"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-174",
+  "nom": "Solatlas Textiles (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Metz",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.9928,
+   "lon": 6.3121
+  },
+  "adresse": {
+   "rue": "175 rue de la Logistique",
+   "cp": "18738",
+   "ville": "Metz"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-175",
+  "nom": "Kappanova Logistique (Industrie)",
+  "segment": "Industrie",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.1013,
+   "lon": 5.6822
+  },
+  "adresse": {
+   "rue": "88 rue de la Logistique",
+   "cp": "93730",
+   "ville": "Grenoble"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-176",
+  "nom": "Alphabio Distribution (Restauration)",
+  "segment": "Restauration",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.8966,
+   "lon": 2.4731
+  },
+  "adresse": {
+   "rue": "121 rue de la Logistique",
+   "cp": "17758",
+   "ville": "Amiens"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-177",
+  "nom": "Kappabio Foods (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.3137,
+   "lon": 3.8896
+  },
+  "adresse": {
+   "rue": "85 rue de la Logistique",
+   "cp": "48266",
+   "ville": "Reims"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-178",
+  "nom": "Solsol Distribution (Restauration)",
+  "segment": "Restauration",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.5624,
+   "lon": 7.9399
+  },
+  "adresse": {
+   "rue": "121 rue de la Logistique",
+   "cp": "25512",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-179",
+  "nom": "Alphaterra Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Fos-sur-Mer",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3653,
+   "lon": 4.7163
+  },
+  "adresse": {
+   "rue": "105 rue de la Logistique",
+   "cp": "73914",
+   "ville": "Fos-sur-Mer"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-180",
+  "nom": "Lumeneco Agro (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.4278,
+   "lon": 0.2186
+  },
+  "adresse": {
+   "rue": "81 rue de la Logistique",
+   "cp": "82059",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-181",
+  "nom": "Lumenverde Agro (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Nancy",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.7861,
+   "lon": 6.0141
+  },
+  "adresse": {
+   "rue": "158 rue de la Logistique",
+   "cp": "56648",
+   "ville": "Nancy"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-182",
+  "nom": "Kappaeco Industries (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Le Mans",
+  "region": "Pays de la Loire",
+  "pays": "FR",
+  "coord": {
+   "lat": 47.964,
+   "lon": -0.0381
+  },
+  "adresse": {
+   "rue": "83 rue de la Logistique",
+   "cp": "68195",
+   "ville": "Le Mans"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-183",
+  "nom": "Alphaverde Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Clermont-Ferrand",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6794,
+   "lon": 3.2803
+  },
+  "adresse": {
+   "rue": "129 rue de la Logistique",
+   "cp": "76313",
+   "ville": "Clermont-Ferrand"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 10271
+ },
+ {
+  "client_id": "CLI-184",
+  "nom": "Ecoatlas Agro (Restauration)",
+  "segment": "Restauration",
+  "ville": "Grenoble",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.1721,
+   "lon": 5.7344
+  },
+  "adresse": {
+   "rue": "88 rue de la Logistique",
+   "cp": "63367",
+   "ville": "Grenoble"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-185",
+  "nom": "Terrakappa Industries (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Limoges",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 45.6607,
+   "lon": 1.1196
+  },
+  "adresse": {
+   "rue": "151 rue de la Logistique",
+   "cp": "65173",
+   "ville": "Limoges"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-186",
+  "nom": "Solnova Industries (Restauration)",
+  "segment": "Restauration",
+  "ville": "Brest",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.5257,
+   "lon": -4.6112
+  },
+  "adresse": {
+   "rue": "170 rue de la Logistique",
+   "cp": "14669",
+   "ville": "Brest"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-187",
+  "nom": "Biolumen Agro (Restauration)",
+  "segment": "Restauration",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.543,
+   "lon": 7.6906
+  },
+  "adresse": {
+   "rue": "53 rue de la Logistique",
+   "cp": "89702",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-188",
+  "nom": "Solsol Agro (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Poitiers",
+  "region": "Nouvelle-Aquitaine",
+  "pays": "FR",
+  "coord": {
+   "lat": 46.6383,
+   "lon": 0.4233
+  },
+  "adresse": {
+   "rue": "108 rue de la Logistique",
+   "cp": "14523",
+   "ville": "Poitiers"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 9763
+ },
+ {
+  "client_id": "CLI-189",
+  "nom": "Terrabio Trading (Restauration)",
+  "segment": "Restauration",
+  "ville": "Strasbourg",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.6756,
+   "lon": 7.7508
+  },
+  "adresse": {
+   "rue": "52 rue de la Logistique",
+   "cp": "46720",
+   "ville": "Strasbourg"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "après-midi"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-190",
+  "nom": "Ecoterra Industries (Industrie)",
+  "segment": "Industrie",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.3133,
+   "lon": 5.5804
+  },
+  "adresse": {
+   "rue": "4 rue de la Logistique",
+   "cp": "86091",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-191",
+  "nom": "Kappakappa Distribution (Grande distribution)",
+  "segment": "Grande distribution",
+  "ville": "Le Havre",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.656,
+   "lon": 0.2513
+  },
+  "adresse": {
+   "rue": "66 rue de la Logistique",
+   "cp": "83236",
+   "ville": "Le Havre"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-192",
+  "nom": "Novabio Textiles (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Montpellier",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.5981,
+   "lon": 3.6718
+  },
+  "adresse": {
+   "rue": "174 rue de la Logistique",
+   "cp": "41436",
+   "ville": "Montpellier"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-193",
+  "nom": "Ecoeco Supply (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Marseille",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "pays": "FR",
+  "coord": {
+   "lat": 43.1193,
+   "lon": 5.1846
+  },
+  "adresse": {
+   "rue": "160 rue de la Logistique",
+   "cp": "35899",
+   "ville": "Marseille"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-194",
+  "nom": "Bioatlas Supply (Industrie)",
+  "segment": "Industrie",
+  "ville": "Reims",
+  "region": "Grand Est",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.1437,
+   "lon": 3.9811
+  },
+  "adresse": {
+   "rue": "108 rue de la Logistique",
+   "cp": "84907",
+   "ville": "Reims"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-195",
+  "nom": "Verdeatlas Supply (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Rennes",
+  "region": "Bretagne",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.1877,
+   "lon": -1.9043
+  },
+  "adresse": {
+   "rue": "146 rue de la Logistique",
+   "cp": "87448",
+   "ville": "Rennes"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ },
+ {
+  "client_id": "CLI-196",
+  "nom": "Lumenlumen Distribution (Commerce de proximité)",
+  "segment": "Commerce de proximité",
+  "ville": "Amiens",
+  "region": "Hauts-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.9341,
+   "lon": 2.4819
+  },
+  "adresse": {
+   "rue": "106 rue de la Logistique",
+   "cp": "57047",
+   "ville": "Amiens"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "nuit"
+  }
+ },
+ {
+  "client_id": "CLI-197",
+  "nom": "Kappasol Logistique (Restauration)",
+  "segment": "Restauration",
+  "ville": "Paris",
+  "region": "Île-de-France",
+  "pays": "FR",
+  "coord": {
+   "lat": 48.9307,
+   "lon": 2.4432
+  },
+  "adresse": {
+   "rue": "172 rue de la Logistique",
+   "cp": "44531",
+   "ville": "Paris"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "exigence_froid": true
+ },
+ {
+  "client_id": "CLI-198",
+  "nom": "Arborarbor Foods (E-commerce)",
+  "segment": "E-commerce",
+  "ville": "Perpignan",
+  "region": "Occitanie",
+  "pays": "FR",
+  "coord": {
+   "lat": 42.7573,
+   "lon": 2.7661
+  },
+  "adresse": {
+   "rue": "39 rue de la Logistique",
+   "cp": "72913",
+   "ville": "Perpignan"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  },
+  "volume_colis_mois": 881
+ },
+ {
+  "client_id": "CLI-199",
+  "nom": "Alphaverde Supply (Industrie)",
+  "segment": "Industrie",
+  "ville": "Rouen",
+  "region": "Normandie",
+  "pays": "FR",
+  "coord": {
+   "lat": 49.445,
+   "lon": 1.0833
+  },
+  "adresse": {
+   "rue": "83 rue de la Logistique",
+   "cp": "31338",
+   "ville": "Rouen"
+  },
+  "preferences": {
+   "livraison_bas_carbone": false,
+   "creneau": "matin"
+  }
+ },
+ {
+  "client_id": "CLI-200",
+  "nom": "Terraverde Supply (Industrie)",
+  "segment": "Industrie",
+  "ville": "Valence",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "FR",
+  "coord": {
+   "lat": 44.8331,
+   "lon": 4.9655
+  },
+  "adresse": {
+   "rue": "114 rue de la Logistique",
+   "cp": "74458",
+   "ville": "Valence"
+  },
+  "preferences": {
+   "livraison_bas_carbone": true,
+   "creneau": "indifférent"
+  }
+ }
+]
