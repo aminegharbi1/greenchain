@@ -39,10 +39,14 @@ def render(ctx) -> None:
                     else f"{esc(d_site)} ne figure pas dans le top 10 de betweenness.")
             html(f'<div class="gc-weights-legend" style="margin-top:10px;line-height:1.5">{hint}</div>')
 
+    # Même logique que la page itinéraires : on ne relance la simulation qu'à la première visite
+    # ou après un clic avec des paramètres différents.
     params = (site, int(n))
     if stored is None or (submitted and params != stored["params"]):
         with summary:
             with st.spinner(f"Simulation de la fermeture de {site} sur {n} paires…"):
+                # n paires fournisseur -> client tirées au hasard, puis simulation de la fermeture du site.
+                # r = {"paires_impactees": ..., "paires_coupees": ..., "hausse_moyenne_pct": ..., ...}
                 r = ga.simulate_rupture(G, site, ga.od_pairs(G, n))
         stored = {"params": params, "r": r}
         st.session_state[RES_KEY] = stored
@@ -82,6 +86,7 @@ def render(ctx) -> None:
         default_dst = ctx.clients.index("CLI-100") if "CLI-100" in ctx.clients else 0
         dst = d_col.selectbox("Destination", ctx.clients, index=default_dst, format_func=lambda x: site_label(G, x),
                               key="gc_rupture_dst")
+        # Exemple concret sur UN trajet : plus court chemin en délai avant (H), puis après fermeture (H2).
         H = ga.collapse(G, "duree_h")
         try:
             before = nx.dijkstra_path(H, src, dst, weight="duree_h")

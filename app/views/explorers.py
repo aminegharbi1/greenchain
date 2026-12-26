@@ -12,6 +12,13 @@ from app.components.cards import Kpi, callout, card, empty_state, fmt, html, kpi
 from app.components.icons import icon
 from config import OUTPUT_DIR
 
+# Ce fichier contient DEUX pages :
+#   render_mongo(ctx) -> « MongoDB Explorer » : exécute les requêtes de mongo/queries.py et montre leur code
+#   render_neo4j(ctx) -> « Neo4j Explorer »   : exécute les requêtes Cypher de neo4j_db/queries.py
+# Les fonctions qui commencent par « _ » sont des aides d'affichage (tableaux, barres, HTML).
+
+# Expression régulière qui découpe la docstring d'une requête, ex. "Q1 (find) — Historique des commandes..."
+# en 3 morceaux : id = "Q1", kind = "find", desc = "Historique des commandes...".
 _DOC = re.compile(r"^(?P<id>[A-Z]\d+)\s*\((?P<kind>[^)]*)\)\s*[—-]\s*(?P<desc>.+)$", re.S)
 
 

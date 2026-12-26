@@ -18,10 +18,12 @@ greenchain/
 ├── mongo/schemas.py               validateurs $jsonSchema + index
 ├── mongo/load_mongo.py            import JSON -> MongoDB (rejouable)
 ├── mongo/queries.py               10 requêtes (dont 5 agrégations) + explain avant/après index
+├── mongo/crud_*.py               CRUD des produits, commandes et stocks (creer, lire, modifier, supprimer)
 ├── neo4j_db/sync_mongo_to_neo4j.py  synchronisation MongoDB -> Neo4j avec MERGE (rejouable, sans doublons)
 ├── neo4j_db/queries.py            12 requêtes Cypher + PROFILE avant/après index
+├── neo4j_db/nettoyage.py          efface de Neo4j ce qui n'existe plus dans MongoDB
 ├── analytics/graph_algorithms.py  Dijkstra, Yen, betweenness, simulation de rupture, figures
-├── app/dashboard.py               tableau de bord Streamlit (6 pages)
+├── app/dashboard.py               tableau de bord Streamlit (9 pages)
 ├── scripts/run_all.py             pipeline complet
 ├── tests/test_algorithms.py       tests pytest
 ├── outputs/                       résultats JSON, figures et captures d'écran
@@ -60,6 +62,39 @@ python analytics/graph_algorithms.py --source json --src FOU-001 --dst CLI-100
 
 Variables d'environnement : `MONGO_URI`, `MONGO_DB`, `NEO4J_URI`, `NEO4J_USER`, `NEO4J_PASSWORD`, `GREENCHAIN_SEED`.
 
+## Gestion des données (CRUD)
+
+Trois pages permettent de voir, ajouter, modifier et supprimer des documents MongoDB :
+
+| Page | Ce qu'on peut modifier | Règles |
+|---|---|---|
+| Gestion des produits | Libellé et prix | Suppression refusée si le produit est dans une commande ou un stock |
+| Gestion des commandes | Statut | Un seul produit par nouvelle commande ; total calculé automatiquement |
+| Gestion des stocks | Quantité et seuil de réapprovisionnement | Un produit ne peut pas être deux fois dans le même entrepôt |
+
+- **Statuts** : une commande avance dans l'ordre créée, préparée, expédiée, livrée. Elle peut sauter une étape, mais jamais revenir en arrière. Elle peut être annulée tant qu'elle n'est pas livrée. Livrée ou annulée, elle ne change plus.
+- **Livraison** : le passage à « Livrée » enregistre la date du jour et la case « Livrée à l'heure », utilisées pour le taux de ponctualité.
+- **Neo4j** : après chaque changement, `neo4j_db/nettoyage.py` efface ce qui est devenu inutile, puis la synchronisation est relancée. Elle utilise `MERGE`, qui ajoute et met à jour mais n'efface jamais.
+
+### CO₂ estimé d'une nouvelle commande
+
+```
+CO₂ estimé (kg) = poids total (kg) / 1000 × 375 km × facteur du mode
+```
+
+Les facteurs, en kg de CO₂ par tonne et par km, sont ceux du générateur de données : route 0,090, rail 0,020, fluvial 0,030. Les 375 km sont une distance moyenne supposée. Exemple : 80,4 kg en rail donnent 0,0804 × 375 × 0,020 = 0,60 kg.
+
+### Attention : les ajouts sont effacés au redémarrage
+
+Le conteneur `app` lance `scripts/run_all.py` à chaque démarrage. Ce script recrée les collections MongoDB avec les données d'origine : **les ajouts, modifications et suppressions faits dans les pages sont perdus**. Un ajout effacé ainsi peut rester visible dans Neo4j jusqu'au prochain changement fait dans la page concernée.
+
+Pour lancer l'application sans perdre ses changements (PowerShell) :
+
+```powershell
+docker compose stop app
+docker compose run --rm --service-ports -v "${PWD}:/app" app streamlit run app/dashboard.py --server.address 0.0.0.0 --server.headless true
+```
+
 ## Résultats obtenus (exécution réelle, graine 42)
 
 **Dijkstra de FOU-001 (Strasbourg) vers CLI-100 (Poitiers)**
@@ -82,6 +117,8 @@ Les résultats de Dijkstra sont validés par Bellman-Ford : les longueurs obtenu
 
 ## Limites
 
+- Une commande ne diminue pas le stock : les deux collections sont gérées séparément, et la quantité disponible n'est pas vérifiée.
+- Le CO₂ d'une nouvelle commande est une estimation : la distance réelle entre l'entrepôt et le client n'est pas utilisée.
 - Les données sont synthétiques : les valeurs absolues de coût, de délai et de CO2 ne doivent pas être interprétées comme réelles.
 - Le modèle est statique : il ne tient compte ni des capacités, ni des horaires, ni de la congestion.
 - Le score composite dépend des poids choisis. Le front de Pareto n'est qu'approché par Yen.

@@ -11,6 +11,8 @@ from app.components.icons import icon
 from app.components.theme import CRITERIA, MODES, NODE_TYPES
 from app.core import site_label
 
+# Clé sous laquelle le dernier résultat est gardé dans st.session_state (la mémoire de la session),
+# pour ne pas relancer Dijkstra et Yen à chaque clic.
 RES_KEY = "gc_res_routes"
 FOCUS_OPTIONS = ["score", "cout_eur", "duree_h", "co2_kg"]
 CARD_TITLES = {"cout_eur": "Coût minimal", "duree_h": "Délai minimal", "co2_kg": "CO₂ minimal",
@@ -19,11 +21,13 @@ METRICS = [("cout_eur", "Coût", "€", 2), ("duree_h", "Délai", "h", 2), ("co2
 
 
 def _compute(G, params):
+    # Le calcul de la page : tout le travail est fait par analytics/graph_algorithms.py (importé sous le nom ga).
     src, dst, wc, wd, wco2, k = params
+    # 1) recalcule le score composite avec les poids choisis par l'utilisateur
     ga.add_composite_weight(G, wc, wd, wco2)
     try:
-        res = ga.dijkstra_multicritere(G, src, dst)
-        yen = ga.yen_alternatives(G, src, dst, "score", int(k))
+        res = ga.dijkstra_multicritere(G, src, dst)               # 2) un meilleur chemin par critère
+        yen = ga.yen_alternatives(G, src, dst, "score", int(k))   # 3) k alternatives selon le score
         return {"params": params, "res": res, "yen": yen, "error": None}
     except nx.NetworkXNoPath:
         return {"params": params, "res": None, "yen": None, "error": "Aucun itinéraire entre ces deux sites."}
@@ -35,6 +39,7 @@ def render(ctx) -> None:
                 "Itinéraire optimal pour chaque critère (Dijkstra) et meilleures alternatives selon le score composite (Yen).",
                 aside=badge("Dijkstra", "green", square=True) + badge("Yen · k plus courts chemins", "info", square=True))
 
+    # Dernier résultat calculé (None à la première visite). Ses paramètres servent de valeurs par défaut au formulaire.
     stored = st.session_state.get(RES_KEY)
     default_dst = "CLI-100" if "CLI-100" in ctx.clients else ctx.clients[0]
     d_src, d_dst, d_wc, d_wd, d_wco2, d_k = stored["params"] if stored else (ctx.fours[0], default_dst, 0.33, 0.33, 0.34, 5)
@@ -58,6 +63,8 @@ def render(ctx) -> None:
                                                   width="stretch")
             _weights_bar(d_wc, d_wd, d_wco2)
 
+    # On recalcule seulement à la première visite, ou si l'utilisateur a cliqué sur le bouton
+    # avec des paramètres différents. Sinon on réaffiche le résultat gardé en mémoire.
     params = (src, dst, wc, wd, wco2, int(k))
     if stored is None or (submitted and params != stored["params"]):
         with st.spinner("Calcul des itinéraires (Dijkstra, Yen)…"):
@@ -88,6 +95,8 @@ def render(ctx) -> None:
         return
 
     # ---- Résultats par critère ----
+    # res = {"cout_eur": {...}, "duree_h": {...}, "co2_kg": {...}, "score": {...}, "sauts_bfs": {...}}
+    # Chaque valeur contient : chemin, sauts, modes, cout_eur, duree_h, co2_kg, distance_km...
     html(_route_cards(res, focus))
 
     rec = res[focus]
@@ -117,6 +126,8 @@ def render(ctx) -> None:
 
 
 # ---------------------------------------------------------------------------
+# Les fonctions ci-dessous ne font que de l'affichage : elles fabriquent du HTML (cartes, barres, étapes).
+# Aucune n'influence le calcul des itinéraires.
 def _weights_bar(wc, wd, wco2) -> None:
     total = (wc + wd + wco2) or 1
     parts = [("Coût", wc, CRITERIA["cout_eur"][1]), ("Délai", wd, CRITERIA["duree_h"][1]),

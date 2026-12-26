@@ -19,6 +19,8 @@ def render(ctx) -> None:
             "Un site à forte betweenness est un <b>point de passage obligé</b> : sa défaillance dégrade beaucoup "
             "d'itinéraires.", tone="info", icon_name="info")
 
+    # cent = résultat de ga.centralites() (voir analytics/graph_algorithms.py), gardé en cache.
+    # top = liste des 10 sites les plus critiques ; lead = le n°1.
     with st.spinner("Calcul des centralités…"):
         cent = centralites_cached()
     approx = cent["approximation_k100"]
@@ -40,6 +42,7 @@ def render(ctx) -> None:
     with left:
         with card("crit-rank", "Classement des sites critiques", "Top 10 par betweenness centrality",
                   icon_name="hub", tone="danger"):
+            # On transforme la liste en tableau pandas, puis on renomme/choisit les colonnes à afficher.
             df = pd.DataFrame(top)
             view = pd.DataFrame({
                 "Rang": range(1, len(df) + 1),
